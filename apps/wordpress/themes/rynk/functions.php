@@ -47,6 +47,34 @@ function rynk_pages(): array {
 			'title'    => 'AI-Powered Content Generation for SEO: What It Is and How Small Businesses Use It',
 			'template' => 'page-templates/blog-post-ai-powered-content-generation.php',
 		),
+		'generative-engine-optimization' => array(
+			'title'    => 'Generative Engine Optimization (GEO) for Local Businesses',
+			'template' => 'page-templates/generative-engine-optimization.php',
+		),
+		'seo-for-restaurants' => array(
+			'title'    => 'SEO for Restaurants: Get Found When Customers Search',
+			'template' => 'page-templates/seo-for-restaurants.php',
+		),
+		'automated-seo-for-small-business' => array(
+			'title'    => 'Automated SEO for Small Business',
+			'template' => 'page-templates/automated-seo-for-small-business.php',
+		),
+		'seo-for-salons' => array(
+			'title'    => 'SEO for Salons and Spas: Rank Higher, Book More',
+			'template' => 'page-templates/seo-for-salons.php',
+		),
+		'why-isnt-my-business-showing-up-on-google' => array(
+			'title'    => 'Why Isn\'t My Business Showing Up on Google?',
+			'template' => 'page-templates/why-isnt-my-business-showing-up-on-google.php',
+		),
+		'schema-markup-tool' => array(
+			'title'    => 'Schema Markup Tool for Small Business',
+			'template' => 'page-templates/schema-markup-tool.php',
+		),
+		'rynk-vs-semrush' => array(
+			'title'    => 'Rynk vs Semrush: Which Is Right for a Small Local Business?',
+			'template' => 'page-templates/rynk-vs-semrush.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -176,6 +204,24 @@ function rynk_about_document_title( string $title ): string {
 	if ( is_page_template( 'page-templates/blog-post-ai-powered-content-generation.php' ) ) {
 		return 'AI-Powered Content Generation for SEO | Rynk AI';
 	}
+	if ( is_page_template( 'page-templates/generative-engine-optimization.php' ) ) {
+		return 'Generative Engine Optimization (GEO) for Local Businesses | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/seo-for-restaurants.php' ) ) {
+		return 'SEO for Restaurants: Get Found on Google and AI Search | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/seo-for-salons.php' ) ) {
+		return 'SEO for Salons and Spas: Rank Higher and Book More | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/why-isnt-my-business-showing-up-on-google.php' ) ) {
+		return 'Why Isn\'t My Business Showing Up on Google? | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/schema-markup-tool.php' ) ) {
+		return 'Schema Markup Tool for Small Business | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/rynk-vs-semrush.php' ) ) {
+		return 'Rynk vs Semrush for Small Business: A Straightforward Comparison | Rynk AI';
+	}
 	return $title;
 }
 add_filter( 'pre_get_document_title', 'rynk_about_document_title' );
@@ -299,6 +345,18 @@ function rynk_meta_description(): void {
 		$desc = 'Practical guides on SEO, AI search visibility, and getting more customers to find your business online - from the team at Rynk.';
 	} elseif ( is_page_template( 'page-templates/blog-post-ai-powered-content-generation.php' ) ) {
 		$desc = 'AI-powered content generation helps small businesses publish SEO-optimized pages and blog posts automatically. See how Rynk writes and publishes content that ranks on Google and gets cited by AI assistants.';
+	} elseif ( is_page_template( 'page-templates/generative-engine-optimization.php' ) ) {
+		$desc = 'GEO helps local businesses get cited in AI-generated answers from ChatGPT, Gemini, and Perplexity. Rynk automates GEO alongside SEO so you rank on Google and AI search.';
+	} elseif ( is_page_template( 'page-templates/seo-for-restaurants.php' ) ) {
+		$desc = 'Rynk automates SEO for restaurants - fixing technical issues, publishing optimized pages, and getting your business cited in ChatGPT and Google AI Overviews automatically.';
+	} elseif ( is_page_template( 'page-templates/seo-for-salons.php' ) ) {
+		$desc = 'Rynk automates SEO for salons and spas - fixing technical gaps, publishing optimized pages, and getting your business found on Google Maps and AI search automatically.';
+	} elseif ( is_page_template( 'page-templates/why-isnt-my-business-showing-up-on-google.php' ) ) {
+		$desc = 'If your business isn\'t showing up on Google, here are the most common reasons why - and how Rynk fixes them automatically for small local businesses.';
+	} elseif ( is_page_template( 'page-templates/schema-markup-tool.php' ) ) {
+		$desc = 'Rynk adds schema markup to your small business website automatically - LocalBusiness, FAQPage, Article, and more - so Google and AI assistants can cite your business.';
+	} elseif ( is_page_template( 'page-templates/rynk-vs-semrush.php' ) ) {
+		$desc = 'Semrush shows you what to fix. Rynk fixes it and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -458,6 +516,50 @@ function rynk_structured_data(): void {
 			'@type'       => 'Service',
 			'name'        => 'Structured Data, AI Content Generation, and Answer Engine Optimization',
 			'description' => 'Rynk generates and publishes structured data schema markup, creates AI-optimized content, and implements Answer Engine Optimization (AEO) strategies so your business gets cited in ChatGPT, Perplexity, Google AI Overviews, and other AI assistants.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'Generative Engine Optimization (GEO)',
+			'description' => 'Rynk automates generative engine optimization for local businesses, building the structured content, schema markup, and credibility signals that AI platforms like ChatGPT, Gemini, and Perplexity use to cite businesses in generated answers.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'SEO for Restaurants',
+			'description' => 'Rynk automates SEO for restaurants, publishing optimized pages targeting local searches, adding Restaurant and Menu schema markup, and building the AI-search signals that get your business cited by ChatGPT and Perplexity.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'SEO for Salons and Spas',
+			'description' => 'Rynk automates SEO for salons and spas, publishing service-specific pages, adding LocalBusiness and Service schema markup, and building the signals that get your business found on Google Maps and cited by AI assistants.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'Schema Markup Tool for Small Business',
+			'description' => 'Rynk adds schema markup to small business websites automatically - LocalBusiness, FAQPage, Article, Organization, and BreadcrumbList schema applied directly to WordPress each month with no manual work required.',
 			'provider'    => array(
 				'@type' => 'Organization',
 				'name'  => 'Rynk AI',
@@ -657,6 +759,13 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/', 'priority' => '0.8', 'changefreq' => 'weekly' ),
 		array( 'loc' => 'https://rynk.ai/blog/how-to-search-for-a-keyword-on-a-web-page/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/ai-powered-content-generation-for-seo/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/generative-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/seo-for-restaurants/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/seo-for-salons/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/why-isnt-my-business-showing-up-on-google/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/automated-seo-for-small-business/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/schema-markup-tool/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/rynk-vs-semrush/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -709,7 +818,18 @@ function rynk_serve_llms_txt(): void {
 	echo "- [Home](https://rynk.ai/)\n";
 	echo "- [How it works](https://rynk.ai/how-it-works/)\n";
 	echo "- [Pricing](https://rynk.ai/pricing/)\n";
-	echo "- [About](https://rynk.ai/about/)\n\n";
+	echo "- [About](https://rynk.ai/about/)\n";
+	echo "- [Generative Engine Optimization](https://rynk.ai/generative-engine-optimization/)\n";
+	echo "- [SEO for Restaurants](https://rynk.ai/seo-for-restaurants/)\n";
+	echo "- [SEO for Salons and Spas](https://rynk.ai/seo-for-salons/)\n";
+	echo "- [Why Isn't My Business Showing Up on Google?](https://rynk.ai/why-isnt-my-business-showing-up-on-google/)\n";
+	echo "- [Automated SEO for Small Business](https://rynk.ai/automated-seo-for-small-business/)\n";
+	echo "- [Schema Markup Tool for Small Business](https://rynk.ai/schema-markup-tool/)\n";
+	echo "- [Rynk vs Semrush: Which Is Right for a Small Local Business?](https://rynk.ai/rynk-vs-semrush/)\n\n";
+	echo "## Blog\n\n";
+	echo "- [Blog](https://rynk.ai/blog/)\n";
+	echo "- [AI-Powered Content Generation for SEO](https://rynk.ai/blog/ai-powered-content-generation-for-seo/)\n";
+	echo "- [How to Search for a Keyword on a Web Page](https://rynk.ai/blog/how-to-search-for-a-keyword-on-a-web-page/)\n\n";
 	echo "## Optional\n\n";
 	echo "- [Privacy Policy](https://rynk.ai/privacy-policy/)\n";
 
@@ -951,7 +1071,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '8';
+const RYNK_SCAFFOLD_VERSION = '16';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
