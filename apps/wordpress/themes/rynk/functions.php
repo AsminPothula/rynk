@@ -161,17 +161,23 @@ function rynk_title_separator(): string {
  * @return string
  */
 function rynk_about_document_title( string $title ): string {
+	if ( is_front_page() ) {
+		return 'Rynk AI: Automated SEO Platform for Small Businesses';
+	}
 	if ( is_page_template( 'page-templates/about.php' ) ) {
-		return 'About Rynk - AI SEO Platform for Small Businesses';
+		return 'About Rynk: AI SEO and AEO Software for Local Businesses';
 	}
 	if ( is_page_template( 'page-templates/how-it-works.php' ) ) {
-		return 'How Rynk Works: Automated SEO Platform for Local Businesses';
+		return 'How Rynk Works: AI Search Engine Optimization on Autopilot';
+	}
+	if ( is_page_template( 'page-templates/pricing.php' ) ) {
+		return 'Rynk Pricing: Affordable SEO Automation for Small Business';
 	}
 	if ( is_page_template( 'page-templates/blog-post-how-to-search-keyword.php' ) ) {
 		return 'How to Search for a Keyword on a Web Page | Rynk AI';
 	}
 	if ( is_page_template( 'page-templates/blog-hub.php' ) ) {
-		return 'Blog - SEO and AI Search Guides | Rynk AI';
+		return 'Rynk Blog: SEO and AI Search Guides for Local Businesses';
 	}
 	if ( is_page_template( 'page-templates/blog-post-ai-powered-content-generation.php' ) ) {
 		return 'AI-Powered Content Generation for SEO | Rynk AI';
@@ -225,6 +231,37 @@ function rynk_enqueue_assets(): void {
 	);
 }
 add_action( 'wp_enqueue_scripts', 'rynk_enqueue_assets' );
+
+// Defer the non-critical nav script so it stays off the render-blocking path.
+add_filter(
+	'wp_script_attributes',
+	static function ( array $attr ): array {
+		if ( isset( $attr['id'] ) && str_starts_with( (string) $attr['id'], 'rynk-nav' ) ) {
+			$attr['defer'] = true;
+		}
+		return $attr;
+	}
+);
+
+/**
+ * Confirm that WordPress's native lazy-loading is enabled for all img tags.
+ *
+ * WordPress 5.5+ adds loading="lazy" to images automatically. This filter
+ * makes the opt-in explicit and ensures it cannot be disabled by another
+ * plugin or theme for the contexts we care about.
+ *
+ * @param bool|string $default  Current default (true = lazy, false = off, 'lazy' = lazy).
+ * @param string      $tag_name The HTML tag being evaluated.
+ * @param string      $context  The context in which the tag appears.
+ * @return bool|string
+ */
+function rynk_enable_lazy_loading( $default, string $tag_name, string $context ): bool|string {
+	if ( 'img' === $tag_name ) {
+		return true;
+	}
+	return $default;
+}
+add_filter( 'wp_lazy_loading_enabled', 'rynk_enable_lazy_loading', 10, 3 );
 
 /**
  * Drop WordPress's default block and emoji styles on the front end.
@@ -288,15 +325,17 @@ add_action( 'wp_head', 'rynk_favicon_links', 5 );
 function rynk_meta_description(): void {
 	$desc = '';
 	if ( is_front_page() ) {
-		$desc = 'Rynk is an AI-powered SEO platform that audits your site, fixes what holds back your search visibility, and generates content automatically - so more customers find you.';
+		$desc = 'Rynk audits your site, applies technical fixes, and publishes content that ranks on Google and gets cited by ChatGPT and Perplexity. No SEO knowledge needed.';
 	} elseif ( is_page_template( 'page-templates/how-it-works.php' ) ) {
-		$desc = 'Rynk audits your site, fixes technical SEO issues, generates and publishes keyword-targeted content, and monitors your rankings automatically. No expertise needed.';
+		$desc = 'Rynk audits, fixes, generates, and publishes SEO content automatically each month. See how local businesses rank on Google and get cited by AI assistants like ChatGPT.';
 	} elseif ( is_page_template( 'page-templates/about.php' ) ) {
-		$desc = 'Meet the team behind Rynk - the AI-powered SEO and AI-visibility platform helping local businesses get found in search.';
+		$desc = 'Rynk automates SEO, AEO, and GEO for salons, restaurants, clinics, and local service providers. No agency, no jargon, no manual work. Built for owners with 1-20 employees.';
+	} elseif ( is_page_template( 'page-templates/pricing.php' ) ) {
+		$desc = 'Plans from $149 per month. Rynk handles technical fixes, keyword pages, and AI-search optimization for your local business. No agency needed. Cancel anytime.';
 	} elseif ( is_page_template( 'page-templates/blog-post-how-to-search-keyword.php' ) ) {
 		$desc = 'Learn how to search for a keyword on any web page in seconds, what the results mean for your SEO, and how Rynk automatically tracks every keyword across your site.';
 	} elseif ( is_page_template( 'page-templates/blog-hub.php' ) ) {
-		$desc = 'Practical guides on SEO, AI search visibility, and getting more customers to find your business online - from the team at Rynk.';
+		$desc = 'Practical guides on AI search engine optimization, automated SEO, and getting your small business found on Google and inside ChatGPT, Perplexity, and AI Overviews.';
 	} elseif ( is_page_template( 'page-templates/blog-post-ai-powered-content-generation.php' ) ) {
 		$desc = 'AI-powered content generation helps small businesses publish SEO-optimized pages and blog posts automatically. See how Rynk writes and publishes content that ranks on Google and gets cited by AI assistants.';
 	}
@@ -307,6 +346,23 @@ function rynk_meta_description(): void {
 	printf( '<meta property="og:description" content="%s" />' . "\n", esc_attr( $desc ) );
 }
 add_action( 'wp_head', 'rynk_meta_description', 1 );
+
+/**
+ * Output a noindex meta tag for thin auto-generated WordPress archive pages.
+ *
+ * The uncategorized category archive and the machine author archive both
+ * surface placeholder content that provides no value to visitors or search
+ * engines. Marking them noindex stops Googlebot from indexing those URLs
+ * without needing a plugin.
+ *
+ * @return void
+ */
+function rynk_noindex_thin_archives(): void {
+	if ( is_category( 'uncategorized' ) || is_author() ) {
+		echo '<meta name="robots" content="noindex, nofollow" />' . "\n";
+	}
+}
+add_action( 'wp_head', 'rynk_noindex_thin_archives', 1 );
 
 /**
  * Emit a canonical <link> tag for thin or duplicate archive URLs.
@@ -709,7 +765,8 @@ function rynk_serve_llms_txt(): void {
 	echo "- [Home](https://rynk.ai/)\n";
 	echo "- [How it works](https://rynk.ai/how-it-works/)\n";
 	echo "- [Pricing](https://rynk.ai/pricing/)\n";
-	echo "- [About](https://rynk.ai/about/)\n\n";
+	echo "- [About](https://rynk.ai/about/)\n";
+	echo "- [Blog](https://rynk.ai/blog/)\n\n";
 	echo "## Optional\n\n";
 	echo "- [Privacy Policy](https://rynk.ai/privacy-policy/)\n";
 
