@@ -36,28 +36,18 @@
 
 	<header class="sticky top-0 z-50 border-b border-white/5 bg-brand-ink/70 backdrop-blur-xl" data-rynk-nav>
 		<div class="flex h-16 items-center justify-between pl-4 pr-4 md:pl-6 md:pr-8 lg:pl-8 lg:pr-12">
-			<?php // Logo - true left edge. ?>
+			<?php // Logo - true left edge; also the link home. ?>
 			<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="group flex items-center gap-2.5">
 				<?php rynk_logo(); ?>
 			</a>
 
 			<?php // Desktop nav - far right. ?>
 			<nav class="hidden items-center gap-8 md:flex">
-				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="<?php echo esc_attr( rynk_home_link_class() ); ?>">
-					Home
-				</a>
 				<?php foreach ( rynk_nav_links() as $slug => $label ) : ?>
 					<a href="<?php echo esc_url( home_url( '/' . $slug . '/' ) ); ?>" class="<?php echo esc_attr( rynk_nav_link_class( $slug ) ); ?>">
 						<?php echo esc_html( $label ); ?>
 					</a>
 				<?php endforeach; ?>
-				<?php // Existing beta clients sign in; new visitors request an invite. ?>
-				<a
-					href="<?php echo esc_url( rynk_app_url( '/sign-in' ) ); ?>"
-					class="font-serif text-[16px] text-brand-textMute transition-colors hover:text-brand-text"
-				>
-					Sign in
-				</a>
 				<a
 					href="<?php echo esc_url( rynk_app_url( '/sign-up' ) ); ?>"
 					class="inline-flex h-10 items-center rounded-full bg-white px-5 font-serif text-[15px] font-medium text-brand-ink transition-all hover:shadow-[0_10px_28px_-10px_rgba(255,255,255,0.4)]"
@@ -87,12 +77,6 @@
 			hidden
 			class="flex flex-col gap-1 border-t border-white/5 bg-brand-ink/95 px-6 py-4 backdrop-blur-xl md:hidden"
 		>
-			<a
-				href="<?php echo esc_url( home_url( '/' ) ); ?>"
-				class="<?php echo esc_attr( rynk_home_link_class() . ' rounded-lg px-3 py-3' ); ?>"
-			>
-				Home
-			</a>
 			<?php foreach ( rynk_nav_links() as $slug => $label ) : ?>
 				<a
 					href="<?php echo esc_url( home_url( '/' . $slug . '/' ) ); ?>"
@@ -101,12 +85,6 @@
 					<?php echo esc_html( $label ); ?>
 				</a>
 			<?php endforeach; ?>
-			<a
-				href="<?php echo esc_url( rynk_app_url( '/sign-in' ) ); ?>"
-				class="rounded-lg px-3 py-3 font-serif text-[16px] text-brand-textMute transition-colors hover:text-brand-text"
-			>
-				Sign in
-			</a>
 			<a
 				href="<?php echo esc_url( rynk_app_url( '/sign-up' ) ); ?>"
 				class="mt-2 inline-flex h-11 items-center justify-center rounded-full bg-white px-5 font-serif text-[15px] font-medium text-brand-ink"
