@@ -1,0 +1,346 @@
+<?php
+/**
+ * Template Name: Rynk vs Semrush
+ *
+ * /rynk-vs-semrush/ - competitive positioning page for small business owners
+ * who have researched Semrush and are looking for a done-for-you alternative.
+ *
+ * Reached via in-content links from /how-it-works/, /local-seo-software/,
+ * and /automated-seo-for-small-business/. Not in the primary nav.
+ *
+ * @package rynk-ai
+ */
+
+get_header();
+
+$image_base = get_theme_file_uri( 'assets/img/rynk/' );
+?>
+
+<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "Article",
+	"headline": "Rynk vs Semrush: Which Is Right for a Small Local Business?",
+	"description": "Semrush shows you what to fix. Rynk fixes it and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.",
+	"url": "<?php echo esc_url( home_url( '/rynk-vs-semrush/' ) ); ?>",
+	"publisher": {
+		"@type": "Organization",
+		"name": "Rynk",
+		"url": "https://rynk.ai"
+	}
+}
+</script>
+
+<script type="application/ld+json">
+{
+	"@context": "https://schema.org",
+	"@type": "FAQPage",
+	"mainEntity": [
+		{
+			"@type": "Question",
+			"name": "Is Rynk a Semrush alternative for small businesses?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Rynk and Semrush serve different needs. Semrush is a research and reporting tool that shows you what to fix. Rynk is a done-for-you platform that applies the fixes and publishes the content automatically. For a local business owner with no in-house SEO team, Rynk is the more practical choice."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Does Rynk include keyword research like Semrush does?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes. Rynk researches keywords every cycle to identify what your customers are searching for, how hard those terms are to rank for, and what your competitors rank for that you do not. The difference is that Rynk then acts on that research by publishing pages targeting those keywords - you do not need to do anything with the data yourself."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "What SEO tools are built specifically for local businesses?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Most major SEO platforms - Semrush, Ahrefs, Moz - are built for agencies and enterprise teams. Rynk is built specifically for hyperlocal small businesses: salons, restaurants, clinics, auto shops, and local service providers with one or a few locations and no in-house SEO resource."
+			}
+		}
+	]
+}
+</script>
+
+<div class="relative text-brand-text overflow-x-hidden">
+
+	<?php // HERO / BREADCRUMB. ?>
+	<section class="relative px-6 pt-14 pb-6 md:px-10 md:pt-18 md:pb-8">
+		<div class="pointer-events-none absolute inset-0 bg-grid-brand opacity-50" aria-hidden="true"></div>
+		<div class="relative mx-auto max-w-screen-xl">
+
+			<?php // Breadcrumb. ?>
+			<nav class="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-brand-textMute" aria-label="Breadcrumb">
+				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="transition-colors hover:text-brand-text">Home</a>
+				<span aria-hidden="true">/</span>
+				<span class="text-brand-violetSoft">Rynk vs Semrush</span>
+			</nav>
+
+			<div class="max-w-3xl">
+				<p class="font-mono text-[11px] uppercase tracking-[0.2em] text-brand-violetSoft animate-rise">
+					Comparison
+				</p>
+				<h1
+					class="mt-4 font-serif text-4xl md:text-5xl font-medium leading-[1.08] tracking-tight animate-rise"
+					style="animation-delay: 60ms;"
+				>
+					Rynk vs Semrush: Which Is Right for a Small Local Business?
+				</h1>
+				<p
+					class="mt-6 text-[17px] leading-[1.8] text-brand-textMute animate-rise"
+					style="animation-delay: 160ms;"
+				>
+					For the small business founder who researched Semrush and realized it shows you what to do but expects you to do it yourself, and who is looking for the alternative.
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<?php // HERO IMAGE - wide. ?>
+	<section class="px-6 pb-4 md:px-10 md:pb-6">
+		<div class="mx-auto max-w-screen-xl">
+			<figure class="m-0">
+				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
+					<img
+						src="<?php echo esc_url( $image_base . 'rynk-vs-semrush-1.jpg' ); ?>"
+						alt="A small barbershop interior with two empty barber chairs, mirrors, and shelves of products, warm afternoon light through a window, no people, clean and professional"
+						class="block h-full w-full object-cover"
+						loading="eager"
+						decoding="async"
+					/>
+				</div>
+				<figcaption class="mt-3 text-center font-mono text-[11px] uppercase tracking-[0.14em] text-brand-textMute">
+					A barbershop owner has no time to interpret a 200-item SEO audit report. Rynk applies the fixes and publishes the content automatically.
+				</figcaption>
+			</figure>
+		</div>
+	</section>
+
+	<?php // INTRO PARA. ?>
+	<section class="px-6 py-8 md:px-10 md:py-10">
+		<div class="mx-auto max-w-screen-xl">
+			<div class="mx-auto max-w-3xl">
+				<p class="text-[16px] leading-[1.8] text-brand-textMute">
+					Semrush is a comprehensive SEO research platform used by agencies, in-house SEO teams, and marketing professionals. It audits your site, researches keywords, analyzes competitors, and identifies technical issues. It is excellent at showing you what the problems are. It then expects you, or someone on your team, to fix them, write the content, publish the pages, and monitor the results yourself.
+				</p>
+				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
+					For a business with a dedicated marketing team or an agency retainer, that model works well. For a local business owner running a salon, a restaurant, or a service route, it means paying for a tool you do not have time to use, and still not getting the SEO done.
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<?php // H2: What Semrush does. ?>
+	<section class="px-6 py-8 md:px-10 md:py-10">
+		<div class="mx-auto max-w-screen-xl">
+			<div class="mx-auto max-w-3xl">
+				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
+					What Semrush does, and what it expects from you
+				</h2>
+				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
+					Semrush gives you a detailed picture of your SEO situation: which pages have technical errors, which keywords your competitors rank for, how your backlink profile compares, and what content gaps exist on your site. It is one of the most powerful research tools in SEO. The critical thing to understand is that it stops there. The report is the product. The fixing, the writing, and the publishing are still your job, or your agency's job.
+				</p>
+				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
+					That is a reasonable product for the right user. A marketing manager at a mid-size company, or an SEO agency managing multiple clients, can take a Semrush report and act on it efficiently. A restaurant owner with 60 covers tonight and no marketing staff cannot.
+				</p>
+			</div>
+		</div>
+	</section>
+
+	<?php // H2: How Rynk is different. ?>
+	<section class="px-6 py-8 md:px-10 md:py-10">
+		<div class="mx-auto max-w-screen-xl">
+			<div class="mx-auto max-w-3xl">
+				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
+					How Rynk is different
+				</h2>
+				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
+					Rynk is a done-for-you platform, not a reporting tool. It audits your site and then applies the fixes itself. It researches keywords and then publishes the pages targeting them. It identifies schema gaps and then adds the structured data. Everything that Semrush puts in a report, Rynk does automatically, directly on your WordPress site, every month.
+				</p>
+			</div>
+
+			<div class="mx-auto mt-8 max-w-3xl grid gap-4 sm:grid-cols-2">
+				<div class="rounded-2xl bg-white/[0.03] ring-1 ring-brand-blue/20 p-6">
+					<div class="flex items-center gap-2 mb-4">
+						<span class="h-2 w-2 shrink-0 rounded-full bg-brand-blue/60" aria-hidden="true"></span>
+						<span class="font-serif text-[16px] font-medium text-brand-blueSoft">Semrush</span>
+					</div>
+					<ul class="space-y-3">
+						<?php
+						$semrush_points = array(
+							'Reports site issues and waits for you to fix them',
+							'Has a content tool but publication is manual',
+							'Covers traditional SEO primarily',
+							'Pro plan at $139.95/mo requires a skilled user',
+							'Learning curve assumes marketing experience',
+							'Does not publish anything to your site',
+						);
+						foreach ( $semrush_points as $pt ) :
+						?>
+							<li class="flex items-start gap-2 text-[13.5px] leading-relaxed text-brand-textMute">
+								<?php echo rynk_icon( 'check', 'mt-0.5 h-4 w-4 shrink-0 text-brand-blueSoft' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+								<?php echo esc_html( $pt ); ?>
+							</li>
+						<?php endforeach; ?>
+					</ul>
+				</div>
+				<div class="rounded-2xl bg-white/[0.03] ring-1 ring-brand-violet/20 p-6">
+					<div class="flex items-center gap-2 mb-4">
+						<span class="h-2 w-2 shrink-0 rounded-full bg-brand-violet/60" aria-hidden="true"></span>
+						<span class="font-serif text-[16px] font-medium text-brand-violetSoft">Rynk</span>
+					</div>
+					<ul class="space-y-3">
+						<?php
+						$rynk_points = array(
+							'Audits your site and applies the fixes itself',
+							'Writes and publishes content to your site every month',
+							'Includes AEO and GEO as automated capabilities',
+							'Gold plan at $149/mo, no SEO knowledge needed',
+							'Zero learning curve for a local business owner',
+							'Publishes directly to your WordPress site',
+						);
+						foreach ( $rynk_points as $pt ) :
+						?>
+							<li class="flex items-start gap-2 text-[13.5px] leading-relaxed text-brand-textMute">
+								<?php echo rynk_icon( 'check', 'mt-0.5 h-4 w-4 shrink-0 text-brand-violetSoft' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+								<?php echo esc_html( $pt ); ?>
+							</li>
+						<?php endforeach; ?>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<?php // H2: Which tool is right. ?>
+	<section class="px-6 py-8 md:px-10 md:py-10">
+		<div class="mx-auto max-w-screen-xl">
+			<div class="mx-auto max-w-3xl">
+				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
+					Which tool is right for your business?
+				</h2>
+				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
+					If you have an in-house SEO person or an agency doing the implementation work for you, Semrush is a powerful research tool and worth the cost. If you are a local business owner with no SEO background and no marketing team, Rynk is the platform that gets the work done without requiring you to become an SEO expert. It audits, fixes, writes, and publishes, every month, automatically, for a single local business price.
+				</p>
+				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
+					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search, using <a href="<?php echo esc_url( home_url( '/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a> and <a href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">answer engine optimization</a> as part of every monthly cycle. Semrush does not cover AI search visibility. For the full picture of what Rynk automates, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>.
+				</p>
+
+				<div class="mt-8 grid gap-4 sm:grid-cols-2">
+					<?php
+					$use_cases = array(
+						array(
+							'label' => 'Choose Semrush if...',
+							'body'  => 'You have an in-house SEO team or agency that will act on the reports. You need deep keyword research and competitor analysis across dozens of clients or markets.',
+							'ring'  => 'ring-brand-blue/20',
+							'tint'  => 'text-brand-blueSoft',
+						),
+						array(
+							'label' => 'Choose Rynk if...',
+							'body'  => 'You run a local business with no marketing team and need the SEO work done, not just reported. You want your site to get stronger every month without spending time managing it.',
+							'ring'  => 'ring-brand-violet/20',
+							'tint'  => 'text-brand-violetSoft',
+						),
+					);
+					foreach ( $use_cases as $uc ) :
+					?>
+						<div class="<?php echo esc_attr( 'rounded-2xl bg-white/[0.03] ring-1 ' . $uc['ring'] . ' p-5' ); ?>">
+							<p class="<?php echo esc_attr( 'font-serif text-[15px] font-medium ' . $uc['tint'] ); ?>"><?php echo esc_html( $uc['label'] ); ?></p>
+							<p class="mt-1.5 text-[13.5px] leading-relaxed text-brand-textMute"><?php echo esc_html( $uc['body'] ); ?></p>
+						</div>
+					<?php endforeach; ?>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<?php // CTA BANNER. ?>
+	<section class="relative px-6 py-10 md:px-10 md:py-12">
+		<div class="mx-auto max-w-screen-xl">
+			<div class="relative overflow-hidden rounded-[28px] bg-white/[0.02] ring-1 ring-white/8 px-8 py-10 md:px-12 md:py-12">
+				<div
+					aria-hidden="true"
+					class="pointer-events-none absolute -top-20 right-16 h-72 w-72 rounded-full bg-brand-violet/15 blur-3xl animate-float-slow"
+				></div>
+				<div class="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
+					<div>
+						<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
+							See what Rynk would fix on your site.
+						</h2>
+						<p class="mt-2 text-[15px] leading-[1.7] text-brand-textMute">
+							Enter your URL and get an immediate assessment. No signup required.
+						</p>
+					</div>
+					<div class="shrink-0">
+						<a
+							href="<?php echo esc_url( rynk_app_url( '/sign-up' ) ); ?>"
+							class="group inline-flex h-12 items-center gap-2.5 rounded-full bg-white px-7 font-serif text-[16px] font-medium text-brand-ink transition-all hover:shadow-[0_14px_36px_-14px_rgba(255,255,255,0.4)]"
+						>
+							Get started
+							<?php echo rynk_icon( 'arrow-right', 'h-4 w-4 transition-transform group-hover:translate-x-0.5' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
+						</a>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<?php // FAQ. ?>
+	<section class="relative px-6 py-10 md:px-10 md:py-12">
+		<div
+			aria-hidden="true"
+			class="pointer-events-none absolute -top-10 left-10 h-64 w-64 rounded-full bg-brand-violet/12 blur-3xl animate-float-slow"
+		></div>
+		<div class="relative mx-auto max-w-screen-xl">
+			<div class="mx-auto max-w-3xl">
+				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
+					Frequently asked questions
+				</h2>
+				<div class="mt-8 grid gap-4">
+
+					<?php
+					$faqs = array(
+						array(
+							'q' => 'Is Rynk a Semrush alternative for small businesses?',
+							'a' => 'Rynk and Semrush serve different needs. Semrush is a research and reporting tool that shows you what to fix. Rynk is a done-for-you platform that applies the fixes and publishes the content automatically. For a local business owner with no in-house SEO team, Rynk is the more practical choice.',
+						),
+						array(
+							'q' => 'Does Rynk include keyword research like Semrush does?',
+							'a' => 'Yes. Rynk researches keywords every cycle to identify what your customers are searching for, how hard those terms are to rank for, and what your competitors rank for that you do not. The difference is that Rynk then acts on that research by publishing pages targeting those keywords. You do not need to do anything with the data yourself.',
+						),
+						array(
+							'q' => 'What SEO tools are built specifically for local businesses?',
+							'a' => 'Most major SEO platforms, including Semrush, Ahrefs, and Moz, are built for agencies and enterprise teams. Rynk is built specifically for hyperlocal small businesses: salons, restaurants, clinics, auto shops, and local service providers with one or a few locations and no in-house SEO resource.',
+						),
+						array(
+							'q' => 'How much does Rynk cost compared to Semrush?',
+							'a' => 'Rynk\'s Gold plan is $149 per month and does the work for you: auditing, fixing, writing, and publishing. Semrush Pro starts at $139.95 per month but requires you or your team to implement everything the tool identifies. For a local business without SEO staff, Rynk delivers far more value at a comparable price.',
+						),
+						array(
+							'q' => 'Does Rynk optimize for AI search like ChatGPT and Perplexity?',
+							'a' => 'Yes. Rynk includes answer engine optimization and generative engine optimization as part of every monthly cycle, covering both Google rankings and citations in AI-generated answers. Semrush focuses on traditional SEO and does not cover AI search visibility as a built-in capability.',
+						),
+					);
+					foreach ( $faqs as $faq ) :
+					?>
+						<div class="rounded-2xl bg-white/[0.03] ring-1 ring-white/10 p-6">
+							<h3 class="font-serif text-[18px] font-medium leading-snug tracking-tight text-brand-text">
+								<?php echo esc_html( $faq['q'] ); ?>
+							</h3>
+							<p class="mt-3 text-[14.5px] leading-[1.75] text-brand-textMute">
+								<?php echo esc_html( $faq['a'] ); ?>
+							</p>
+						</div>
+					<?php endforeach; ?>
+
+				</div>
+			</div>
+		</div>
+	</section>
+
+</div>
+
+<?php
+get_footer();

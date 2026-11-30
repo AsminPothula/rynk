@@ -79,6 +79,14 @@ function rynk_pages(): array {
 			'title'    => 'Why Isn\'t My Business Showing Up on Google?',
 			'template' => 'page-templates/why-isnt-my-business-showing-up-on-google.php',
 		),
+		'schema-markup-tool' => array(
+			'title'    => 'Schema Markup Tool for Small Business',
+			'template' => 'page-templates/schema-markup-tool.php',
+		),
+		'rynk-vs-semrush' => array(
+			'title'    => 'Rynk vs Semrush: Which Is Right for a Small Local Business?',
+			'template' => 'page-templates/rynk-vs-semrush.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -214,6 +222,9 @@ function rynk_about_document_title( string $title ): string {
 	if ( is_page_template( 'page-templates/how-it-works.php' ) ) {
 		return 'How Rynk Works: Automated SEO Platform for Local Businesses';
 	}
+	if ( is_page_template( 'page-templates/pricing.php' ) ) {
+		return 'Rynk Pricing: AI SEO Plans for Small Local Businesses';
+	}
 	if ( is_page_template( 'page-templates/blog-post-how-to-search-keyword.php' ) ) {
 		return 'How to Search for a Keyword on a Web Page | Rynk AI';
 	}
@@ -243,6 +254,12 @@ function rynk_about_document_title( string $title ): string {
 	}
 	if ( is_page_template( 'page-templates/why-isnt-my-business-showing-up-on-google.php' ) ) {
 		return 'Why Isn\'t My Business Showing Up on Google? | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/schema-markup-tool.php' ) ) {
+		return 'Schema Markup Tool for Small Business | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/rynk-vs-semrush.php' ) ) {
+		return 'Rynk vs Semrush for Small Business: A Straightforward Comparison | Rynk AI';
 	}
 	return $title;
 }
@@ -359,6 +376,8 @@ function rynk_meta_description(): void {
 		$desc = 'Rynk is an AI-powered SEO platform that audits your site, fixes what holds back your search visibility, and generates content automatically - so more customers find you.';
 	} elseif ( is_page_template( 'page-templates/how-it-works.php' ) ) {
 		$desc = 'Rynk audits your site, fixes technical SEO issues, generates and publishes keyword-targeted content, and monitors your rankings automatically. No expertise needed.';
+	} elseif ( is_page_template( 'page-templates/pricing.php' ) ) {
+		$desc = 'Rynk starts at $149 per month. Get automated SEO fixes, AI content publishing, and rank tracking built for local businesses. No agency or expertise required.';
 	} elseif ( is_page_template( 'page-templates/about.php' ) ) {
 		$desc = 'Meet the team behind Rynk - the AI-powered SEO and AI-visibility platform helping local businesses get found in search.';
 	} elseif ( is_page_template( 'page-templates/blog-post-how-to-search-keyword.php' ) ) {
@@ -381,6 +400,10 @@ function rynk_meta_description(): void {
 		$desc = 'Rynk automates SEO for salons and spas - fixing technical gaps, publishing optimized pages, and getting your business found on Google Maps and AI search automatically.';
 	} elseif ( is_page_template( 'page-templates/why-isnt-my-business-showing-up-on-google.php' ) ) {
 		$desc = 'If your business isn\'t showing up on Google, here are the most common reasons why - and how Rynk fixes them automatically for small local businesses.';
+	} elseif ( is_page_template( 'page-templates/schema-markup-tool.php' ) ) {
+		$desc = 'Rynk adds schema markup to your small business website automatically - LocalBusiness, FAQPage, Article, and more - so Google and AI assistants can cite your business.';
+	} elseif ( is_page_template( 'page-templates/rynk-vs-semrush.php' ) ) {
+		$desc = 'Semrush shows you what to fix. Rynk fixes it and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -591,6 +614,17 @@ function rynk_structured_data(): void {
 				'url'   => 'https://rynk.ai/',
 			),
 		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'Schema Markup Tool for Small Business',
+			'description' => 'Rynk adds schema markup to small business websites automatically - LocalBusiness, FAQPage, Article, Organization, and BreadcrumbList schema applied directly to WordPress each month with no manual work required.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
 	);
 
 	foreach ( $schemas as $schema ) {
@@ -792,6 +826,8 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/seo-for-salons/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/why-isnt-my-business-showing-up-on-google/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/automated-seo-for-small-business/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/schema-markup-tool/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/rynk-vs-semrush/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -851,7 +887,9 @@ function rynk_serve_llms_txt(): void {
 	echo "- [SEO for Restaurants](https://rynk.ai/seo-for-restaurants/)\n";
 	echo "- [SEO for Salons and Spas](https://rynk.ai/seo-for-salons/)\n";
 	echo "- [Why Isn't My Business Showing Up on Google?](https://rynk.ai/why-isnt-my-business-showing-up-on-google/)\n";
-	echo "- [Automated SEO for Small Business](https://rynk.ai/automated-seo-for-small-business/)\n\n";
+	echo "- [Automated SEO for Small Business](https://rynk.ai/automated-seo-for-small-business/)\n";
+	echo "- [Schema Markup Tool for Small Business](https://rynk.ai/schema-markup-tool/)\n";
+	echo "- [Rynk vs Semrush: Which Is Right for a Small Local Business?](https://rynk.ai/rynk-vs-semrush/)\n\n";
 	echo "## Blog\n\n";
 	echo "- [Blog](https://rynk.ai/blog/)\n";
 	echo "- [Answer Engine Optimization for Small Business](https://rynk.ai/blog/answer-engine-optimization/)\n";
@@ -1120,7 +1158,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '14';
+const RYNK_SCAFFOLD_VERSION = '16';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.

@@ -210,7 +210,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						Rynk is scoped and priced for a single local business, not an agency managing dozens of clients or an enterprise with a dedicated SEO team. The Gold plan at $149 per month covers everything a local business needs to compete on Google and AI search. The Platinum plan at $299 per month doubles the page output and adds bi-weekly tracking for businesses that want to close the gap on competitors faster.
 					</p>
 					<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-						Because Rynk automates both traditional SEO and <a href="<?php echo esc_url( home_url( '/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a>, your business gets found on Google and in AI-generated answers from ChatGPT and Perplexity, in a single platform at a single price. Rynk also handles your full <a href="<?php echo esc_url( home_url( '/ai-content-strategy/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">AI content strategy</a>, researching and publishing the pages your site needs every month without you writing a word.
+						Because Rynk automates both traditional SEO and <a href="<?php echo esc_url( home_url( '/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a>, your business gets found on Google and in AI-generated answers from ChatGPT and Perplexity, in a single platform at a single price. Rynk also handles your full <a href="<?php echo esc_url( home_url( '/ai-content-strategy/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">AI content strategy</a>, researching and publishing the pages your site needs every month without you writing a word. If you are comparing Rynk against other SEO research tools, see the <a href="<?php echo esc_url( home_url( '/rynk-vs-semrush/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Rynk vs Semrush</a> breakdown to understand the key difference: Rynk does the work, not just the reporting.
 					</p>
 				</div>
 				<figure class="mt-6 w-full max-w-sm shrink-0 lg:mt-0 lg:w-64 xl:w-72">
@@ -239,31 +239,10 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					How Rynk compares to other local SEO tools
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Most tools on the market are built for agencies or marketing teams with the time and expertise to act on a report. Rynk is built for the opposite: a business owner who needs the work done, not just diagnosed.
+					Most tools on the market are built for agencies or marketing teams with the time and expertise to act on a report. Rynk is built for the opposite: a business owner who needs the work done, not just diagnosed. For a detailed side-by-side, see our <a href="<?php echo esc_url( home_url( '/rynk-vs-semrush/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Rynk vs Semrush comparison</a>.
 				</p>
 
 				<div class="mt-8 grid gap-4 sm:grid-cols-2">
 					<div class="rounded-2xl bg-white/[0.03] ring-1 ring-brand-blue/20 p-6">
 						<div class="flex items-center gap-2 mb-3">
-							<span class="h-2 w-2 shrink-0 rounded-full bg-brand-blue/60" aria-hidden="true"></span>
-							<span class="font-serif text-[16px] font-medium text-brand-blueSoft">Other SEO tools</span>
-						</div>
-						<ul class="space-y-2">
-							<?php
-							$other_points = array(
-								'Show you a report of problems',
-								'Leave the fixing and writing to you',
-								'Require SEO knowledge to use effectively',
-								'Built for agencies, not one local business',
-								'Do not publish content to your site',
-							);
-							foreach ( $other_points as $pt ) :
-							?>
-								<li class="flex items-start gap-2 text-[13.5px] leading-relaxed text-brand-textMute">
-									<?php echo rynk_icon( 'check', 'mt-0.5 h-4 w-4 shrink-0 text-brand-blueSoft' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
-									<?php echo esc_html( $pt ); ?>
-								</li>
-							<?php endforeach; ?>
-						</ul>
-					</div>
-					<div class="rounded-2xl bg-white/[0.03] ring-1 ring-brand-violet/20 p-6">
+							<span class="h
