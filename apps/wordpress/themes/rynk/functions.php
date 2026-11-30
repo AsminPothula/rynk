@@ -246,32 +246,7 @@ function rynk_enqueue_assets(): void {
 }
 add_action( 'wp_enqueue_scripts', 'rynk_enqueue_assets' );
 
-/**
- * Add defer attribute to the rynk-nav script.
- *
- * The nav toggle script is non-critical: the page is fully readable before
- * it runs, so deferring it removes it from the render-blocking path and
- * improves Largest Contentful Paint on first load.
- *
- * @param array<string, mixed> $attr  Tag attributes keyed by attribute name.
- * @param string               $handle Script handle.
- * @return array<string, mixed>
- */
-function rynk_script_defer_attr( array $attr, string $handle ): array {
-	// Handles that are safe to defer (non-critical, no inline dependents).
-	$deferrable = array( 'rynk-nav' );
-
-	if ( in_array( $handle, $deferrable, true ) ) {
-		$attr['defer'] = true;
-	}
-
-	return $attr;
-}
-add_filter( 'script_loader_tag', 'rynk_script_defer_attr', 10, 2 );
-
-// Note: wp_filter_script_loader_tag is the correct modern hook name in WP 6.3+.
-// The filter above uses the older signature (array of attrs); for WP 6.3+ we
-// also register the newer filter so the defer attribute is reliably output.
+// Defer the non-critical nav script so it stays off the render-blocking path.
 add_filter(
 	'wp_script_attributes',
 	static function ( array $attr ): array {
