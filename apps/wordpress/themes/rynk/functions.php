@@ -47,31 +47,31 @@ function rynk_pages(): array {
 			'title'    => 'AI-Powered Content Generation for SEO: What It Is and How Small Businesses Use It',
 			'template' => 'page-templates/blog-post-ai-powered-content-generation.php',
 		),
-		'generative-engine-optimization' => array(
+		'blog/generative-engine-optimization' => array(
 			'title'    => 'Generative Engine Optimization (GEO) for Local Businesses',
 			'template' => 'page-templates/generative-engine-optimization.php',
 		),
-		'seo-for-restaurants' => array(
+		'blog/seo-for-restaurants' => array(
 			'title'    => 'SEO for Restaurants: Get Found When Customers Search',
 			'template' => 'page-templates/seo-for-restaurants.php',
 		),
-		'automated-seo-for-small-business' => array(
+		'blog/automated-seo-for-small-business' => array(
 			'title'    => 'Automated SEO for Small Business',
 			'template' => 'page-templates/automated-seo-for-small-business.php',
 		),
-		'seo-for-salons' => array(
+		'blog/seo-for-salons' => array(
 			'title'    => 'SEO for Salons and Spas: Rank Higher, Book More',
 			'template' => 'page-templates/seo-for-salons.php',
 		),
-		'why-isnt-my-business-showing-up-on-google' => array(
+		'blog/why-isnt-my-business-showing-up-on-google' => array(
 			'title'    => 'Why Isn\'t My Business Showing Up on Google?',
 			'template' => 'page-templates/why-isnt-my-business-showing-up-on-google.php',
 		),
-		'schema-markup-tool' => array(
+		'blog/schema-markup-tool' => array(
 			'title'    => 'Schema Markup Tool for Small Business',
 			'template' => 'page-templates/schema-markup-tool.php',
 		),
-		'rynk-vs-semrush' => array(
+		'blog/rynk-vs-semrush' => array(
 			'title'    => 'Rynk vs Semrush: Which Is Right for a Small Local Business?',
 			'template' => 'page-templates/rynk-vs-semrush.php',
 		),
@@ -123,7 +123,14 @@ function rynk_nav_link_class( string $slug ): string {
 	// Also highlight "Blog" when viewing any blog child page.
 	if ( 'blog' === $slug && (
 		is_page_template( 'page-templates/blog-post-how-to-search-keyword.php' ) ||
-		is_page_template( 'page-templates/blog-post-ai-powered-content-generation.php' )
+		is_page_template( 'page-templates/blog-post-ai-powered-content-generation.php' ) ||
+		is_page_template( 'page-templates/why-isnt-my-business-showing-up-on-google.php' ) ||
+		is_page_template( 'page-templates/generative-engine-optimization.php' ) ||
+		is_page_template( 'page-templates/automated-seo-for-small-business.php' ) ||
+		is_page_template( 'page-templates/schema-markup-tool.php' ) ||
+		is_page_template( 'page-templates/rynk-vs-semrush.php' ) ||
+		is_page_template( 'page-templates/seo-for-restaurants.php' ) ||
+		is_page_template( 'page-templates/seo-for-salons.php' )
 	) ) {
 		$is_active = true;
 	}
@@ -815,13 +822,13 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/', 'priority' => '0.8', 'changefreq' => 'weekly' ),
 		array( 'loc' => 'https://rynk.ai/blog/how-to-search-for-a-keyword-on-a-web-page/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/ai-powered-content-generation-for-seo/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
-		array( 'loc' => 'https://rynk.ai/generative-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
-		array( 'loc' => 'https://rynk.ai/seo-for-restaurants/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
-		array( 'loc' => 'https://rynk.ai/seo-for-salons/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
-		array( 'loc' => 'https://rynk.ai/why-isnt-my-business-showing-up-on-google/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
-		array( 'loc' => 'https://rynk.ai/automated-seo-for-small-business/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
-		array( 'loc' => 'https://rynk.ai/schema-markup-tool/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
-		array( 'loc' => 'https://rynk.ai/rynk-vs-semrush/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/generative-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/seo-for-restaurants/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/seo-for-salons/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/why-isnt-my-business-showing-up-on-google/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/automated-seo-for-small-business/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/schema-markup-tool/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/rynk-vs-semrush/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -874,16 +881,16 @@ function rynk_serve_llms_txt(): void {
 	echo "- [Home](https://rynk.ai/)\n";
 	echo "- [How it works](https://rynk.ai/how-it-works/)\n";
 	echo "- [Pricing](https://rynk.ai/pricing/)\n";
-	echo "- [About](https://rynk.ai/about/)\n";
-	echo "- [Generative Engine Optimization](https://rynk.ai/generative-engine-optimization/)\n";
-	echo "- [SEO for Restaurants](https://rynk.ai/seo-for-restaurants/)\n";
-	echo "- [SEO for Salons and Spas](https://rynk.ai/seo-for-salons/)\n";
-	echo "- [Why Isn't My Business Showing Up on Google?](https://rynk.ai/why-isnt-my-business-showing-up-on-google/)\n";
-	echo "- [Automated SEO for Small Business](https://rynk.ai/automated-seo-for-small-business/)\n";
-	echo "- [Schema Markup Tool for Small Business](https://rynk.ai/schema-markup-tool/)\n";
-	echo "- [Rynk vs Semrush: Which Is Right for a Small Local Business?](https://rynk.ai/rynk-vs-semrush/)\n\n";
+	echo "- [About](https://rynk.ai/about/)\n\n";
 	echo "## Blog\n\n";
 	echo "- [Blog](https://rynk.ai/blog/)\n";
+	echo "- [Why Isn't My Business Showing Up on Google?](https://rynk.ai/blog/why-isnt-my-business-showing-up-on-google/)\n";
+	echo "- [Generative Engine Optimization](https://rynk.ai/blog/generative-engine-optimization/)\n";
+	echo "- [Automated SEO for Small Business](https://rynk.ai/blog/automated-seo-for-small-business/)\n";
+	echo "- [Schema Markup Tool for Small Business](https://rynk.ai/blog/schema-markup-tool/)\n";
+	echo "- [Rynk vs Semrush: Which Is Right for a Small Local Business?](https://rynk.ai/blog/rynk-vs-semrush/)\n";
+	echo "- [SEO for Restaurants](https://rynk.ai/blog/seo-for-restaurants/)\n";
+	echo "- [SEO for Salons and Spas](https://rynk.ai/blog/seo-for-salons/)\n";
 	echo "- [AI-Powered Content Generation for SEO](https://rynk.ai/blog/ai-powered-content-generation-for-seo/)\n";
 	echo "- [How to Search for a Keyword on a Web Page](https://rynk.ai/blog/how-to-search-for-a-keyword-on-a-web-page/)\n\n";
 	echo "## Optional\n\n";
@@ -949,7 +956,6 @@ function rynk_redirect_retired_blog_post(): void {
 	$uri = strtok( (string) $_SERVER['REQUEST_URI'], '?' );
 
 	$retired = array(
-		'/blog/why-isnt-my-business-showing-up-on-google/',
 		'/blog/how-to-check-keyword-ranking-google/',
 	);
 	if ( in_array( $uri, $retired, true ) ) {
@@ -997,6 +1003,33 @@ function rynk_inject_internal_links( string $content ): string {
 	return $content;
 }
 add_filter( 'the_content', 'rynk_inject_internal_links' );
+
+/**
+ * The guides moved under /blog/ (2026-11-30); send their first URLs there.
+ *
+ * @return void
+ */
+function rynk_redirect_moved_guides(): void {
+	if ( ! isset( $_SERVER['REQUEST_URI'] ) ) {
+		return;
+	}
+
+	$slug  = trim( (string) strtok( (string) $_SERVER['REQUEST_URI'], '?' ), '/' );
+	$moved = array(
+		'why-isnt-my-business-showing-up-on-google',
+		'generative-engine-optimization',
+		'automated-seo-for-small-business',
+		'schema-markup-tool',
+		'rynk-vs-semrush',
+		'seo-for-restaurants',
+		'seo-for-salons',
+	);
+	if ( in_array( $slug, $moved, true ) ) {
+		wp_redirect( home_url( '/blog/' . $slug . '/' ), 301 );
+		exit;
+	}
+}
+add_action( 'template_redirect', 'rynk_redirect_moved_guides' );
 
 /**
  * Create the marketing pages and point the front page at the landing template.
@@ -1127,7 +1160,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '16';
+const RYNK_SCAFFOLD_VERSION = '17';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
@@ -1165,6 +1198,62 @@ add_action( 'init', 'rynk_maybe_scaffold_pages' );
  */
 function rynk_blog_articles(): array {
 	return array(
+		array(
+			'path'     => '/blog/why-isnt-my-business-showing-up-on-google/',
+			'title'    => 'Why Isn\'t My Business Showing Up on Google?',
+			'intro'    => 'For the local service provider who does solid work, has a website, and still cannot understand why Google is not sending customers their way.',
+			'label'    => 'Guide',
+			'image'    => 'why-isnt-my-business-showing-up-on-google-1.jpg',
+			'imageAlt' => 'A residential cleaning kit with a mop, bucket, and spray bottles organized neatly on a tiled floor, bright natural light from a window, no people',
+		),
+		array(
+			'path'     => '/blog/generative-engine-optimization/',
+			'title'    => 'Generative Engine Optimization for Local Businesses',
+			'intro'    => 'For the small business founder who has realized customers now ask AI assistants for recommendations and wants to show up in those answers without learning a new discipline.',
+			'label'    => 'Guide',
+			'image'    => 'generative-engine-optimization-1.jpg',
+			'imageAlt' => 'A tidy auto detailing bay with a freshly washed vehicle, clean shelves of detailing products, bright overhead lighting, no people, shot from the side of the bay looking across',
+		),
+		array(
+			'path'     => '/blog/automated-seo-for-small-business/',
+			'title'    => 'Automated SEO for Small Business',
+			'intro'    => 'For the local service provider with no marketing help who is not sure why the phone is not ringing, and does not have hours each week to spend on SEO.',
+			'label'    => 'Guide',
+			'image'    => 'automated-seo-for-small-business-1.jpg',
+			'imageAlt' => 'A clean plumbing workshop with copper pipes, fittings, and tools laid out on a metal workbench under fluorescent lighting, no people, organized and professional',
+		),
+		array(
+			'path'     => '/blog/schema-markup-tool/',
+			'title'    => 'Schema Markup Tool for Small Business',
+			'intro'    => 'For the small business owner who has heard that schema markup matters for Google and AI search but has no idea what it is or how to add it.',
+			'label'    => 'Guide',
+			'image'    => 'schema-markup-tool-1.jpg',
+			'imageAlt' => 'A chiropractor\'s reception desk with a tidy appointment book, a small plant, and framed certificates on the wall behind, warm clinic lighting, no people',
+		),
+		array(
+			'path'     => '/blog/rynk-vs-semrush/',
+			'title'    => 'Rynk vs Semrush: Which Is Right for a Small Local Business?',
+			'intro'    => 'For the small business founder who researched Semrush and realized it shows you what to do but expects you to do it yourself, and who is looking for the alternative.',
+			'label'    => 'Comparison',
+			'image'    => 'rynk-vs-semrush-1.jpg',
+			'imageAlt' => 'A small barbershop interior with two empty barber chairs, mirrors, and shelves of products, warm afternoon light through a window, no people, clean and professional',
+		),
+		array(
+			'path'     => '/blog/seo-for-restaurants/',
+			'title'    => 'SEO for Restaurants: Get Found When Customers Search',
+			'intro'    => 'For the restaurant owner with great food and genuine reviews who still never shows up when locals search for a place to eat.',
+			'label'    => 'Industry',
+			'image'    => 'seo-for-restaurants-1.jpg',
+			'imageAlt' => 'A restaurant kitchen pass-through with two finished plates ready for service, garnished and plated neatly, warm overhead heat lamps, stainless steel surfaces, no people',
+		),
+		array(
+			'path'     => '/blog/seo-for-salons/',
+			'title'    => 'SEO for Salons and Spas: Rank Higher, Book More',
+			'intro'    => 'For the salon or spa owner who is excellent at their craft but losing bookings to competitors who rank higher on Google Maps.',
+			'label'    => 'Industry',
+			'image'    => 'seo-for-salons-1.jpg',
+			'imageAlt' => 'A tidy nail salon station with organized tools, nail polish display, and a clean white surface under bright salon lighting, no clients present, professional and welcoming',
+		),
 		array(
 			'path'     => '/blog/how-to-search-for-a-keyword-on-a-web-page/',
 			'title'    => 'How to Search for a Keyword on a Web Page (And What It Tells You About Your SEO)',

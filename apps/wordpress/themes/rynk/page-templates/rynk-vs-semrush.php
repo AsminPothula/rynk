@@ -2,7 +2,7 @@
 /**
  * Template Name: Rynk vs Semrush
  *
- * /rynk-vs-semrush/ - competitive positioning page for small business owners
+ * /blog/rynk-vs-semrush/ - competitive positioning page for small business owners
  * who have researched Semrush and are looking for a done-for-you alternative.
  *
  * Reached via in-content links from /how-it-works/, /local-seo-software/,
@@ -22,7 +22,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"@type": "Article",
 	"headline": "Rynk vs Semrush: Which Is Right for a Small Local Business?",
 	"description": "Semrush shows you what to fix. Rynk fixes it and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.",
-	"url": "<?php echo esc_url( home_url( '/rynk-vs-semrush/' ) ); ?>",
+	"url": "<?php echo esc_url( home_url( '/blog/rynk-vs-semrush/' ) ); ?>",
 	"publisher": {
 		"@type": "Organization",
 		"name": "Rynk",
@@ -74,6 +74,8 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			<?php // Breadcrumb. ?>
 			<nav class="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-brand-textMute" aria-label="Breadcrumb">
 				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="transition-colors hover:text-brand-text">Home</a>
+				<span aria-hidden="true">/</span>
+				<a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>" class="transition-colors hover:text-brand-text">Blog</a>
 				<span aria-hidden="true">/</span>
 				<span class="text-brand-violetSoft">Rynk vs Semrush</span>
 			</nav>
@@ -225,7 +227,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					If you have an in-house SEO person or an agency doing the implementation work for you, Semrush is a powerful research tool and worth the cost. If you are a local business owner with no SEO background and no marketing team, Rynk is the platform that gets the work done without requiring you to become an SEO expert. It audits, fixes, writes, and publishes, every month, automatically, for a single local business price.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search, using <a href="<?php echo esc_url( home_url( '/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a> and answer engine optimization as part of every monthly cycle. Semrush does not cover AI search visibility. For the full picture of what Rynk automates, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>.
+					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search, using <a href="<?php echo esc_url( home_url( '/blog/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a> and answer engine optimization as part of every monthly cycle. Semrush does not cover AI search visibility. For the full picture of what Rynk automates, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>.
 				</p>
 
 				<div class="mt-8 grid gap-4 sm:grid-cols-2">

@@ -2,7 +2,7 @@
 /**
  * Template Name: Rynk SEO for Restaurants
  *
- * /seo-for-restaurants/ - vertical-specific landing page for restaurant owners
+ * /blog/seo-for-restaurants/ - vertical-specific landing page for restaurant owners
  * searching for SEO help without an agency.
  *
  * Reached via in-content links from /local-seo-software/, /ai-content-strategy/,
@@ -22,7 +22,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"@type": "Article",
 	"headline": "SEO for Restaurants: Get Found on Google and AI Search",
 	"description": "Rynk automates SEO for restaurants - fixing technical issues, publishing optimized pages, and getting your business cited in ChatGPT and Google AI Overviews automatically.",
-	"url": "<?php echo esc_url( home_url( '/seo-for-restaurants/' ) ); ?>",
+	"url": "<?php echo esc_url( home_url( '/blog/seo-for-restaurants/' ) ); ?>",
 	"publisher": {
 		"@type": "Organization",
 		"name": "Rynk",
@@ -74,6 +74,8 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			<?php // Breadcrumb. ?>
 			<nav class="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-brand-textMute" aria-label="Breadcrumb">
 				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="transition-colors hover:text-brand-text">Home</a>
+				<span aria-hidden="true">/</span>
+				<a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>" class="transition-colors hover:text-brand-text">Blog</a>
 				<span aria-hidden="true">/</span>
 				<span class="text-brand-violetSoft">SEO for Restaurants</span>
 			</nav>
@@ -143,7 +145,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					The same gap exists on Google Maps. The restaurants that appear at the top of a local search are not necessarily better than yours. They have more pages, more structured information, and more consistent signals across their website and Google Business Profile. Rynk builds those signals automatically, every month, without you writing a single word or logging into a dashboard.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					This is the same visibility problem that affects every local service business, and it is covered in depth in our guide on local SEO software for small businesses. For restaurants specifically, the fastest path is an automated platform that handles the SEO work for you. If you run a salon or spa, we also have a dedicated guide on <a href="<?php echo esc_url( home_url( '/seo-for-salons/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">SEO for salons and spas</a> that covers the same approach for beauty businesses.
+					This is the same visibility problem that affects every local service business, and it is covered in depth in our guide on local SEO software for small businesses. For restaurants specifically, the fastest path is an automated platform that handles the SEO work for you. If you run a salon or spa, we also have a dedicated guide on <a href="<?php echo esc_url( home_url( '/blog/seo-for-salons/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">SEO for salons and spas</a> that covers the same approach for beauty businesses.
 				</p>
 			</div>
 		</div>

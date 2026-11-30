@@ -2,7 +2,7 @@
 /**
  * Template Name: Rynk SEO for Salons and Spas
  *
- * /seo-for-salons/ - vertical-specific landing page for salon and spa owners
+ * /blog/seo-for-salons/ - vertical-specific landing page for salon and spa owners
  * searching for SEO help without an agency.
  *
  * Reached via in-content links from /seo-for-restaurants/, /local-seo-software/,
@@ -22,7 +22,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"@type": "Article",
 	"headline": "SEO for Salons and Spas: Rank Higher, Book More",
 	"description": "Rynk automates SEO for salons and spas - fixing technical gaps, publishing optimized pages, and getting your business found on Google Maps and AI search automatically.",
-	"url": "<?php echo esc_url( home_url( '/seo-for-salons/' ) ); ?>",
+	"url": "<?php echo esc_url( home_url( '/blog/seo-for-salons/' ) ); ?>",
 	"publisher": {
 		"@type": "Organization",
 		"name": "Rynk",
@@ -74,6 +74,8 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			<?php // Breadcrumb. ?>
 			<nav class="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-brand-textMute" aria-label="Breadcrumb">
 				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="transition-colors hover:text-brand-text">Home</a>
+				<span aria-hidden="true">/</span>
+				<a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>" class="transition-colors hover:text-brand-text">Blog</a>
 				<span aria-hidden="true">/</span>
 				<span class="text-brand-violetSoft">SEO for Salons and Spas</span>
 			</nav>
@@ -140,7 +142,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Google does not walk through your door. It reads your website. When a customer searches "hair salon near me" or "spa with deep tissue massage in [city]," the businesses that appear at the top have pages that answer those exact queries. They have service-specific pages for each treatment, properly structured headings, schema markup that tells Google what they offer, and a fully optimized Google Business Profile. Most salons have a homepage and a contact page, and that is not enough to compete.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					The same gap exists in AI search. When a customer asks ChatGPT or Perplexity for a salon recommendation, businesses with structured FAQ content and consistent local signals get cited. Businesses without them are invisible. Rynk builds both sets of signals automatically, every month, without you writing a word or logging into a dashboard. This is the same visibility gap covered in our guide on <a href="<?php echo esc_url( home_url( '/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why your business is not showing up on Google</a>.
+					The same gap exists in AI search. When a customer asks ChatGPT or Perplexity for a salon recommendation, businesses with structured FAQ content and consistent local signals get cited. Businesses without them are invisible. Rynk builds both sets of signals automatically, every month, without you writing a word or logging into a dashboard. This is the same visibility gap covered in our guide on <a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why your business is not showing up on Google</a>.
 				</p>
 			</div>
 		</div>
