@@ -106,20 +106,6 @@ function rynk_nav_link_class( string $slug ): string {
 }
 
 /**
- * Nav-link classes for the Home link, highlighted on the front page.
- *
- * Home is not one of the templated pages in rynk_nav_links(), so it gets its
- * own class helper keyed on is_front_page() rather than a page slug.
- *
- * @return string Tailwind classes.
- */
-function rynk_home_link_class(): string {
-	return 'font-serif text-[16px] transition-colors ' . (
-		is_front_page() ? 'text-brand-text' : 'text-brand-textMute hover:text-brand-text'
-	);
-}
-
-/**
  * URL into the rynk client app (the separate dashboard SPA) — e.g. the
  * "Try rynk" instant-scan page at /try.
  *
