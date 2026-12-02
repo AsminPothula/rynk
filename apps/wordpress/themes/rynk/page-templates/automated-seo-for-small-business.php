@@ -2,7 +2,7 @@
 /**
  * Template Name: Rynk Automated SEO for Small Business
  *
- * /automated-seo-for-small-business/ - targeted landing page for local small
+ * /blog/automated-seo-for-small-business/ - targeted landing page for local small
  * business owners searching for automated SEO that does the work for them.
  *
  * Reached via in-content links from /local-seo-software/, /how-it-works/,
@@ -22,7 +22,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"@type": "Article",
 	"headline": "Automated SEO for Small Business",
 	"description": "Rynk is an automated SEO platform for small businesses. It audits your site, fixes issues, and publishes content automatically every month. No expertise or agency needed.",
-	"url": "<?php echo esc_url( home_url( '/automated-seo-for-small-business/' ) ); ?>",
+	"url": "<?php echo esc_url( home_url( '/blog/automated-seo-for-small-business/' ) ); ?>",
 	"publisher": {
 		"@type": "Organization",
 		"name": "Rynk",
@@ -74,6 +74,8 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			<?php // Breadcrumb. ?>
 			<nav class="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-brand-textMute" aria-label="Breadcrumb">
 				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="transition-colors hover:text-brand-text">Home</a>
+				<span aria-hidden="true">/</span>
+				<a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>" class="transition-colors hover:text-brand-text">Blog</a>
 				<span aria-hidden="true">/</span>
 				<span class="text-brand-violetSoft">Automated SEO for Small Business</span>
 			</nav>
@@ -143,7 +145,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Rynk runs four steps on autopilot every month: audit, fix, generate, and monitor. Each cycle, your site gets stronger on Google and more visible to AI assistants like ChatGPT and Perplexity. The first time you notice is usually when the phone rings more.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					This is the same approach described in detail on the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>. If you are comparing local SEO software options, see how Rynk stacks up against tools that only report problems rather than fixing them. Rynk also includes a fully automated <a href="<?php echo esc_url( home_url( '/schema-markup-tool/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">schema markup tool</a> that adds structured data to every page without any manual configuration.
+					This is the same approach described in detail on the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>. If you are comparing local SEO software options, see how Rynk stacks up against tools that only report problems rather than fixing them. Rynk also includes a fully automated <a href="<?php echo esc_url( home_url( '/blog/schema-markup-tool/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">schema markup tool</a> that adds structured data to every page without any manual configuration.
 				</p>
 			</div>
 		</div>
@@ -226,7 +228,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Most SEO tools are built for in-house marketing teams or agencies with dedicated SEO staff. They require hours of learning, weekly attention, and an understanding of search mechanics that most local business owners do not have and should not need. Rynk is built for the opposite situation: a business owner who is excellent at their trade, has no spare hours, and wants their site to bring in customers without becoming another job.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search, using <a href="<?php echo esc_url( home_url( '/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a> and answer engine optimization as part of every monthly cycle. One platform, one price, no coordination needed.
+					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search, using <a href="<?php echo esc_url( home_url( '/blog/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a> and answer engine optimization as part of every monthly cycle. One platform, one price, no coordination needed.
 				</p>
 			</div>
 

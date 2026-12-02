@@ -2,7 +2,7 @@
 /**
  * Template Name: Rynk Schema Markup Tool
  *
- * /schema-markup-tool/ - targeted landing page for small business owners
+ * /blog/schema-markup-tool/ - targeted landing page for small business owners
  * searching for a schema markup tool that does the work for them.
  *
  * Reached via in-content links from /automated-seo-for-small-business/,
@@ -23,7 +23,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"@type": "Article",
 	"headline": "Schema Markup Tool for Small Business",
 	"description": "Rynk adds schema markup to your small business website automatically - LocalBusiness, FAQPage, Article, and more - so Google and AI assistants can cite your business.",
-	"url": "<?php echo esc_url( home_url( '/schema-markup-tool/' ) ); ?>",
+	"url": "<?php echo esc_url( home_url( '/blog/schema-markup-tool/' ) ); ?>",
 	"publisher": {
 		"@type": "Organization",
 		"name": "Rynk",
@@ -75,6 +75,8 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			<?php // Breadcrumb. ?>
 			<nav class="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-brand-textMute" aria-label="Breadcrumb">
 				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="transition-colors hover:text-brand-text">Home</a>
+				<span aria-hidden="true">/</span>
+				<a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>" class="transition-colors hover:text-brand-text">Blog</a>
 				<span aria-hidden="true">/</span>
 				<span class="text-brand-violetSoft">Schema Markup Tool</span>
 			</nav>
@@ -222,7 +224,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					When a customer asks ChatGPT or Perplexity which plumber, restaurant, or salon to use, the AI assembles its answer from sources it can interpret with confidence. Schema markup is one of the clearest signals that tells an AI what your business does, where it operates, and what questions it answers. Businesses without it are harder to cite accurately and are more likely to be skipped in favour of competitors whose sites are better structured.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					This is the core idea behind answer engine optimization and <a href="<?php echo esc_url( home_url( '/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a>. Both practices rely on schema as a foundation. Rynk builds that foundation automatically, alongside the content and technical fixes that complete the picture.
+					This is the core idea behind answer engine optimization and <a href="<?php echo esc_url( home_url( '/blog/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a>. Both practices rely on schema as a foundation. Rynk builds that foundation automatically, alongside the content and technical fixes that complete the picture.
 				</p>
 
 				<div class="mt-8 grid gap-4 sm:grid-cols-2">

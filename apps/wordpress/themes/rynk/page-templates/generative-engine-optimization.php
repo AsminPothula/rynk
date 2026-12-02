@@ -2,7 +2,7 @@
 /**
  * Template Name: Rynk GEO - Generative Engine Optimization for Local Businesses
  *
- * /generative-engine-optimization/
+ * /blog/generative-engine-optimization/
  *
  * @package rynk-ai
  */
@@ -18,7 +18,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"@type": "Article",
 	"headline": "Generative Engine Optimization (GEO) for Local Businesses",
 	"description": "GEO helps local businesses get cited in AI-generated answers from ChatGPT, Gemini, and Perplexity. Rynk automates GEO alongside SEO so you rank on Google and AI search.",
-	"url": "<?php echo esc_url( home_url( '/generative-engine-optimization/' ) ); ?>",
+	"url": "<?php echo esc_url( home_url( '/blog/generative-engine-optimization/' ) ); ?>",
 	"publisher": {
 		"@type": "Organization",
 		"name": "Rynk",
@@ -70,6 +70,8 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			<?php // Breadcrumb. ?>
 			<nav class="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-brand-textMute" aria-label="Breadcrumb">
 				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="transition-colors hover:text-brand-text">Home</a>
+				<span aria-hidden="true">/</span>
+				<a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>" class="transition-colors hover:text-brand-text">Blog</a>
 				<span aria-hidden="true">/</span>
 				<span class="text-brand-violetSoft">Generative Engine Optimization</span>
 			</nav>

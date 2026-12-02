@@ -2,7 +2,7 @@
 /**
  * Template Name: Rynk - Why Isn't My Business Showing Up on Google?
  *
- * /why-isnt-my-business-showing-up-on-google/
+ * /blog/why-isnt-my-business-showing-up-on-google/
  *
  * Targeted landing page for local business owners who do solid work but
  * cannot figure out why Google is not sending them customers. Reached via
@@ -23,7 +23,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"@type": "Article",
 	"headline": "Why Isn't My Business Showing Up on Google?",
 	"description": "If your business isn't showing up on Google, here are the most common reasons why - and how Rynk fixes them automatically for small local businesses.",
-	"url": "<?php echo esc_url( home_url( '/why-isnt-my-business-showing-up-on-google/' ) ); ?>",
+	"url": "<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>",
 	"publisher": {
 		"@type": "Organization",
 		"name": "Rynk",
@@ -75,6 +75,8 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			<?php // Breadcrumb. ?>
 			<nav class="mb-6 flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.16em] text-brand-textMute" aria-label="Breadcrumb">
 				<a href="<?php echo esc_url( home_url( '/' ) ); ?>" class="transition-colors hover:text-brand-text">Home</a>
+				<span aria-hidden="true">/</span>
+				<a href="<?php echo esc_url( home_url( '/blog/' ) ); ?>" class="transition-colors hover:text-brand-text">Blog</a>
 				<span aria-hidden="true">/</span>
 				<span class="text-brand-violetSoft">Why Isn't My Business Showing Up on Google?</span>
 			</nav>
