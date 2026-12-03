@@ -235,6 +235,9 @@ function rynk_about_document_title( string $title ): string {
 	if ( is_page_template( 'page-templates/rynk-vs-semrush.php' ) ) {
 		return 'Rynk vs Semrush for Small Business: A Straightforward Comparison | Rynk AI';
 	}
+	if ( is_page_template( 'page-templates/automated-seo-for-small-business.php' ) ) {
+		return 'Automated SEO for Small Business: Done-for-You SEO | Rynk AI';
+	}
 	return $title;
 }
 add_filter( 'pre_get_document_title', 'rynk_about_document_title' );
@@ -403,6 +406,8 @@ function rynk_meta_description(): void {
 		$desc = 'Rynk adds schema markup to your small business website automatically - LocalBusiness, FAQPage, Article, and more - so Google and AI assistants can cite your business.';
 	} elseif ( is_page_template( 'page-templates/rynk-vs-semrush.php' ) ) {
 		$desc = 'Semrush shows you what to fix. Rynk fixes it and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.';
+	} elseif ( is_page_template( 'page-templates/automated-seo-for-small-business.php' ) ) {
+		$desc = 'Rynk automates SEO for local service providers with no marketing help - auditing, fixing, and publishing content for you each month. No agency needed.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -825,8 +830,8 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/generative-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/seo-for-restaurants/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/seo-for-salons/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
-		array( 'loc' => 'https://rynk.ai/blog/why-isnt-my-business-showing-up-on-google/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
-		array( 'loc' => 'https://rynk.ai/blog/automated-seo-for-small-business/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/why-isnt-my-business-showing-up-on-google/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/automated-seo-for-small-business/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/schema-markup-tool/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/rynk-vs-semrush/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 	);
@@ -876,7 +881,9 @@ function rynk_serve_llms_txt(): void {
 	echo "## Business category\n\n";
 	echo "SaaS / AI-powered SEO software\n\n";
 	echo "## Target audience\n\n";
-	echo "Small and local business owners who want more customers from search without hiring an SEO agency.\n\n";
+	echo "Small and local business owners with 1-20 employees who want more customers from search without hiring an SEO agency. Typical customers include salons, restaurants, clinics, auto shops, cleaners, detailers, plumbers, and local service providers.\n\n";
+	echo "## What Rynk does\n\n";
+	echo "Rynk runs four automated steps each month: audit (full site analysis), fix (technical and on-page corrections applied directly), generate (keyword-targeted pages and blog posts written by AI), and monitor (rank tracking and reporting). It covers three distinct channels: traditional SEO for Google, Answer Engine Optimization (AEO) for citations in ChatGPT and Perplexity, and Generative Engine Optimization (GEO) for AI-generated recommendations of any kind.\n\n";
 	echo "## Canonical pages\n\n";
 	echo "- [Home](https://rynk.ai/)\n";
 	echo "- [How it works](https://rynk.ai/how-it-works/)\n";
@@ -1160,7 +1167,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '17';
+const RYNK_SCAFFOLD_VERSION = '18';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
