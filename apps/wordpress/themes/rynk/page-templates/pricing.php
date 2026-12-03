@@ -56,7 +56,7 @@ $tier_styles = rynk_tier_styles();
 				class="mt-4 mb-5 text-[16px] leading-[1.75] text-brand-textMute animate-rise"
 				style="animation-delay: 160ms;"
 			>
-				One flat monthly price. Rynk audits your site, publishes new pages, and keeps your rankings moving, without you doing any of the work.
+				For the local business owner who needs to know exactly what they are getting before committing to anything. One flat monthly price. Rynk audits your site, applies technical fixes, publishes new pages, and keeps your rankings moving on Google and in AI-generated recommendations, without you doing any of the work. No agency markup, no long-term contract, no setup fees.
 				Not sure where to start? Read about
 				<a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why local businesses stay invisible on Google</a>
 				and what Rynk does about it. Curious about the people building this?
@@ -153,7 +153,7 @@ $tier_styles = rynk_tier_styles();
 							<span class="italic text-brand-highlight">We build that too.</span>
 						</h2>
 						<p class="mt-4 text-[15px] leading-[1.7] text-brand-textMute">
-							If your business does not yet have a website, or the one you have is not worth optimising, Rynk can build a clean WordPress site with two to three pages, SEO-optimised from day one, for a one-time fee of $499. That gives Rynk a proper foundation to grow from in the first month.
+							If your business does not yet have a website, or the one you have is not worth optimizing, Rynk can build a clean WordPress site with two to three pages, optimized for search from day one, for a one-time fee of $499. That gives Rynk a proper foundation to grow from in the first month.
 						</p>
 					</div>
 
@@ -217,11 +217,11 @@ $tier_styles = rynk_tier_styles();
 					$faqs = array(
 						array(
 							'q' => 'What does the $149 Gold plan actually do each month?',
-							'a' => 'Rynk audits your site, applies technical fixes directly to your WordPress installation, publishes five new hyperlocal pages, five keyword-targeted pages, and updates five existing pages. It also tracks your rankings and compares them to your local competitors. Everything is done for you.',
+							'a' => 'Rynk audits your site, applies technical fixes directly to your WordPress installation, publishes five new hyperlocal pages, five keyword-targeted pages, and updates five existing pages. It adds schema markup, reinforces your Google Business Profile signals, and tracks your rankings against local competitors. Everything is done for you, covering Google search, Maps, and AI-search visibility.',
 						),
 						array(
 							'q' => 'Do I need any SEO knowledge to use Rynk?',
-							'a' => 'None at all. Rynk is built for local business owners who have no SEO background. You connect your site, and Rynk handles the auditing, fixing, writing, and publishing. There is no dashboard to master and no jargon to decode.',
+							'a' => 'None at all. Rynk is built for local business owners with 1-20 employees who have no SEO background and no marketing team. You connect your site and Rynk handles the auditing, fixing, writing, and publishing. There is no dashboard to master and no jargon to decode.',
 						),
 						array(
 							'q' => 'What is the difference between the Gold and Platinum plans?',
@@ -229,7 +229,7 @@ $tier_styles = rynk_tier_styles();
 						),
 						array(
 							'q' => 'What local business SEO software actually works for small businesses?',
-							'a' => 'The tools that produce real results for local businesses are the ones that combine technical SEO, content publishing, and local keyword targeting in one automated system, without requiring the owner to have SEO expertise. Rynk was built specifically for that: one platform, flat monthly pricing, everything applied directly to your site.',
+							'a' => 'The tools that produce real results for local businesses are the ones that apply fixes and publish content automatically, without requiring the owner to become an SEO expert. Rynk is built specifically for hyperlocal small businesses with 1-20 employees, covering technical SEO, content, schema markup, and AI-search optimization in one automated monthly cycle.',
 						),
 						array(
 							'q' => 'Can I cancel if I am not happy?',
@@ -263,7 +263,7 @@ $tier_styles = rynk_tier_styles();
 					"name": "What does the $149 Gold plan actually do each month?",
 					"acceptedAnswer": {
 						"@type": "Answer",
-						"text": "Rynk audits your site, applies technical fixes directly to your WordPress installation, publishes five new hyperlocal pages, five keyword-targeted pages, and updates five existing pages. It also tracks your rankings and compares them to your local competitors. Everything is done for you."
+						"text": "Rynk audits your site, applies technical fixes directly to your WordPress installation, publishes five new hyperlocal pages, five keyword-targeted pages, and updates five existing pages. It adds schema markup, reinforces your Google Business Profile signals, and tracks your rankings against local competitors. Everything is done for you, covering Google search, Maps, and AI-search visibility."
 					}
 				},
 				{
@@ -271,7 +271,7 @@ $tier_styles = rynk_tier_styles();
 					"name": "Do I need any SEO knowledge to use Rynk?",
 					"acceptedAnswer": {
 						"@type": "Answer",
-						"text": "None at all. Rynk is built for local business owners who have no SEO background. You connect your site, and Rynk handles the auditing, fixing, writing, and publishing. There is no dashboard to master and no jargon to decode."
+						"text": "None at all. Rynk is built for local business owners with 1-20 employees who have no SEO background and no marketing team. You connect your site and Rynk handles the auditing, fixing, writing, and publishing. There is no dashboard to master and no jargon to decode."
 					}
 				},
 				{
@@ -287,7 +287,7 @@ $tier_styles = rynk_tier_styles();
 					"name": "What local business SEO software actually works for small businesses?",
 					"acceptedAnswer": {
 						"@type": "Answer",
-						"text": "The tools that produce real results for local businesses are the ones that combine technical SEO, content publishing, and local keyword targeting in one automated system, without requiring the owner to have SEO expertise. Rynk was built specifically for that: one platform, flat monthly pricing, everything applied directly to your site."
+						"text": "The tools that produce real results for local businesses are the ones that apply fixes and publish content automatically, without requiring the owner to become an SEO expert. Rynk is built specifically for hyperlocal small businesses with 1-20 employees, covering technical SEO, content, schema markup, and AI-search optimization in one automated monthly cycle."
 					}
 				},
 				{

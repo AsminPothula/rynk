@@ -34,10 +34,26 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"mainEntity": [
 		{
 			"@type": "Question",
-			"name": "What is AI search engine optimization?",
+			"name": "What is generative engine optimization and do I need it for my local business?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "AI search engine optimization - also called GEO or AEO depending on context - is the practice of structuring your website and digital presence so AI tools like ChatGPT, Gemini, and Perplexity can find, understand, and recommend your business in generated answers. Rynk automates this alongside traditional SEO so local businesses do not have to manage two separate strategies."
+				"text": "Generative engine optimization (GEO) is the practice of structuring your website content and schema so AI tools like ChatGPT, Perplexity, and Gemini cite your business in their generated answers. If customers in your area are using AI assistants to find local businesses (and they increasingly are), GEO is how you show up in those answers. Rynk automates GEO as a distinct capability in every monthly cycle."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How is GEO different from SEO?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "SEO targets a ranking position in a list of search results. GEO targets being cited inside an AI-generated answer. The two reinforce each other: strong SEO signals feed GEO visibility, but GEO requires additional work including structured schema, answer-first content formatting, and consistent entity signals that standard SEO does not cover. Rynk handles both automatically."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How do I rank on Google and get cited by AI assistants at the same time?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Rynk automates both in a single monthly cycle. Technical SEO fixes and keyword-targeted content improve your Google rankings. FAQPage and LocalBusiness schema, answer-first page structure, and consistent entity signals build your GEO and AEO visibility. You do not need to manage the two separately. Rynk covers the full stack from one platform."
 			}
 		},
 		{
@@ -45,7 +61,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			"name": "Can GEO help if I only serve a local area?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "Yes. Local intent is one of the most common reasons people turn to AI assistants - they ask for the best plumber, restaurant, or salon near them. GEO is especially valuable for local businesses because it determines whether an AI names you or a competitor when that question is asked."
+				"text": "Yes. Local intent is one of the most common reasons people turn to AI assistants. They ask for the best plumber, restaurant, or salon near them. GEO is especially valuable for local businesses because it determines whether an AI names you or a competitor when that question is asked."
 			}
 		},
 		{
@@ -140,8 +156,19 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					GEO does not replace local SEO. It adds a layer on top of it. Strong SEO fundamentals feed your GEO visibility. A business that ranks well on Google Maps and has well-structured pages is already partway there. The gap is in the signals that tell an AI system what your business does, who it serves, and why it is a credible recommendation.
 				</p>
-				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					GEO and answer engine optimization (AEO) overlap significantly. AEO focuses on getting your business cited as the direct answer to a question. GEO is the broader practice of making your content easy for AI systems to find, understand, and include in generated responses. Rynk treats both as named, distinct capabilities and automates them together. For businesses also looking for the right local SEO software, Rynk handles the full stack in one platform.
+			</div>
+		</div>
+	</section>
+
+	<?php // H2: GEO and AEO. ?>
+	<section class="px-6 py-8 md:px-10 md:py-10">
+		<div class="mx-auto max-w-screen-xl">
+			<div class="mx-auto max-w-3xl">
+				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
+					GEO and AEO: how they fit together
+				</h2>
+				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
+					GEO and answer engine optimization (AEO) overlap significantly and are often used interchangeably. AEO focuses on getting your business cited as the direct answer to a specific question. GEO is the broader practice of making your content findable and quotable inside AI-generated responses of any kind. Rynk treats both as named, distinct capabilities and automates them together in every monthly cycle, alongside traditional SEO. No separate tool, no extra cost, no additional strategy required from you.
 				</p>
 			</div>
 		</div>
@@ -166,27 +193,27 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						array(
 							'dot'  => 'bg-brand-violet/60',
 							'ring' => 'ring-brand-violet/20',
-							'text' => 'Publishes new pages each month structured around the conversational questions customers ask AI tools.',
+							'text' => 'Publishes new pages each month structured around the conversational questions customers ask AI tools, with direct answers at the top of each section.',
 						),
 						array(
 							'dot'  => 'bg-brand-blue/60',
 							'ring' => 'ring-brand-blue/20',
-							'text' => 'Adds schema markup including FAQPage, LocalBusiness, Article, and SoftwareApplication so AI systems can interpret your pages with confidence.',
+							'text' => 'Adds schema markup including FAQPage, LocalBusiness, Article, and Organization so AI systems can interpret your pages with confidence.',
 						),
 						array(
 							'dot'  => 'bg-brand-emerald/60',
 							'ring' => 'ring-brand-emerald/20',
-							'text' => 'Rewrites existing page content so direct answers appear near the top, not buried in paragraphs.',
+							'text' => 'Rewrites existing page content so answers to common customer questions appear early in each section, where AI tools are most likely to cite them.',
 						),
 						array(
 							'dot'  => 'bg-brand-pink/60',
 							'ring' => 'ring-brand-pink/20',
-							'text' => 'Drafts credibility signals including outreach to external sites and social posts so your business is mentioned beyond your own domain.',
+							'text' => 'Builds consistent entity signals across your site: your business name, type, location, and services mentioned accurately and repeatedly.',
 						),
 						array(
 							'dot'  => 'bg-brand-cyan/60',
 							'ring' => 'ring-brand-cyan/20',
-							'text' => 'Keeps your business information consistent across your website so AI engines see a coherent, trustworthy entity.',
+							'text' => 'Keeps content fresh each month, which matters because AI platforms strongly favor recently updated pages when composing recommendations.',
 						),
 						array(
 							'dot'  => 'bg-white/30',
@@ -208,18 +235,18 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		</div>
 	</section>
 
-	<?php // H2: GEO is built into Rynk. ?>
+	<?php // H2: Why GEO matters more each month. ?>
 	<section class="px-6 py-8 md:px-10 md:py-10">
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-					GEO is built into Rynk, not sold separately
+					Why GEO matters more each month
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Most SEO tools handle traditional rankings. Most GEO tools handle AI visibility. Rynk handles both in one automated platform, priced for a single local business. You do not need to run two separate tools or hire a consultant to coordinate them. Rynk's monthly cycle covers technical SEO, on-page optimization, content publishing, and GEO signals in a single workflow that runs without you.
+					About one in four customers now names an AI platform as their top research tool, ahead of brand websites and review sites. Customers find businesses in three distinct places: classic Google results (SEO), AI Overview answers (AEO), and direct chatbot recommendations (GEO). A local business that optimizes only for traditional search is already missing a growing share of the searches that lead to bookings and calls.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					To understand exactly how that monthly cycle works from audit through to published content, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>. To see what it costs, visit <a href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">pricing</a>.
+					Rynk covers all three channels automatically, every month, for a single local business price starting at $149. For a full look at how the monthly cycle works, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>. To see what it costs, visit <a href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">pricing</a>.
 				</p>
 
 				<?php // Comparison grid. ?>
@@ -284,7 +311,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
 					<div>
 						<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-							Rynk adds GEO to your site automatically.
+							Let Rynk automate your GEO, AEO, and SEO every month in one cycle.
 						</h2>
 						<p class="mt-2 text-[15px] leading-[1.7] text-brand-textMute">
 							Alongside technical SEO and content publishing, one platform, one monthly price.
@@ -320,8 +347,16 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					<?php
 					$faqs = array(
 						array(
-							'q' => 'What is AI search engine optimization?',
-							'a' => 'AI search engine optimization, also called GEO or AEO depending on context, is the practice of structuring your website and digital presence so AI tools like ChatGPT, Gemini, and Perplexity can find, understand, and recommend your business in generated answers. Rynk automates this alongside traditional SEO so local businesses do not have to manage two separate strategies.',
+							'q' => 'What is generative engine optimization and do I need it for my local business?',
+							'a' => 'Generative engine optimization (GEO) is the practice of structuring your website content and schema so AI tools like ChatGPT, Perplexity, and Gemini cite your business in their generated answers. If customers in your area are using AI assistants to find local businesses (and they increasingly are), GEO is how you show up in those answers. Rynk automates GEO as a distinct capability in every monthly cycle.',
+						),
+						array(
+							'q' => 'How is GEO different from SEO?',
+							'a' => 'SEO targets a ranking position in a list of search results. GEO targets being cited inside an AI-generated answer. The two reinforce each other: strong SEO signals feed GEO visibility, but GEO requires additional work including structured schema, answer-first content formatting, and consistent entity signals that standard SEO does not cover. Rynk handles both automatically.',
+						),
+						array(
+							'q' => 'How do I rank on Google and get cited by AI assistants at the same time?',
+							'a' => 'Rynk automates both in a single monthly cycle. Technical SEO fixes and keyword-targeted content improve your Google rankings. FAQPage and LocalBusiness schema, answer-first page structure, and consistent entity signals build your GEO and AEO visibility. You do not need to manage the two separately. Rynk covers the full stack from one platform.',
 						),
 						array(
 							'q' => 'Can GEO help if I only serve a local area?',
