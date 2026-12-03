@@ -14,6 +14,33 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 
 <script type="application/ld+json">
 {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://rynk.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://rynk.ai/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Generative Engine Optimization",
+      "item": "https://rynk.ai/blog/generative-engine-optimization/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
 	"@context": "https://schema.org",
 	"@type": "Article",
 	"headline": "Generative Engine Optimization (GEO) for Local Businesses",
@@ -168,7 +195,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					GEO and AEO: how they fit together
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					GEO and answer engine optimization (AEO) overlap significantly and are often used interchangeably. AEO focuses on getting your business cited as the direct answer to a specific question. GEO is the broader practice of making your content findable and quotable inside AI-generated responses of any kind. Rynk treats both as named, distinct capabilities and automates them together in every monthly cycle, alongside traditional SEO. No separate tool, no extra cost, no additional strategy required from you.
+					GEO and answer engine optimization (AEO) overlap significantly and are often used interchangeably. AEO focuses on getting your business cited as the direct answer to a specific question. GEO is the broader practice of making your content findable and quotable inside AI-generated responses of any kind. Rynk treats both as named, distinct capabilities and automates them together in every monthly cycle, alongside traditional SEO. No separate tool, no extra cost, no additional strategy required from you. For the full picture of <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how Rynk automates GEO and SEO each month</a>, see the how it works page.
 				</p>
 			</div>
 		</div>

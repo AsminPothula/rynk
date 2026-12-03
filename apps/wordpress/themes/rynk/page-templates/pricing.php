@@ -59,7 +59,9 @@ $tier_styles = rynk_tier_styles();
 				For the local business owner who needs to know exactly what they are getting before committing to anything. One flat monthly price. Rynk audits your site, applies technical fixes, publishes new pages, and keeps your rankings moving on Google and in AI-generated recommendations, without you doing any of the work. No agency markup, no long-term contract, no setup fees.
 				Not sure where to start? Read about
 				<a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why local businesses stay invisible on Google</a>
-				and what Rynk does about it. Curious about the people building this?
+				and what Rynk does about it. Want to understand
+				<a href="<?php echo esc_url( home_url( '/blog/automated-seo-for-small-business/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">what automated SEO for small business looks like in practice</a>?
+				Curious about the people building this?
 				<a href="<?php echo esc_url( home_url( '/about/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Meet the team behind Rynk.</a>
 			</p>
 		</div>
