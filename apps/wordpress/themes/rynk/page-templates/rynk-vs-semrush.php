@@ -38,6 +38,30 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"mainEntity": [
 		{
 			"@type": "Question",
+			"name": "Is Rynk an alternative to Semrush for a small local business?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes, but they serve different purposes. Semrush is an SEO research and reporting tool that expects you to act on what it finds. Rynk is a done-for-you automation platform that applies fixes and publishes content itself. For a local business owner with no marketing team, Rynk does the work that Semrush reports on."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "What is the best SEO software for a small business without an agency?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "For a local business with no in-house SEO team and no agency, the right platform is one that applies fixes and publishes content automatically rather than handing you a report. Rynk is built for hyperlocal small businesses with 1-20 employees, starting at $149 per month, covering technical SEO, content, and AI-search optimization in one automated cycle."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Does Rynk optimize for AI search the way Semrush does not?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes. Rynk treats Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) as named, distinct capabilities in every monthly cycle. It publishes answer-first content, adds FAQPage and LocalBusiness schema, and builds the structured signals that make ChatGPT, Perplexity, and Google AI Overviews cite your business. Semrush is a traditional SEO research tool and does not cover AEO or GEO."
+			}
+		},
+		{
+			"@type": "Question",
 			"name": "Is Rynk a Semrush alternative for small businesses?",
 			"acceptedAnswer": {
 				"@type": "Answer",
@@ -49,7 +73,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			"name": "Does Rynk include keyword research like Semrush does?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "Yes. Rynk researches keywords every cycle to identify what your customers are searching for, how hard those terms are to rank for, and what your competitors rank for that you do not. The difference is that Rynk then acts on that research by publishing pages targeting those keywords - you do not need to do anything with the data yourself."
+				"text": "Yes. Rynk researches keywords every cycle to identify what your customers are searching for, how hard those terms are to rank for, and what your competitors rank for that you do not. The difference is that Rynk then acts on that research by publishing pages targeting those keywords. You do not need to do anything with the data yourself."
 			}
 		},
 		{
@@ -57,7 +81,23 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			"name": "What SEO tools are built specifically for local businesses?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "Most major SEO platforms - Semrush, Ahrefs, Moz - are built for agencies and enterprise teams. Rynk is built specifically for hyperlocal small businesses: salons, restaurants, clinics, auto shops, and local service providers with one or a few locations and no in-house SEO resource."
+				"text": "Most major SEO platforms, including Semrush, Ahrefs, and Moz, are built for agencies and enterprise teams. Rynk is built specifically for hyperlocal small businesses: salons, restaurants, clinics, auto shops, and local service providers with one or a few locations and no in-house SEO resource."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How much does Rynk cost compared to Semrush?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Rynk's Gold plan is $149 per month and does the work for you: auditing, fixing, writing, and publishing. Semrush Pro starts at $139.95 per month but requires you or your team to implement everything the tool identifies. For a local business without SEO staff, Rynk delivers far more value at a comparable price."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Does Rynk optimize for AI search like ChatGPT and Perplexity?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes. Rynk includes answer engine optimization and generative engine optimization as part of every monthly cycle, covering both Google rankings and citations in AI-generated answers. Semrush focuses on traditional SEO and does not cover AI search visibility as a built-in capability."
 			}
 		}
 	]
@@ -128,7 +168,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Semrush is a comprehensive SEO research platform used by agencies, in-house SEO teams, and marketing professionals. It audits your site, researches keywords, analyzes competitors, and identifies technical issues. It is excellent at showing you what the problems are. It then expects you, or someone on your team, to fix them, write the content, publish the pages, and monitor the results yourself.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					For a business with a dedicated marketing team or an agency retainer, that model works well. For a local business owner running a salon, a restaurant, or a service route, it means paying for a tool you do not have time to use, and still not getting the SEO done.
+					For a local business owner running a salon, a restaurant, or a service route, it means paying for a tool you do not have time to use, and still not getting the SEO done.
 				</p>
 			</div>
 		</div>
@@ -139,13 +179,13 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-					What Semrush does, and what it expects from you
+					What Semrush does and what it expects from you
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
 					Semrush gives you a detailed picture of your SEO situation: which pages have technical errors, which keywords your competitors rank for, how your backlink profile compares, and what content gaps exist on your site. It is one of the most powerful research tools in SEO. The critical thing to understand is that it stops there. The report is the product. The fixing, the writing, and the publishing are still your job, or your agency's job.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					That is a reasonable product for the right user. A marketing manager at a mid-size company, or an SEO agency managing multiple clients, can take a Semrush report and act on it efficiently. A restaurant owner with 60 covers tonight and no marketing staff cannot.
+					A marketing manager at a mid-size company can take a Semrush report and act on it efficiently. A restaurant owner with 60 covers tonight and no marketing staff cannot.
 				</p>
 			</div>
 		</div>
@@ -160,6 +200,9 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
 					Rynk is a done-for-you platform, not a reporting tool. It audits your site and then applies the fixes itself. It researches keywords and then publishes the pages targeting them. It identifies schema gaps and then adds the structured data. Everything that Semrush puts in a report, Rynk does automatically, directly on your WordPress site, every month.
+				</p>
+				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
+					It also covers three distinct channels that Semrush does not address together: traditional SEO for Google, Answer Engine Optimization (AEO) for ChatGPT and Perplexity citations, and Generative Engine Optimization (GEO) for AI-generated recommendations of any kind.
 				</p>
 			</div>
 
@@ -178,6 +221,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 							'Pro plan at $139.95/mo requires a skilled user',
 							'Learning curve assumes marketing experience',
 							'Does not publish anything to your site',
+							'Does not cover AEO or GEO',
 						);
 						foreach ( $semrush_points as $pt ) :
 						?>
@@ -224,7 +268,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Which tool is right for your business?
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					If you have an in-house SEO person or an agency doing the implementation work for you, Semrush is a powerful research tool and worth the cost. If you are a local business owner with no SEO background and no marketing team, Rynk is the platform that gets the work done without requiring you to become an SEO expert. It audits, fixes, writes, and publishes, every month, automatically, for a single local business price.
+					If you have an in-house SEO person or an agency doing the implementation work for you, Semrush is a powerful research tool and worth the cost. If you are a local business owner with 1&ndash;20 employees, no SEO background, and no marketing team, Rynk is the platform that gets the work done without requiring you to become an SEO expert. It audits, fixes, writes, and publishes, every month, automatically, for a single local business price starting at $149 per month.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search, using <a href="<?php echo esc_url( home_url( '/blog/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a> and answer engine optimization as part of every monthly cycle. Semrush does not cover AI search visibility. For the full picture of what Rynk automates, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>.
@@ -269,7 +313,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
 					<div>
 						<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-							See what Rynk would fix on your site.
+							See how Rynk handles the work that Semrush reports on, automatically, every month.
 						</h2>
 						<p class="mt-2 text-[15px] leading-[1.7] text-brand-textMute">
 							Enter your URL and get an immediate assessment. No signup required.
@@ -305,24 +349,28 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					<?php
 					$faqs = array(
 						array(
-							'q' => 'Is Rynk a Semrush alternative for small businesses?',
-							'a' => 'Rynk and Semrush serve different needs. Semrush is a research and reporting tool that shows you what to fix. Rynk is a done-for-you platform that applies the fixes and publishes the content automatically. For a local business owner with no in-house SEO team, Rynk is the more practical choice.',
+							'q' => 'Is Rynk an alternative to Semrush for a small local business?',
+							'a' => 'Yes, but they serve different purposes. Semrush is an SEO research and reporting tool that expects you to act on what it finds. Rynk is a done-for-you automation platform that applies fixes and publishes content itself. For a local business owner with no marketing team, Rynk does the work that Semrush reports on.',
+						),
+						array(
+							'q' => 'What is the best SEO software for a small business without an agency?',
+							'a' => 'For a local business with no in-house SEO team and no agency, the right platform is one that applies fixes and publishes content automatically rather than handing you a report. Rynk is built for hyperlocal small businesses with 1-20 employees, starting at $149 per month, covering technical SEO, content, and AI-search optimization in one automated cycle.',
+						),
+						array(
+							'q' => 'Does Rynk optimize for AI search the way Semrush does not?',
+							'a' => 'Yes. Rynk treats Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) as named, distinct capabilities in every monthly cycle. It publishes answer-first content, adds FAQPage and LocalBusiness schema, and builds the structured signals that make ChatGPT, Perplexity, and Google AI Overviews cite your business. Semrush is a traditional SEO research tool and does not cover AEO or GEO.',
 						),
 						array(
 							'q' => 'Does Rynk include keyword research like Semrush does?',
 							'a' => 'Yes. Rynk researches keywords every cycle to identify what your customers are searching for, how hard those terms are to rank for, and what your competitors rank for that you do not. The difference is that Rynk then acts on that research by publishing pages targeting those keywords. You do not need to do anything with the data yourself.',
 						),
 						array(
-							'q' => 'What SEO tools are built specifically for local businesses?',
-							'a' => 'Most major SEO platforms, including Semrush, Ahrefs, and Moz, are built for agencies and enterprise teams. Rynk is built specifically for hyperlocal small businesses: salons, restaurants, clinics, auto shops, and local service providers with one or a few locations and no in-house SEO resource.',
-						),
-						array(
 							'q' => 'How much does Rynk cost compared to Semrush?',
 							'a' => 'Rynk\'s Gold plan is $149 per month and does the work for you: auditing, fixing, writing, and publishing. Semrush Pro starts at $139.95 per month but requires you or your team to implement everything the tool identifies. For a local business without SEO staff, Rynk delivers far more value at a comparable price.',
 						),
 						array(
-							'q' => 'Does Rynk optimize for AI search like ChatGPT and Perplexity?',
-							'a' => 'Yes. Rynk includes answer engine optimization and generative engine optimization as part of every monthly cycle, covering both Google rankings and citations in AI-generated answers. Semrush focuses on traditional SEO and does not cover AI search visibility as a built-in capability.',
+							'q' => 'Can I cancel if I am not happy with Rynk?',
+							'a' => 'Yes. Rynk is a monthly subscription with no long-term contract. If you are not seeing progress, you can cancel at any time.',
 						),
 					);
 					foreach ( $faqs as $faq ) :

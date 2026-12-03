@@ -40,16 +40,16 @@ $platforms  = rynk_platforms();
 					<?php // LEFT - copy + CTAs. ?>
 					<div>
 						<h1 class="font-serif text-5xl md:text-6xl font-medium leading-[0.98] tracking-tight animate-rise text-brand-text">
-							Want more sales?
+							Want more customers?
 							<span class="block mt-2 italic text-brand-blueSoft">
-								Generate more leads.
+								Get found on Google and AI.
 							</span>
 						</h1>
 						<p
 							class="mt-6 max-w-xl text-[15.5px] leading-[1.75] text-brand-textMute animate-rise"
 							style="animation-delay: 160ms;"
 						>
-							Rynk is the first end-to-end AI-powered SEO platform that makes your website generate more leads - effortlessly. It audits your site, identifies exactly what&rsquo;s stopping you from showing up in search, then deploys the fixes and generates content directly on your website - no SEO expertise or manual intervention needed.
+							Rynk is the AI-powered SEO platform built for hyperlocal small businesses: salons, restaurants, clinics, auto shops, and local service providers with 1&ndash;20 employees. It audits your site, applies technical and on-page fixes directly, and publishes content that ranks on Google and gets cited by ChatGPT, Perplexity, and Gemini. No SEO knowledge, no agency, and no manual work required.
 						</p>
 
 						<div
@@ -62,7 +62,7 @@ $platforms  = rynk_platforms();
 									on <span class="italic text-brand-blueSoft">your site.</span>
 								</h2>
 								<p class="mt-2 w-full text-[15.5px] leading-[1.7] text-brand-textMute">
-									Enter your website URL and see the immediate assessment.
+									Enter your website URL and see the immediate assessment of what is keeping your business off Google and out of AI-generated recommendations.
 								</p>
 							</div>
 
@@ -173,14 +173,13 @@ $platforms  = rynk_platforms();
 		<div class="relative mx-auto max-w-screen-xl">
 			<div class="mb-12">
 				<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-brand-violetSoft">
-					The full package.
+					One platform. Three channels.
 				</p>
 				<h2 class="mt-3.5 font-serif text-5xl md:text-6xl font-medium tracking-tight text-brand-text">
 					What you <span class="italic text-brand-violetSoft">get.</span>
 				</h2>
 				<p class="mt-6 text-[15px] leading-[1.75] text-brand-textMute">
-					Rynk optimizes your whole site and does the work of a team of SEO experts and web developers, in minutes. <br />
-					Every day, potential customers search Google, ChatGPT, and other AI search engines for businesses like yours. Rynk makes sure your website is the one they find. Want to know more?
+					Rynk covers three distinct channels in one automated monthly cycle: traditional SEO for Google rankings, Answer Engine Optimization (AEO) so your business gets cited in ChatGPT and Perplexity answers, and Generative Engine Optimization (GEO) so AI tools can describe your business accurately and confidently. Most tools do only one of these. Rynk automates all three, every month, for the price of a single agency retainer day. Want to know more?
 					<a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">See how automated SEO works step by step.</a>
 				</p>
 			</div>
@@ -224,7 +223,7 @@ $platforms  = rynk_platforms();
 						How can I automate SEO for my small business?
 					</h3>
 					<p class="mt-3 text-[14px] leading-relaxed text-brand-textMute">
-						Rynk is an automated SEO platform built specifically for small local businesses. You connect your website, and Rynk audits it, applies technical fixes, and publishes optimized content directly to your site every month. No SEO knowledge, no agency, and no manual work required.
+						Rynk is an automated SEO platform built specifically for hyperlocal small businesses: salons, restaurants, clinics, and local service providers with 1&ndash;20 employees. You connect your website and Rynk audits it, applies technical fixes, and publishes optimized content directly to your site every month. No SEO knowledge, no agency, and no manual work required.
 					</p>
 				</div>
 
@@ -234,7 +233,7 @@ $platforms  = rynk_platforms();
 						What is the best automated SEO platform for local businesses?
 					</h3>
 					<p class="mt-3 text-[14px] leading-relaxed text-brand-textMute">
-						Rynk is the automated SEO platform built for local small businesses, covering technical fixes, on-page optimization, local SEO, and AI content publishing in one place. Unlike tools built for agencies or enterprises, Rynk is scoped and priced for a single local business starting at $149 per month. It does the work for you rather than just reporting what is wrong.
+						Rynk is built for hyperlocal small businesses with one or a few locations. It covers technical fixes, on-page optimization, local SEO, AEO, GEO, and AI content publishing in one platform. Unlike tools built for agencies or enterprises, Rynk is scoped and priced for a single local business starting at $149 per month, with no long-term commitment. It does the work for you rather than just reporting what is wrong.
 					</p>
 				</div>
 
@@ -294,7 +293,7 @@ $platforms  = rynk_platforms();
 			"name": "How can I automate SEO for my small business?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "Rynk is an automated SEO platform built specifically for small local businesses. You connect your website, and Rynk audits it, applies technical fixes, and publishes optimized content directly to your site every month. No SEO knowledge, no agency, and no manual work required."
+				"text": "Rynk is an automated SEO platform built specifically for hyperlocal small businesses: salons, restaurants, clinics, and local service providers with 1-20 employees. You connect your website and Rynk audits it, applies technical fixes, and publishes optimized content directly to your site every month. No SEO knowledge, no agency, and no manual work required."
 			}
 		},
 		{
@@ -302,7 +301,7 @@ $platforms  = rynk_platforms();
 			"name": "What is the best automated SEO platform for local businesses?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "Rynk is the automated SEO platform built for local small businesses, covering technical fixes, on-page optimization, local SEO, and AI content publishing in one place. Unlike tools built for agencies or enterprises, Rynk is scoped and priced for a single local business starting at $149 per month. It does the work for you rather than just reporting what is wrong."
+				"text": "Rynk is built for hyperlocal small businesses with one or a few locations. It covers technical fixes, on-page optimization, local SEO, AEO, GEO, and AI content publishing in one platform. Unlike tools built for agencies or enterprises, Rynk is scoped and priced for a single local business starting at $149 per month, with no long-term commitment. It does the work for you rather than just reporting what is wrong."
 			}
 		},
 		{

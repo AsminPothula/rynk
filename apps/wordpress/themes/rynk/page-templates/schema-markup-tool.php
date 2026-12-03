@@ -39,6 +39,30 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"mainEntity": [
 		{
 			"@type": "Question",
+			"name": "What is schema markup and why does my business need it?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Schema markup is structured code on your website that tells Google, ChatGPT, and other AI tools exactly what your business is and what it offers. Without it, they have to guess from your page text. With it, they can read a clear machine-readable description of your business, which improves your rankings, enables rich results like FAQ dropdowns, and makes AI assistants more likely to cite you."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Can schema markup help my business get cited in ChatGPT?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes. FAQPage and LocalBusiness schema are among the highest-leverage signals for AI citation. AI systems like ChatGPT and Perplexity read FAQ structures preferentially when composing recommendations. Rynk adds and maintains the full set of schema types automatically every month, so your site consistently sends the signals AI assistants look for."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How do I add schema markup to my WordPress site without coding?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Rynk adds schema markup automatically as part of its monthly optimization cycle. It applies LocalBusiness, FAQPage, Article, Organization, and BreadcrumbList schema across your site, keeps them updated as your content changes, and validates them against Google's requirements, all without you touching any code or configuring any plugin."
+			}
+		},
+		{
+			"@type": "Question",
 			"name": "What website optimization tools are available for schema markup?",
 			"acceptedAnswer": {
 				"@type": "Answer",
@@ -126,10 +150,21 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<p class="text-[16px] leading-[1.8] text-brand-textMute">
-					Schema markup is structured data added to your website's code that tells search engines and AI assistants exactly what your business is, what it offers, and how to describe it. Without schema, Google and ChatGPT have to guess from your page text alone. With schema, they read a clear, machine-readable description of your business type, your services, your location, and your answers to common questions.
+					Schema markup is structured data added to your website's code that tells search engines and AI assistants exactly what your business is, what it offers, and how to describe it. Without schema, Google and ChatGPT have to guess from your page text alone. With schema, they read a clear, machine-readable description of your business type, your services, your location, and your answers to common questions. It is one of the most powerful signals for Google rich results and one of the key signals AI assistants use to confidently cite a business.
 				</p>
-				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					Schema markup is one of the most powerful signals for appearing in Google rich results: the star ratings, FAQ dropdowns, and featured boxes you see at the top of search results. It is also one of the key signals AI assistants use to confidently cite a business. And it is one of the most commonly missing elements on small business websites.
+			</div>
+		</div>
+	</section>
+
+	<?php // H2: What schema markup does for a local business. ?>
+	<section class="px-6 py-8 md:px-10 md:py-10">
+		<div class="mx-auto max-w-screen-xl">
+			<div class="mx-auto max-w-3xl">
+				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
+					What schema markup does for a local business
+				</h2>
+				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
+					Schema markup is what enables the star ratings, FAQ dropdowns, and featured boxes you see at the top of Google search results. It is also what allows AI assistants like ChatGPT and Perplexity to cite a business as a confident recommendation rather than a vague mention. For a local business, the right schema tells Google exactly what category of business you are, where you are, what you offer, when you are open, and what questions you answer. Without it, your site is a text document that Google has to interpret. With it, your site is a structured signal that Google and AI tools can read with confidence.
 				</p>
 			</div>
 		</div>
@@ -159,7 +194,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						array(
 							'dot'  => 'bg-brand-blue/60',
 							'ring' => 'ring-brand-blue/20',
-							'text' => 'FAQPage schema on service pages and blog posts: your question-and-answer content structured for Google FAQ rich results.',
+							'text' => 'FAQPage schema on service pages and blog posts: your question-and-answer content structured for Google FAQ rich results and AI citation.',
 						),
 						array(
 							'dot'  => 'bg-brand-emerald/60',
@@ -174,12 +209,12 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						array(
 							'dot'  => 'bg-brand-cyan/60',
 							'ring' => 'ring-brand-cyan/20',
-							'text' => 'SoftwareApplication or Product schema where relevant: for platforms and product-led businesses.',
+							'text' => 'BreadcrumbList schema on every page so Google understands your site structure and shows breadcrumbs in search results.',
 						),
 						array(
 							'dot'  => 'bg-white/30',
 							'ring' => 'ring-white/10',
-							'text' => 'BreadcrumbList schema on every page so Google understands your site structure and shows breadcrumbs in search results.',
+							'text' => 'SoftwareApplication or Product schema where relevant, for platforms and product-led businesses.',
 						),
 					);
 					foreach ( $items as $item ) :
@@ -196,6 +231,20 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		</div>
 	</section>
 
+	<?php // H2: Schema markup and AI search. ?>
+	<section class="px-6 py-8 md:px-10 md:py-10">
+		<div class="mx-auto max-w-screen-xl">
+			<div class="mx-auto max-w-3xl">
+				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
+					Schema markup and AI search: the connection
+				</h2>
+				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
+					AI assistants like ChatGPT and Perplexity strongly favor structured content when composing recommendations. FAQPage schema in particular is one of the highest-leverage AEO signals a local business can add: AI systems read FAQ structures preferentially when deciding which businesses to cite. Rynk adds the full set of schema types that Google and AI assistants look for, keeps them updated as your content changes, and validates them against Google's requirements, all automatically, with no code editor or plugin configuration required from you.
+				</p>
+			</div>
+		</div>
+	</section>
+
 	<?php // H2: No code, no plugin, no developer. ?>
 	<section class="px-6 py-8 md:px-10 md:py-10">
 		<div class="mx-auto max-w-screen-xl">
@@ -204,10 +253,10 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					No code, no plugin, no developer
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Adding schema markup manually requires editing your site's code or configuring a technical plugin. Neither is realistic for a business owner focused on running their business. Rynk adds all required schema types automatically as part of its monthly optimization cycle. It applies them correctly, keeps them updated as your content changes, and validates them against Google's requirements. You never touch the code.
+					Adding schema markup manually requires editing your site's code or configuring a technical plugin correctly. Neither is realistic for a business owner focused on running their business. Rynk adds all required schema types automatically as part of its monthly optimization cycle. It applies them correctly, keeps them updated as your content changes, and validates them against Google's requirements. You never touch the code.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					Schema is part of a broader set of technical fixes Rynk applies automatically. For the full picture of what that covers, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>. If you are evaluating local SEO software options, schema markup is one of the clearest dividing lines between tools that report problems and tools that fix them.
+					Schema is part of a broader set of technical fixes Rynk applies automatically. For the full picture of what that covers, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>. If you are evaluating local SEO software options, schema markup is one of the clearest dividing lines between tools that report problems and tools that fix them. See <a href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">plans starting at $149 per month</a>.
 				</p>
 			</div>
 		</div>
@@ -278,7 +327,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
 					<div>
 						<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-							Rynk adds schema markup to your site automatically.
+							Let Rynk add and maintain schema markup on your site automatically, every month.
 						</h2>
 						<p class="mt-2 text-[15px] leading-[1.7] text-brand-textMute">
 							Alongside every other technical SEO fix, one platform, one monthly price starting at $149.
@@ -314,16 +363,24 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					<?php
 					$faqs = array(
 						array(
+							'q' => 'What is schema markup and why does my business need it?',
+							'a' => 'Schema markup is structured code on your website that tells Google, ChatGPT, and other AI tools exactly what your business is and what it offers. Without it, they have to guess from your page text. With it, they can read a clear machine-readable description of your business, which improves your rankings, enables rich results like FAQ dropdowns, and makes AI assistants more likely to cite you.',
+						),
+						array(
+							'q' => 'Can schema markup help my business get cited in ChatGPT?',
+							'a' => 'Yes. FAQPage and LocalBusiness schema are among the highest-leverage signals for AI citation. AI systems like ChatGPT and Perplexity read FAQ structures preferentially when composing recommendations. Rynk adds and maintains the full set of schema types automatically every month, so your site consistently sends the signals AI assistants look for.',
+						),
+						array(
+							'q' => 'How do I add schema markup to my WordPress site without coding?',
+							'a' => 'Rynk adds schema markup automatically as part of its monthly optimization cycle. It applies LocalBusiness, FAQPage, Article, Organization, and BreadcrumbList schema across your site, keeps them updated as your content changes, and validates them against Google\'s requirements, all without you touching any code or configuring any plugin.',
+						),
+						array(
 							'q' => 'What website optimization tools are available for schema markup?',
 							'a' => 'Most schema tools require you to generate the code manually and paste it into your site. Rynk adds schema markup automatically as part of its full-site optimization, applying LocalBusiness, FAQPage, Article, and Organization schema directly to your WordPress site each month with no manual work from you.',
 						),
 						array(
 							'q' => 'Does schema markup actually help a small business rank higher?',
 							'a' => 'Yes. Schema markup helps Google understand your business type, services, and answers to common questions, which can trigger rich results like FAQ dropdowns and business information panels. It is also a key signal for AI assistants deciding whether to cite your business in generated answers.',
-						),
-						array(
-							'q' => 'What is a structured data SEO tool for small businesses?',
-							'a' => 'A structured data SEO tool adds schema markup to your website so search engines and AI assistants can read it as structured information rather than raw text. Rynk does this automatically for local small businesses as part of its monthly SEO cycle, with no technical knowledge or manual configuration needed.',
 						),
 						array(
 							'q' => 'What schema types does a local service business need?',

@@ -20,7 +20,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 {
 	"@context": "https://schema.org",
 	"@type": "Article",
-	"headline": "SEO for Salons and Spas: Rank Higher, Book More",
+	"headline": "SEO for Salons and Spas: Rank Higher and Book More",
 	"description": "Rynk automates SEO for salons and spas - fixing technical gaps, publishing optimized pages, and getting your business found on Google Maps and AI search automatically.",
 	"url": "<?php echo esc_url( home_url( '/blog/seo-for-salons/' ) ); ?>",
 	"publisher": {
@@ -41,7 +41,23 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			"name": "How do I get my salon to rank higher on Google Maps?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "Google Maps rankings are driven by your Google Business Profile signals and your website's local SEO: consistent business information, service-specific pages, schema markup, and reviews. Rynk reinforces all of these automatically each month without you needing to manage any of it."
+				"text": "Google Maps rankings depend on a fully optimized Google Business Profile, service-specific pages on your website, LocalBusiness schema, and consistent business information across your site and profile. Rynk reinforces all of these signals automatically each month, without you managing any of it manually."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Can ChatGPT and Perplexity recommend my salon?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes, if your site has the structured signals they look for. That means FAQPage schema, LocalBusiness markup, service-specific content, and consistent entity information. Rynk adds all of these as part of its monthly cycle, covering Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) alongside traditional SEO."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "What SEO solutions work best for salons and spas?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Salons and spas need a platform that publishes service-specific pages, adds LocalBusiness and FAQPage schema, reinforces their Google Business Profile, and optimizes for AI-search visibility, all without requiring the owner to have SEO knowledge. Rynk does all of this automatically for $149 per month."
 			}
 		},
 		{
@@ -88,7 +104,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					class="mt-4 font-serif text-4xl md:text-5xl font-medium leading-[1.08] tracking-tight animate-rise"
 					style="animation-delay: 60ms;"
 				>
-					SEO for Salons and Spas: Rank Higher, Book More
+					SEO for Salons and Spas: Rank Higher and Book More
 				</h1>
 				<p
 					class="mt-6 text-[17px] leading-[1.8] text-brand-textMute animate-rise"
@@ -114,7 +130,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					/>
 				</div>
 				<figcaption class="mt-3 text-center font-mono text-[11px] uppercase tracking-[0.14em] text-brand-textMute">
-					The best nail technician in the area will not get the booking if the salon three doors down ranks higher on Google Maps.
+					Rynk builds the structured signals that help a salon like this rank on Google Maps and get cited when customers ask AI assistants for a recommendation.
 				</figcaption>
 			</figure>
 		</div>
@@ -125,7 +141,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<p class="text-[16px] leading-[1.8] text-brand-textMute">
-					When a potential customer searches for a hair salon or spa, Google ranks results based on signals from your website and your Google Business Profile, not on how good your work actually is. A competitor with more content, stronger technical SEO, and better-structured information ranks above you even if your reviews are better. The gap is not quality. It is visibility.
+					The best nail technician in your area will not get the booking if the salon three doors down ranks higher on Google Maps. When a potential customer searches for a hair salon or spa, Google ranks results based on signals from your website and your Google Business Profile, not on how good your work actually is. A competitor with more content, stronger technical SEO, and better-structured information ranks above you even if your reviews are better. The gap is not quality. It is visibility.
 				</p>
 			</div>
 		</div>
@@ -139,7 +155,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Why some salons rank above yours even when yours is better
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Google does not walk through your door. It reads your website. When a customer searches "hair salon near me" or "spa with deep tissue massage in [city]," the businesses that appear at the top have pages that answer those exact queries. They have service-specific pages for each treatment, properly structured headings, schema markup that tells Google what they offer, and a fully optimized Google Business Profile. Most salons have a homepage and a contact page, and that is not enough to compete.
+					Google does not walk through your door. It reads your website. When a customer searches for a hair salon or a spa with a specific treatment, the businesses that appear at the top have pages that answer those exact queries. They have service-specific pages for each treatment, properly structured headings, schema markup that tells Google what they offer, and a fully optimized Google Business Profile. Most salons have a homepage and a contact page, and that is not enough to compete.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					The same gap exists in AI search. When a customer asks ChatGPT or Perplexity for a salon recommendation, businesses with structured FAQ content and consistent local signals get cited. Businesses without them are invisible. Rynk builds both sets of signals automatically, every month, without you writing a word or logging into a dashboard. This is the same visibility gap covered in our guide on <a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why your business is not showing up on Google</a>.
@@ -153,7 +169,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-					What Rynk fixes and publishes for salons and spas
+					What Rynk fixes and publishes for salons and spas each month
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
 					Every month, Rynk runs a complete cycle on your salon's site: audit, fix, generate, publish. Here is exactly what that covers.
@@ -187,7 +203,12 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						array(
 							'dot'  => 'bg-brand-cyan/60',
 							'ring' => 'ring-brand-cyan/20',
-							'text' => 'FAQ content built around the questions customers ask before booking: price, duration, preparation, what to expect.',
+							'text' => 'FAQ content built around the questions customers ask before booking: price, duration, preparation, and what to expect.',
+						),
+						array(
+							'dot'  => 'bg-brand-violet/40',
+							'ring' => 'ring-brand-violet/15',
+							'text' => 'Answer Engine Optimization (AEO) signals built into every page so ChatGPT and Perplexity can cite your salon when customers ask for a recommendation.',
 						),
 						array(
 							'dot'  => 'bg-white/30',
@@ -209,18 +230,18 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		</div>
 	</section>
 
-	<?php // H2: One platform for Google and AI visibility. ?>
+	<?php // H2: One platform for Google, Maps, and AI visibility. ?>
 	<section class="px-6 py-8 md:px-10 md:py-10">
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-					One platform for Google and AI visibility
+					One platform for Google, Maps, and AI search visibility
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Customers who search for a salon now use both Google and AI assistants. Rynk handles both: traditional SEO signals for Google Maps and organic rankings, and AEO and GEO signals for ChatGPT, Perplexity, and Google AI Overviews. Most tools do one or the other. Rynk does both in a single automated monthly workflow, priced at $149 per month for a single location.
+					Customers who search for a salon now use Google, Google Maps, and AI assistants like ChatGPT and Perplexity. Rynk builds the signals for all three in a single automated monthly cycle. It is built for salons and spas with 1-20 staff and one or a few locations, priced for a single business at $149 per month, with no agency and no long-term commitment required.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					Running a salon or spa is a full-time commitment with no spare hours for marketing. Rynk is built for exactly that situation: you connect your site and it handles everything, the audit, the fixes, the content, the publishing, every month on autopilot. No SEO knowledge, no agency, no briefings. For a broader look at how this works across all local service businesses, see our guide on local SEO software for small businesses.
+					Running a salon or spa is a full-time commitment with no spare hours for marketing. Rynk is built for exactly that situation: you connect your site and it handles everything, the audit, the fixes, the content, the publishing, every month on autopilot. No SEO knowledge, no agency, no briefings. For the full picture of what Rynk does each month, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>. For a broader look at why local businesses stay invisible online, see our guide on <a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why your business is not showing up on Google</a>.
 				</p>
 
 				<?php // Comparison grid. ?>
@@ -285,7 +306,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
 					<div>
 						<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-							See what is holding your salon back on Google Maps.
+							Connect your salon website and let Rynk handle the SEO and AI visibility every month.
 						</h2>
 						<p class="mt-2 text-[15px] leading-[1.7] text-brand-textMute">
 							Enter your website URL and Rynk shows you the gaps right away, then starts fixing them automatically.
@@ -322,7 +343,15 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					$faqs = array(
 						array(
 							'q' => 'How do I get my salon to rank higher on Google Maps?',
-							'a' => 'Google Maps rankings are driven by your Google Business Profile signals and your website\'s local SEO: consistent business information, service-specific pages, schema markup, and reviews. Rynk reinforces all of these automatically each month without you needing to manage any of it.',
+							'a' => 'Google Maps rankings depend on a fully optimized Google Business Profile, service-specific pages on your website, LocalBusiness schema, and consistent business information across your site and profile. Rynk reinforces all of these signals automatically each month, without you managing any of it manually.',
+						),
+						array(
+							'q' => 'Can ChatGPT and Perplexity recommend my salon?',
+							'a' => 'Yes, if your site has the structured signals they look for. That means FAQPage schema, LocalBusiness markup, service-specific content, and consistent entity information. Rynk adds all of these as part of its monthly cycle, covering Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) alongside traditional SEO.',
+						),
+						array(
+							'q' => 'What SEO solutions work best for salons and spas?',
+							'a' => 'Salons and spas need a platform that publishes service-specific pages, adds LocalBusiness and FAQPage schema, reinforces their Google Business Profile, and optimizes for AI-search visibility, all without requiring the owner to have SEO knowledge. Rynk does all of this automatically for $149 per month.',
 						),
 						array(
 							'q' => 'Will Rynk write service pages for each of my treatments?',
