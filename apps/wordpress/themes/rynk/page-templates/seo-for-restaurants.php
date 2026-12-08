@@ -18,6 +18,33 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 
 <script type="application/ld+json">
 {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://rynk.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://rynk.ai/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Seo For Restaurants",
+      "item": "https://rynk.ai/blog/seo-for-restaurants/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
 	"@context": "https://schema.org",
 	"@type": "Article",
 	"headline": "SEO for Restaurants: Get Found on Google and AI Search",
@@ -166,7 +193,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					The gap in AI search is especially wide for restaurants. When a customer asks ChatGPT for the best Thai restaurant in their area, only a small fraction of restaurants have the structured signals that make them a confident recommendation. The same gap exists on Google Maps. The restaurants that appear at the top of a local search are not necessarily better than yours. They have more pages, more structured information, and more consistent signals across their website and Google Business Profile. Rynk builds those signals automatically, every month, without you writing a single word or logging into a dashboard.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					This is the same visibility problem that affects every local service business, and it is covered in depth in our guide on <a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why your business is not showing up on Google</a>. For restaurants specifically, the fastest path is an automated platform that handles the SEO work for you. If you run a salon or spa, we also have a dedicated guide on <a href="<?php echo esc_url( home_url( '/blog/seo-for-salons/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">SEO for salons and spas</a> that covers the same approach for beauty businesses.
+					This is the same visibility problem that affects every local service business. Our guide on <a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why your business is not showing up on Google</a> covers the specific gaps in depth. For restaurants specifically, the fastest path is an automated platform that handles the SEO work for you. If you run a salon or spa, we also have a dedicated guide on <a href="<?php echo esc_url( home_url( '/blog/seo-for-salons/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">SEO for salons and spas</a> that covers the same approach for beauty businesses.
 				</p>
 			</div>
 		</div>
@@ -249,7 +276,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Diners now find restaurants on Google Search, Google Maps, and by asking AI assistants for a recommendation. Rynk builds the signals for all three in one monthly cycle. It is scoped for restaurants with 1&ndash;20 staff and one or a few locations, starting at $149 per month, with no agency and no long-term commitment required.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					Running a restaurant is a full-time commitment. Rynk is built for owners who do not have a marketing team, cannot afford an agency, and have no time to learn SEO. You connect your site and Rynk handles everything: the audit, the fixes, the content, the publishing, every month on autopilot. The Gold plan starts at $149 per month, priced for a single location.
+					Running a restaurant is a full-time commitment. Rynk is built for owners who do not have a marketing team, cannot afford an agency, and have no time to learn SEO. You connect your site and Rynk handles everything: the audit, the fixes, the content, the publishing, every month on autopilot. No SEO knowledge, no agency, no briefings. The Gold plan starts at $149 per month, priced for a single location.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search. This is called answer engine optimization, and it is built into every monthly cycle. As part of that, Rynk builds and executes a complete AI content strategy for your restaurant, publishing pages that answer the questions customers ask before booking a table.
