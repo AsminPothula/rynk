@@ -18,6 +18,33 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 
 <script type="application/ld+json">
 {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://rynk.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://rynk.ai/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Automated Seo For Small Business",
+      "item": "https://rynk.ai/blog/automated-seo-for-small-business/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
 	"@context": "https://schema.org",
 	"@type": "Article",
 	"headline": "Automated SEO for Small Business",
@@ -253,7 +280,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					No agency, no technical knowledge, no manual work
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Rynk is built specifically for local service providers with 1-20 employees and no marketing team. It is scoped for a single business location and priced at $149 per month, without a long-term commitment. You connect your website and Rynk handles the rest. The first time you notice is usually when the phone rings more.
+					Rynk is built specifically for local service providers with 1-20 employees and no marketing team. It is scoped for a single business location and <a href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">see Rynk plans built for one local business</a> starting at $149 per month, without a long-term commitment. You connect your website and Rynk handles the rest. The first time you notice is usually when the phone rings more.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					For more on how the platform works step by step, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>. For a direct comparison with tools that only report problems, see <a href="<?php echo esc_url( home_url( '/blog/rynk-vs-semrush/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Rynk vs Semrush</a>.
