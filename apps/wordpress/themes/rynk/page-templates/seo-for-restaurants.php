@@ -38,6 +38,30 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 	"mainEntity": [
 		{
 			"@type": "Question",
+			"name": "How do I get my restaurant to show up on Google when people search for food near them?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "You need service-specific pages targeting the cuisine, dietary options, and occasions customers search for, Restaurant and FAQPage schema, a fully optimized Google Business Profile, and consistent business information across your site and all directories. Rynk builds all of these signals automatically each month, without you writing or configuring anything."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "Can AI search help a restaurant get more bookings?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Yes. When customers ask ChatGPT or Perplexity for a restaurant recommendation, businesses with structured FAQ content, Restaurant schema, and consistent local signals get cited. Rynk builds those signals as a named AEO and GEO capability in every monthly cycle, so your restaurant appears in AI-generated recommendations alongside traditional search results."
+			}
+		},
+		{
+			"@type": "Question",
+			"name": "How is restaurant SEO different from general SEO?",
+			"acceptedAnswer": {
+				"@type": "Answer",
+				"text": "Restaurants need specific schema types like Restaurant and Menu markup, service pages targeting cuisine type and occasion-specific queries, and strong Google Business Profile signals for Maps visibility. Rynk covers all of these automatically for restaurants with 1-20 staff, as part of its full SEO, AEO, and GEO monthly cycle."
+			}
+		},
+		{
+			"@type": "Question",
 			"name": "How do I get my restaurant to show up on Google?",
 			"acceptedAnswer": {
 				"@type": "Answer",
@@ -88,7 +112,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					class="mt-4 font-serif text-4xl md:text-5xl font-medium leading-[1.08] tracking-tight animate-rise"
 					style="animation-delay: 60ms;"
 				>
-					SEO for Restaurants: Get Found When Customers Search
+					SEO for Restaurants: Get Found on Google and AI Search
 				</h1>
 				<p
 					class="mt-6 text-[17px] leading-[1.8] text-brand-textMute animate-rise"
@@ -125,7 +149,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<p class="text-[16px] leading-[1.8] text-brand-textMute">
-					Google does not know your food is excellent from a photo. It knows from the signals your website sends: the page titles, the structured data, the content that answers questions like "does this place have vegetarian options" or "is it good for a birthday dinner." Most restaurant websites have a homepage, a menu PDF, and a contact page - and that is not enough for Google to rank you above the competitor who hired an agency.
+					Google does not know your food is excellent from a photo. It knows from the signals your website sends: the page titles, the structured data, the content that answers questions like "does this place have vegetarian options" or "is it good for a birthday dinner." Most restaurant websites have a homepage, a menu PDF, and a contact page. That is not enough for Google to rank you above the competitor who put in the work on their site.
 				</p>
 			</div>
 		</div>
@@ -139,13 +163,10 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Why restaurants with great food still go unfound online
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					The gap in AI search is especially wide. Research from the SOCi 2026 Local Visibility Index found that 83 percent of restaurants do not appear in AI-generated local recommendations at all. When a customer asks ChatGPT for the best Thai restaurant in their area, only a tiny fraction of restaurants have the structured signals that make them a confident recommendation.
+					The gap in AI search is especially wide for restaurants. When a customer asks ChatGPT for the best Thai restaurant in their area, only a small fraction of restaurants have the structured signals that make them a confident recommendation. The same gap exists on Google Maps. The restaurants that appear at the top of a local search are not necessarily better than yours. They have more pages, more structured information, and more consistent signals across their website and Google Business Profile. Rynk builds those signals automatically, every month, without you writing a single word or logging into a dashboard.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					The same gap exists on Google Maps. The restaurants that appear at the top of a local search are not necessarily better than yours. They have more pages, more structured information, and more consistent signals across their website and Google Business Profile. Rynk builds those signals automatically, every month, without you writing a single word or logging into a dashboard.
-				</p>
-				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					This is the same visibility problem that affects every local service business, and it is covered in depth in our guide on local SEO software for small businesses. For restaurants specifically, the fastest path is an automated platform that handles the SEO work for you. If you run a salon or spa, we also have a dedicated guide on <a href="<?php echo esc_url( home_url( '/blog/seo-for-salons/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">SEO for salons and spas</a> that covers the same approach for beauty businesses.
+					This is the same visibility problem that affects every local service business, and it is covered in depth in our guide on <a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why your business is not showing up on Google</a>. For restaurants specifically, the fastest path is an automated platform that handles the SEO work for you. If you run a salon or spa, we also have a dedicated guide on <a href="<?php echo esc_url( home_url( '/blog/seo-for-salons/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">SEO for salons and spas</a> that covers the same approach for beauty businesses.
 				</p>
 			</div>
 		</div>
@@ -156,7 +177,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-					What Rynk does for a restaurant's online visibility
+					What Rynk does for a restaurant's online visibility each month
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
 					Every month, Rynk runs a complete cycle on your restaurant's site: audit, fix, generate, publish. Here is exactly what that covers.
@@ -170,12 +191,12 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						array(
 							'dot'  => 'bg-brand-violet/60',
 							'ring' => 'ring-brand-violet/20',
-							'text' => 'Publishes new pages targeting the searches your customers make: cuisine type, dietary options, occasion-specific queries.',
+							'text' => 'Publishes new pages targeting the searches your customers make: cuisine type, dietary options, occasion-specific queries, and more.',
 						),
 						array(
 							'dot'  => 'bg-brand-blue/60',
 							'ring' => 'ring-brand-blue/20',
-							'text' => 'Rewrites your page titles and meta descriptions so they match what people actually search for.',
+							'text' => 'Rewrites page titles and meta descriptions so they match what people actually search for when looking for a restaurant.',
 						),
 						array(
 							'dot'  => 'bg-brand-emerald/60',
@@ -190,12 +211,17 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						array(
 							'dot'  => 'bg-brand-cyan/60',
 							'ring' => 'ring-brand-cyan/20',
-							'text' => 'Creates FAQ content that answers the questions customers ask AI assistants before choosing a restaurant.',
+							'text' => 'Creates FAQ content that answers the questions customers ask before booking: price range, parking, reservations, dietary options.',
+						),
+						array(
+							'dot'  => 'bg-brand-violet/40',
+							'ring' => 'ring-brand-violet/15',
+							'text' => 'Builds Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) signals into every page so ChatGPT and Perplexity can recommend your restaurant confidently.',
 						),
 						array(
 							'dot'  => 'bg-white/30',
 							'ring' => 'ring-white/10',
-							'text' => 'Tracks your rankings each month so you can see which searches you are winning.',
+							'text' => 'Tracks your rankings monthly so you can see which searches are bringing in new diners.',
 						),
 					);
 					foreach ( $items as $item ) :
@@ -212,14 +238,17 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		</div>
 	</section>
 
-	<?php // H2: No marketing team required. ?>
+	<?php // H2: One platform for Google, Maps, and AI. ?>
 	<section class="px-6 py-8 md:px-10 md:py-10">
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-					No marketing team required
+					One platform for Google, Maps, and AI recommendations
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
+					Diners now find restaurants on Google Search, Google Maps, and by asking AI assistants for a recommendation. Rynk builds the signals for all three in one monthly cycle. It is scoped for restaurants with 1&ndash;20 staff and one or a few locations, starting at $149 per month, with no agency and no long-term commitment required.
+				</p>
+				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					Running a restaurant is a full-time commitment. Rynk is built for owners who do not have a marketing team, cannot afford an agency, and have no time to learn SEO. You connect your site and Rynk handles everything: the audit, the fixes, the content, the publishing, every month on autopilot. The Gold plan starts at $149 per month, priced for a single location.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
@@ -288,10 +317,10 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
 					<div>
 						<h2 class="font-serif text-3xl md:text-4xl font-medium tracking-tight text-brand-text">
-							See exactly what is keeping your restaurant off the first page.
+							Connect your restaurant website and let Rynk handle the visibility work automatically.
 						</h2>
 						<p class="mt-2 text-[15px] leading-[1.7] text-brand-textMute">
-							Enter your restaurant's website URL and get an immediate assessment, no expertise needed.
+							Enter your restaurant's website URL and get an immediate assessment. No expertise needed.
 						</p>
 					</div>
 					<div class="shrink-0">
@@ -324,6 +353,18 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					<?php
 					$faqs = array(
 						array(
+							'q' => 'How do I get my restaurant to show up on Google when people search for food near them?',
+							'a' => 'You need service-specific pages targeting the cuisine, dietary options, and occasions customers search for, Restaurant and FAQPage schema, a fully optimized Google Business Profile, and consistent business information across your site and all directories. Rynk builds all of these signals automatically each month, without you writing or configuring anything.',
+						),
+						array(
+							'q' => 'Can AI search help a restaurant get more bookings?',
+							'a' => 'Yes. When customers ask ChatGPT or Perplexity for a restaurant recommendation, businesses with structured FAQ content, Restaurant schema, and consistent local signals get cited. Rynk builds those signals as a named AEO and GEO capability in every monthly cycle, so your restaurant appears in AI-generated recommendations alongside traditional search results.',
+						),
+						array(
+							'q' => 'How is restaurant SEO different from general SEO?',
+							'a' => 'Restaurants need specific schema types like Restaurant and Menu markup, service pages targeting cuisine type and occasion-specific queries, and strong Google Business Profile signals for Maps visibility. Rynk covers all of these automatically for restaurants with 1-20 staff, as part of its full SEO, AEO, and GEO monthly cycle.',
+						),
+						array(
 							'q' => 'How do I get my restaurant to show up on Google?',
 							'a' => 'Google ranks restaurants based on the technical signals, content, and structured data on your website, plus your Google Business Profile. Rynk audits your site, fixes the technical gaps, publishes optimized pages targeting the searches your customers make, and reinforces your GBP signals, all automatically each month.',
 						),
@@ -337,7 +378,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						),
 						array(
 							'q' => 'What schema markup does Rynk add for restaurants?',
-							'a' => 'Rynk adds Restaurant, Menu, FAQPage, and LocalBusiness schema markup to your pages. This structured data tells Google and AI assistants exactly what your restaurant offers, where it is located, and what questions it answers - making you eligible for rich results in Google search and more likely to be cited in AI-generated recommendations.',
+							'a' => 'Rynk adds Restaurant, Menu, FAQPage, and LocalBusiness schema markup to your pages. This structured data tells Google and AI assistants exactly what your restaurant offers, where it is located, and what questions it answers, making you eligible for rich results in Google search and more likely to be cited in AI-generated recommendations.',
 						),
 						array(
 							'q' => 'How long before my restaurant starts ranking higher on Google?',

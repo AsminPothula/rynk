@@ -58,24 +58,24 @@ $founder_styles = rynk_founder_styles();
 				>
 					Our <span class="italic text-brand-blueSoft">story.</span>
 				</h1>
+				<p class="mt-4 text-[17px] leading-[1.8] text-brand-textMute animate-rise" style="animation-delay: 100ms;">
+					Built for the hyperlocal small business that does excellent work but stays invisible online because SEO has always belonged to businesses with bigger budgets.
+				</p>
 				<div
 					class="mt-8 space-y-5 text-[16px] leading-[1.8] text-brand-textMute animate-rise"
 					style="animation-delay: 160ms;"
 				>
 					<p>
-						Rynk began because of one problem: small and medium-sized
-						businesses weren&rsquo;t visible online - not because they lacked
-						quality products, but because they lacked quality online
-						presence. Small restaurants, local businesses, and talented
-						creators all have valuable products, but nobody could find them.
+						Rynk started with a specific problem: hyperlocal small businesses with 1&ndash;20 employees and one or a few locations were invisible online. Not because their work was poor, but because online visibility had always required either an agency they could not afford or technical knowledge they did not have. A salon owner losing bookings to a competitor who ranked higher on Google Maps. A restaurant with great food and genuine reviews that never showed up when locals searched for a place to eat. A local plumber or cleaner whose phone was quiet because Google was not sending anyone their way.
 					</p>
 					<p>
-						We built Rynk to solve that: one platform that automates your
-						visibility everywhere customers search, whether that&rsquo;s
-						Google, AI platforms, maps, or local listings. The best product
-						shouldn&rsquo;t lose to better marketing. Learn more about
+						We built Rynk to solve that problem for businesses exactly like those: one automated platform covering traditional SEO, Answer Engine Optimization (AEO), and Generative Engine Optimization (GEO), so a local business gets found on Google, on Google Maps, and inside AI-generated recommendations from ChatGPT, Perplexity, and Gemini. No agency. No jargon. No manual work. The best product should not lose to better marketing.
+					</p>
+					<p>
+						AEO and GEO are distinct, named capabilities in Rynk, not marketing language. AEO is the practice of building the structured signals that make AI assistants cite your business as the direct answer to a question. GEO is the broader practice of making your content findable and quotable across any AI-generated response. Both run automatically in every monthly cycle, alongside the technical SEO and content work. For a full explanation of how the platform works, see
 						<a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how the platform works</a>.
-						We offer <a href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">simple flat-rate plans built for one local business</a>, with no agency and no long-term commitment required.
+						For pricing scoped to a single local business, see
+						<a href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">plans starting at $149 per month</a>.
 					</p>
 				</div>
 			</div>
@@ -102,6 +102,9 @@ $founder_styles = rynk_founder_styles();
 				<h2 class="mt-3 font-serif text-4xl md:text-5xl font-medium tracking-tight">
 					Meet the team.
 				</h2>
+				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute max-w-3xl">
+					Rishik Khandavalli, Co-Founder, focuses on equity research, sector analysis, and business analytics, bringing a rigorous analytical approach to how local businesses compete online. Ashwika Khandavalli, Co-Founder, leads product strategy and go-to-market at Rynk, covering competitive positioning, pricing, and client segmentation across the SEO and AI-visibility space. Asmin Pothula, Technical Lead, holds both a master&rsquo;s and bachelor&rsquo;s degree from the University of Texas at Arlington and owns the platform architecture, engineering, and day-to-day build.
+				</p>
 			</div>
 
 			<div class="grid gap-6 md:grid-cols-3">
@@ -192,6 +195,55 @@ $founder_styles = rynk_founder_styles();
 		</div>
 	</section>
 
+	<?php // WHO RYNK IS BUILT FOR. ?>
+	<section class="relative px-6 py-14 md:px-10 md:py-16">
+		<div
+			aria-hidden="true"
+			class="pointer-events-none absolute -top-10 right-8 h-72 w-72 rounded-full bg-brand-blue/12 blur-3xl animate-float-slow"
+		></div>
+		<div class="relative mx-auto max-w-screen-xl">
+			<div class="mb-10">
+				<p class="font-mono text-[11px] uppercase tracking-[0.18em] text-brand-violetSoft">
+					Who we serve
+				</p>
+				<h2 class="mt-3 font-serif text-4xl md:text-5xl font-medium tracking-tight">
+					Who Rynk is built for.
+				</h2>
+			</div>
+
+			<div class="max-w-3xl space-y-5 text-[16px] leading-[1.8] text-brand-textMute">
+				<p>
+					Rynk is built specifically for hyperlocal small businesses with 1&ndash;20 employees and one or a few locations. The ideal customer is an owner who does excellent work, has no marketing team, cannot afford an agency, and has no SEO background. Salons, spas, restaurants, clinics, auto shops, cleaners, detailers, plumbers, and local service providers of every kind. If you serve a local area and are invisible online, Rynk is built for you.
+				</p>
+				<p>
+					For a practical look at the visibility gaps most local businesses have, see our guide on
+					<a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why your business is not showing up on Google</a>.
+					Or read more about how Rynk generates content for your site in our guide on
+					<a href="<?php echo esc_url( home_url( '/blog/ai-powered-content-generation-for-seo/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">AI-powered content generation for SEO</a>.
+				</p>
+			</div>
+
+			<div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+				<?php
+				$verticals = array(
+					array( 'dot' => 'bg-brand-violet/60', 'ring' => 'ring-brand-violet/20', 'name' => 'Salons and spas' ),
+					array( 'dot' => 'bg-brand-blue/60',   'ring' => 'ring-brand-blue/20',   'name' => 'Restaurants and cafes' ),
+					array( 'dot' => 'bg-brand-emerald/60','ring' => 'ring-brand-emerald/20','name' => 'Clinics and wellness' ),
+					array( 'dot' => 'bg-brand-pink/60',   'ring' => 'ring-brand-pink/20',   'name' => 'Auto shops and detailers' ),
+					array( 'dot' => 'bg-brand-cyan/60',   'ring' => 'ring-brand-cyan/20',   'name' => 'Cleaners and home services' ),
+					array( 'dot' => 'bg-white/30',        'ring' => 'ring-white/10',         'name' => 'Plumbers and tradespeople' ),
+				);
+				foreach ( $verticals as $v ) :
+				?>
+					<div class="<?php echo esc_attr( 'flex items-center gap-3 rounded-2xl bg-white/[0.03] ring-1 ' . $v['ring'] . ' px-5 py-4' ); ?>">
+						<span class="<?php echo esc_attr( 'h-2.5 w-2.5 shrink-0 rounded-full ' . $v['dot'] ); ?>" aria-hidden="true"></span>
+						<span class="font-serif text-[15px] font-medium text-brand-text"><?php echo esc_html( $v['name'] ); ?></span>
+					</div>
+				<?php endforeach; ?>
+			</div>
+		</div>
+	</section>
+
 	<?php // BLOG CALLOUT - internal link to new AI content generation article. ?>
 	<section class="px-6 pb-6 md:px-10 md:pb-8">
 		<div class="mx-auto max-w-screen-xl">
@@ -223,10 +275,10 @@ $founder_styles = rynk_founder_styles();
 			<div class="relative flex flex-col items-start justify-between gap-8 md:flex-row md:items-center">
 				<div>
 					<h3 class="font-serif text-3xl md:text-4xl font-medium tracking-tight">
-						Watch Rynk live <span class="italic text-brand-blueSoft">on your site.</span>
+						See what Rynk finds on your site. <span class="italic text-brand-blueSoft">Enter your URL for an immediate assessment.</span>
 					</h3>
 					<p class="mt-2 text-[15px] text-brand-textMute">
-						Enter your website URL and see the immediate assessment - why your customers aren&rsquo;t finding your site on Google or AI.
+						No signup required. Find out exactly what is keeping your business off Google and out of AI-generated recommendations.
 					</p>
 				</div>
 				<div class="w-full md:ml-10 md:flex-1">
