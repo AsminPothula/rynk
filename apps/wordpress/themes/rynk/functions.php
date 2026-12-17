@@ -407,7 +407,7 @@ function rynk_meta_description(): void {
 	} elseif ( is_page_template( 'page-templates/rynk-vs-semrush.php' ) ) {
 		$desc = 'Semrush shows you what to fix. Rynk fixes it and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.';
 	} elseif ( is_page_template( 'page-templates/automated-seo-for-small-business.php' ) ) {
-		$desc = 'Rynk automates SEO for local service providers with no marketing help - auditing, fixing, and publishing content for you each month. No agency needed.';
+		$desc = 'Rynk automates SEO for local service providers with no marketing help, auditing, fixing, and publishing content every month. No agency, no SEO knowledge needed.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -1167,7 +1167,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '18';
+const RYNK_SCAFFOLD_VERSION = '19';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.

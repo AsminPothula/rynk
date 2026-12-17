@@ -18,6 +18,33 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 
 <script type="application/ld+json">
 {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://rynk.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://rynk.ai/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Rynk Vs Semrush",
+      "item": "https://rynk.ai/blog/rynk-vs-semrush/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
 	"@context": "https://schema.org",
 	"@type": "Article",
 	"headline": "Rynk vs Semrush: Which Is Right for a Small Local Business?",
