@@ -18,6 +18,33 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 
 <script type="application/ld+json">
 {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://rynk.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://rynk.ai/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Rynk vs Semrush",
+      "item": "https://rynk.ai/blog/rynk-vs-semrush/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
 	"@context": "https://schema.org",
 	"@type": "Article",
 	"headline": "Rynk vs Semrush: Which Is Right for a Small Local Business?",
@@ -202,7 +229,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Rynk is a done-for-you platform, not a reporting tool. It audits your site and then applies the fixes itself. It researches keywords and then publishes the pages targeting them. It identifies schema gaps and then adds the structured data. Everything that Semrush puts in a report, Rynk does automatically, directly on your WordPress site, every month.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					It also covers three distinct channels that Semrush does not address together: traditional SEO for Google, Answer Engine Optimization (AEO) for ChatGPT and Perplexity citations, and Generative Engine Optimization (GEO) for AI-generated recommendations of any kind.
+					It also covers three distinct channels that Semrush does not address together: traditional SEO for Google, Answer Engine Optimization (AEO) for ChatGPT and Perplexity citations, and Generative Engine Optimization (GEO) for AI-generated recommendations of any kind. If you want to understand <a href="<?php echo esc_url( home_url( '/blog/automated-seo-for-small-business/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">what automated SEO for small business looks like in practice</a>, that guide walks through exactly what Rynk handles each month.
 				</p>
 			</div>
 

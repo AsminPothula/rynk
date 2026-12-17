@@ -61,6 +61,8 @@ $tier_styles = rynk_tier_styles();
 				<a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why local businesses stay invisible on Google</a>
 				and what Rynk does about it. Want to understand
 				<a href="<?php echo esc_url( home_url( '/blog/automated-seo-for-small-business/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">what automated SEO for small business looks like in practice</a>?
+				See <a href="<?php echo esc_url( home_url( '/blog/seo-for-restaurants/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how Rynk works for restaurants</a>
+				and other local businesses.
 				Curious about the people building this?
 				<a href="<?php echo esc_url( home_url( '/about/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Meet the team behind Rynk.</a>
 			</p>
