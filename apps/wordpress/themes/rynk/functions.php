@@ -99,6 +99,10 @@ function rynk_pages(): array {
 			'title'    => 'AI-Powered SEO Tool for Small Business',
 			'template' => 'page-templates/blog-ai-powered-seo-tool.php',
 		),
+		'blog/content-scaling' => array(
+			'title'    => 'Content Scaling for Local Businesses: How to Publish More Without Doing More',
+			'template' => 'page-templates/blog-content-scaling.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -160,7 +164,8 @@ function rynk_nav_link_class( string $slug ): string {
 		is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ||
 		is_page_template( 'page-templates/blog-ai-content-strategy.php' ) ||
 		is_page_template( 'page-templates/blog-google-business-profile-optimization.php' ) ||
-		is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' )
+		is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' ) ||
+		is_page_template( 'page-templates/blog-content-scaling.php' )
 	) ) {
 		$is_active = true;
 	}
@@ -285,6 +290,9 @@ function rynk_about_document_title( string $title ): string {
 	}
 	if ( is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' ) ) {
 		return 'AI-Powered SEO Tool for Small Business | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-content-scaling.php' ) ) {
+		return 'Content Scaling for Local Businesses | Rynk AI';
 	}
 	return $title;
 }
@@ -468,6 +476,8 @@ function rynk_meta_description(): void {
 		$desc = 'A fully optimized Google Business Profile helps local businesses rank on Google Maps and get cited in AI search. Rynk reinforces your GBP signals automatically each month.';
 	} elseif ( is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' ) ) {
 		$desc = 'Rynk is the AI-powered SEO tool built for local small businesses. It audits your site, applies fixes, and publishes content automatically. No SEO knowledge needed.';
+	} elseif ( is_page_template( 'page-templates/blog-content-scaling.php' ) ) {
+		$desc = 'Content scaling means publishing more optimized pages each month without more work. Rynk automates content scaling for local small businesses so your site keeps growing.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -738,6 +748,17 @@ function rynk_structured_data(): void {
 				'url'   => 'https://rynk.ai/',
 			),
 		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'Content Scaling for Local Businesses',
+			'description' => 'Rynk automates content scaling for local small businesses, publishing up to twenty new optimized pages each month targeting local keywords, service queries, and customer questions, so your site grows in visibility every month without any writing or management from you.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
 	);
 
 	foreach ( $schemas as $schema ) {
@@ -944,6 +965,7 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/ai-content-strategy/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/google-business-profile-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/ai-powered-seo-tool/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/content-scaling/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -1001,6 +1023,7 @@ function rynk_serve_llms_txt(): void {
 	echo "- [About](https://rynk.ai/about/)\n\n";
 	echo "## Blog\n\n";
 	echo "- [Blog](https://rynk.ai/blog/)\n";
+	echo "- [Content Scaling for Local Businesses](https://rynk.ai/blog/content-scaling/)\n";
 	echo "- [AI-Powered SEO Tool for Small Business](https://rynk.ai/blog/ai-powered-seo-tool/)\n";
 	echo "- [Google Business Profile Optimization for Small Business](https://rynk.ai/blog/google-business-profile-optimization/)\n";
 	echo "- [AI Content Strategy for Local Businesses](https://rynk.ai/blog/ai-content-strategy/)\n";
@@ -1283,7 +1306,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '25';
+const RYNK_SCAFFOLD_VERSION = '26';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
@@ -1321,6 +1344,14 @@ add_action( 'init', 'rynk_maybe_scaffold_pages' );
  */
 function rynk_blog_articles(): array {
 	return array(
+		array(
+			'path'     => '/blog/content-scaling/',
+			'title'    => 'Content Scaling for Local Businesses: How to Publish More Without Doing More',
+			'intro'    => 'For the local business owner who understands that more pages means more visibility but has no time, budget, or team to produce them.',
+			'label'    => 'Guide',
+			'image'    => 'blog-content-scaling-1.jpg',
+			'imageAlt' => 'A tidy nail salon station with organized tools, nail polish display, and a clean white surface under bright salon lighting, no clients present',
+		),
 		array(
 			'path'     => '/blog/ai-powered-seo-tool/',
 			'title'    => 'AI-Powered SEO Tool for Small Business',
