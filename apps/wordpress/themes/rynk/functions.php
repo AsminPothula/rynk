@@ -95,6 +95,10 @@ function rynk_pages(): array {
 			'title'    => 'Google Business Profile Optimization for Small Business',
 			'template' => 'page-templates/blog-google-business-profile-optimization.php',
 		),
+		'blog/ai-powered-seo-tool' => array(
+			'title'    => 'AI-Powered SEO Tool for Small Business',
+			'template' => 'page-templates/blog-ai-powered-seo-tool.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -155,7 +159,8 @@ function rynk_nav_link_class( string $slug ): string {
 		is_page_template( 'page-templates/seo-for-auto-shops.php' ) ||
 		is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ||
 		is_page_template( 'page-templates/blog-ai-content-strategy.php' ) ||
-		is_page_template( 'page-templates/blog-google-business-profile-optimization.php' )
+		is_page_template( 'page-templates/blog-google-business-profile-optimization.php' ) ||
+		is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' )
 	) ) {
 		$is_active = true;
 	}
@@ -277,6 +282,9 @@ function rynk_about_document_title( string $title ): string {
 	}
 	if ( is_page_template( 'page-templates/blog-google-business-profile-optimization.php' ) ) {
 		return 'Google Business Profile Optimization for Small Business | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' ) ) {
+		return 'AI-Powered SEO Tool for Small Business | Rynk AI';
 	}
 	return $title;
 }
@@ -458,6 +466,8 @@ function rynk_meta_description(): void {
 		$desc = 'A practical AI content strategy for small local businesses: what to publish, how often, and how Rynk does it automatically so you rank on Google and get cited by ChatGPT.';
 	} elseif ( is_page_template( 'page-templates/blog-google-business-profile-optimization.php' ) ) {
 		$desc = 'A fully optimized Google Business Profile helps local businesses rank on Google Maps and get cited in AI search. Rynk reinforces your GBP signals automatically each month.';
+	} elseif ( is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' ) ) {
+		$desc = 'Rynk is the AI-powered SEO tool built for local small businesses. It audits your site, applies fixes, and publishes content automatically. No SEO knowledge needed.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -717,6 +727,17 @@ function rynk_structured_data(): void {
 				'url'   => 'https://rynk.ai/',
 			),
 		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'AI-Powered SEO Tool for Small Business',
+			'description' => 'Rynk is an AI-powered SEO tool that audits your website, applies technical fixes, and publishes keyword-targeted content automatically for local small businesses with no marketing team.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
 	);
 
 	foreach ( $schemas as $schema ) {
@@ -922,6 +943,7 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/answer-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/ai-content-strategy/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/google-business-profile-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/ai-powered-seo-tool/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -979,6 +1001,7 @@ function rynk_serve_llms_txt(): void {
 	echo "- [About](https://rynk.ai/about/)\n\n";
 	echo "## Blog\n\n";
 	echo "- [Blog](https://rynk.ai/blog/)\n";
+	echo "- [AI-Powered SEO Tool for Small Business](https://rynk.ai/blog/ai-powered-seo-tool/)\n";
 	echo "- [Google Business Profile Optimization for Small Business](https://rynk.ai/blog/google-business-profile-optimization/)\n";
 	echo "- [AI Content Strategy for Local Businesses](https://rynk.ai/blog/ai-content-strategy/)\n";
 	echo "- [Answer Engine Optimization (AEO) for Small Business](https://rynk.ai/blog/answer-engine-optimization/)\n";
@@ -1260,7 +1283,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '24';
+const RYNK_SCAFFOLD_VERSION = '25';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
@@ -1298,6 +1321,14 @@ add_action( 'init', 'rynk_maybe_scaffold_pages' );
  */
 function rynk_blog_articles(): array {
 	return array(
+		array(
+			'path'     => '/blog/ai-powered-seo-tool/',
+			'title'    => 'AI-Powered SEO Tool for Small Business',
+			'intro'    => 'For the small business owner who keeps reading about AI SEO tools but cannot find one that actually does the work instead of handing you a report.',
+			'label'    => 'Guide',
+			'image'    => 'blog-ai-powered-seo-tool-1.jpg',
+			'imageAlt' => 'A clean restaurant kitchen pass-through with two finished dishes ready under warm heat lamps, stainless steel surfaces, no people, well-organized and professional',
+		),
 		array(
 			'path'     => '/blog/google-business-profile-optimization/',
 			'title'    => 'Google Business Profile Optimization for Small Business',

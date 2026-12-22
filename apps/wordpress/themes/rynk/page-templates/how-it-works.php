@@ -112,7 +112,7 @@ $tint_styles = rynk_tint_styles();
 					Built in 4 steps.
 				</h2>
 				<p class="mt-5 text-[15px] leading-[1.75] text-brand-textMute">
-					Rynk audits your site, fixes what&rsquo;s broken, generates and publishes new content, and monitors what happens next. The same four steps, running on autopilot every month.
+					Rynk audits your site, fixes what&rsquo;s broken, generates and publishes new content, and monitors what happens next. The same four steps, running on autopilot every month. If you want to see how the underlying <a href="<?php echo esc_url( home_url( '/blog/ai-powered-seo-tool/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">AI-powered SEO tool for small business</a> works in practice, our blog walks through the full process.
 				</p>
 			</div>
 
@@ -263,7 +263,12 @@ $tint_styles = rynk_tint_styles();
 						href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>"
 						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
 					>answer engine optimization (AEO) for small business</a>
-					helps your pages get cited in AI-generated answers from ChatGPT and Perplexity.
+					helps your pages get cited in AI-generated answers from ChatGPT and Perplexity. For a broader look at the platform, see our overview of the
+					<a
+						href="<?php echo esc_url( home_url( '/blog/ai-powered-seo-tool/' ) ); ?>"
+						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
+					>AI-powered SEO tool for small business</a>
+					and what it does each month.
 				</p>
 			</div>
 		</div>
