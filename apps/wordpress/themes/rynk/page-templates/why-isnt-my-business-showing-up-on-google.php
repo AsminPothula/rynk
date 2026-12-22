@@ -126,7 +126,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<p class="text-[16px] leading-[1.8] text-brand-textMute">
-					If your business is not showing up on Google, the problem is almost never that you are doing bad work. It is that your website is missing the signals Google needs to rank it confidently. Most local business websites have the same set of gaps, and all of them are fixable.
+					If your business is not showing up on Google, the problem is almost never that you are doing bad work. It is that your website is missing the signals Google needs to rank it confidently. Most local business websites have the same set of gaps, and all of them are fixable. For a broader walkthrough of everything involved, see our complete guide on <a href="<?php echo esc_url( home_url( '/blog/how-to-get-local-business-found-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how to get your small local business found on Google</a>.
 				</p>
 			</div>
 		</div>

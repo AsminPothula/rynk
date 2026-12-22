@@ -107,6 +107,10 @@ function rynk_pages(): array {
 			'title'    => 'Local Business SEO Software: What to Look For',
 			'template' => 'page-templates/blog-local-business-seo-software.php',
 		),
+		'blog/how-to-get-local-business-found-on-google' => array(
+			'title'    => 'How to Get Your Small Local Business Found on Google',
+			'template' => 'page-templates/blog-how-to-get-local-business-found-on-google.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -170,7 +174,8 @@ function rynk_nav_link_class( string $slug ): string {
 		is_page_template( 'page-templates/blog-google-business-profile-optimization.php' ) ||
 		is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' ) ||
 		is_page_template( 'page-templates/blog-content-scaling.php' ) ||
-		is_page_template( 'page-templates/blog-local-business-seo-software.php' )
+		is_page_template( 'page-templates/blog-local-business-seo-software.php' ) ||
+		is_page_template( 'page-templates/blog-how-to-get-local-business-found-on-google.php' )
 	) ) {
 		$is_active = true;
 	}
@@ -301,6 +306,9 @@ function rynk_about_document_title( string $title ): string {
 	}
 	if ( is_page_template( 'page-templates/blog-local-business-seo-software.php' ) ) {
 		return 'Local Business SEO Software: What to Look For | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-how-to-get-local-business-found-on-google.php' ) ) {
+		return 'How to Get Your Small Local Business Found on Google | Rynk AI';
 	}
 	return $title;
 }
@@ -488,6 +496,8 @@ function rynk_meta_description(): void {
 		$desc = 'Content scaling means publishing more optimized pages each month without more work. Rynk automates content scaling for local small businesses so your site keeps growing.';
 	} elseif ( is_page_template( 'page-templates/blog-local-business-seo-software.php' ) ) {
 		$desc = 'The right local business SEO software does the work for you, not just tells you what to do. See what to look for and how Rynk compares for hyperlocal small businesses.';
+	} elseif ( is_page_template( 'page-templates/blog-how-to-get-local-business-found-on-google.php' ) ) {
+		$desc = 'A plain-language guide for local business owners on exactly why Google is not showing your business and what fixes it. No SEO jargon, no agency required.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -780,6 +790,17 @@ function rynk_structured_data(): void {
 				'url'   => 'https://rynk.ai/',
 			),
 		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'How to Get Local Business Found on Google',
+			'description' => 'Rynk helps small local businesses get found on Google by auditing their site, fixing technical gaps, publishing service-specific content, and reinforcing Google Business Profile signals, all automatically each month with no SEO knowledge required.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
 	);
 
 	foreach ( $schemas as $schema ) {
@@ -988,6 +1009,7 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/ai-powered-seo-tool/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/content-scaling/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/local-business-seo-software/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/how-to-get-local-business-found-on-google/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -1045,6 +1067,7 @@ function rynk_serve_llms_txt(): void {
 	echo "- [About](https://rynk.ai/about/)\n\n";
 	echo "## Blog\n\n";
 	echo "- [Blog](https://rynk.ai/blog/)\n";
+	echo "- [How to Get Your Small Local Business Found on Google](https://rynk.ai/blog/how-to-get-local-business-found-on-google/)\n";
 	echo "- [Local Business SEO Software: What to Look For](https://rynk.ai/blog/local-business-seo-software/)\n";
 	echo "- [Content Scaling for Local Businesses](https://rynk.ai/blog/content-scaling/)\n";
 	echo "- [AI-Powered SEO Tool for Small Business](https://rynk.ai/blog/ai-powered-seo-tool/)\n";
@@ -1329,7 +1352,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '27';
+const RYNK_SCAFFOLD_VERSION = '28';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
@@ -1367,6 +1390,14 @@ add_action( 'init', 'rynk_maybe_scaffold_pages' );
  */
 function rynk_blog_articles(): array {
 	return array(
+		array(
+			'path'     => '/blog/how-to-get-local-business-found-on-google/',
+			'title'    => 'How to Get Your Small Local Business Found on Google',
+			'intro'    => 'For the small business owner who has a website, has a Google Business Profile, and still cannot understand why customers are not finding them online.',
+			'label'    => 'Guide',
+			'image'    => 'blog-how-to-get-local-business-found-on-google-1.jpg',
+			'imageAlt' => 'A clean plumbing workshop with copper pipes and fittings organized on a metal workbench under fluorescent lighting, no people, tools laid out neatly',
+		),
 		array(
 			'path'     => '/blog/local-business-seo-software/',
 			'title'    => 'Local Business SEO Software: What to Look For',
