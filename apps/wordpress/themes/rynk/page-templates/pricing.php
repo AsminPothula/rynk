@@ -198,7 +198,11 @@ $tier_styles = rynk_tier_styles();
 						href="<?php echo esc_url( home_url( '/blog/how-to-search-for-a-keyword-on-a-web-page/' ) ); ?>"
 						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
 					>how to search for a keyword on a web page</a>
-					to see the gaps Rynk closes automatically.
+					to see the gaps Rynk closes automatically. Not sure how Rynk compares to other tools you may already use? Read our breakdown of
+					<a
+						href="<?php echo esc_url( home_url( '/blog/rynk-vs-ahrefs/' ) ); ?>"
+						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
+					>Rynk vs Ahrefs and other SEO tools, and which is right for a local business</a>.
 				</p>
 			</div>
 		</div>

@@ -184,7 +184,7 @@ $tint_styles = rynk_tint_styles();
 							Why Google and AI assistants both matter now.
 						</h2>
 						<p class="mt-5 text-[15px] leading-[1.75] text-brand-textMute">
-							More customers are getting recommendations from ChatGPT, Perplexity, and Google AI Overviews before they ever click a search result. Most SEO tools optimise for one or the other. Rynk optimises for both in every cycle, building the trust signals AI assistants look for alongside the technical signals Google requires. This includes <a href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">answer engine optimization (AEO) for small business</a>, ensuring your pages are structured to be cited directly in AI-generated answers.
+							More customers are getting recommendations from ChatGPT, Perplexity, and Google AI Overviews before they ever click a search result. Most SEO tools optimise for one or the other. Rynk optimises for both in every cycle, building the trust signals AI assistants look for alongside the technical signals Google requires. This includes <a href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">answer engine optimization (AEO) for small business</a>, ensuring your pages are structured to be cited directly in AI-generated answers. Wondering how Rynk compares to other SEO tools? See our breakdown of <a href="<?php echo esc_url( home_url( '/blog/rynk-vs-ahrefs/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Rynk vs Ahrefs and other SEO tools, and which is right for a local business</a>.
 						</p>
 					</div>
 					<div class="grid gap-3 sm:grid-cols-2">
@@ -273,7 +273,12 @@ $tint_styles = rynk_tint_styles();
 						href="<?php echo esc_url( home_url( '/blog/local-business-seo-software/' ) ); ?>"
 						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
 					>local business SEO software</a>
-					covers the features that actually move the needle for small and local businesses.
+					covers the features that actually move the needle for small and local businesses. Not sure how Rynk stacks up against tools like Ahrefs? Our comparison of
+					<a
+						href="<?php echo esc_url( home_url( '/blog/rynk-vs-ahrefs/' ) ); ?>"
+						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
+					>Rynk vs Ahrefs and other SEO tools</a>
+					explains which is the better fit for a local business.
 				</p>
 			</div>
 		</div>

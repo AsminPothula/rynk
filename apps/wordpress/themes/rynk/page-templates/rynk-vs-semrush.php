@@ -231,6 +231,9 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					It also covers three distinct channels that Semrush does not address together: traditional SEO for Google, Answer Engine Optimization (AEO) for ChatGPT and Perplexity citations, and Generative Engine Optimization (GEO) for AI-generated recommendations of any kind. If you want to understand <a href="<?php echo esc_url( home_url( '/blog/automated-seo-for-small-business/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">what automated SEO for small business looks like in practice</a>, that guide walks through exactly what Rynk handles each month.
 				</p>
+				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
+					Semrush is not the only established tool that local businesses compare against Rynk. If you are also weighing up Ahrefs, Moz, or other research platforms, see the full breakdown in <a href="<?php echo esc_url( home_url( '/blog/rynk-vs-ahrefs/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Rynk vs Ahrefs and Other SEO Tools: Which Is Right for a Local Business?</a>
+				</p>
 			</div>
 
 			<div class="mx-auto mt-8 max-w-3xl grid gap-4 sm:grid-cols-2">

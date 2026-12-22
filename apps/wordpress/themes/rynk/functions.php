@@ -111,6 +111,10 @@ function rynk_pages(): array {
 			'title'    => 'How to Get Your Small Local Business Found on Google',
 			'template' => 'page-templates/blog-how-to-get-local-business-found-on-google.php',
 		),
+		'blog/rynk-vs-ahrefs' => array(
+			'title'    => 'Rynk vs Ahrefs and Other SEO Tools: Which Is Right for a Local Business?',
+			'template' => 'page-templates/blog-rynk-vs-ahrefs.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -175,7 +179,8 @@ function rynk_nav_link_class( string $slug ): string {
 		is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' ) ||
 		is_page_template( 'page-templates/blog-content-scaling.php' ) ||
 		is_page_template( 'page-templates/blog-local-business-seo-software.php' ) ||
-		is_page_template( 'page-templates/blog-how-to-get-local-business-found-on-google.php' )
+		is_page_template( 'page-templates/blog-how-to-get-local-business-found-on-google.php' ) ||
+		is_page_template( 'page-templates/blog-rynk-vs-ahrefs.php' )
 	) ) {
 		$is_active = true;
 	}
@@ -309,6 +314,9 @@ function rynk_about_document_title( string $title ): string {
 	}
 	if ( is_page_template( 'page-templates/blog-how-to-get-local-business-found-on-google.php' ) ) {
 		return 'How to Get Your Small Local Business Found on Google | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-rynk-vs-ahrefs.php' ) ) {
+		return 'Rynk vs Ahrefs for Small Local Business | Rynk AI';
 	}
 	return $title;
 }
@@ -498,6 +506,8 @@ function rynk_meta_description(): void {
 		$desc = 'The right local business SEO software does the work for you, not just tells you what to do. See what to look for and how Rynk compares for hyperlocal small businesses.';
 	} elseif ( is_page_template( 'page-templates/blog-how-to-get-local-business-found-on-google.php' ) ) {
 		$desc = 'A plain-language guide for local business owners on exactly why Google is not showing your business and what fixes it. No SEO jargon, no agency required.';
+	} elseif ( is_page_template( 'page-templates/blog-rynk-vs-ahrefs.php' ) ) {
+		$desc = 'Ahrefs is a powerful SEO research tool built for professionals. Rynk does the work for you. See how they compare for a local business with no in-house SEO team.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -1010,6 +1020,7 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/content-scaling/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/local-business-seo-software/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/how-to-get-local-business-found-on-google/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/rynk-vs-ahrefs/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -1079,6 +1090,7 @@ function rynk_serve_llms_txt(): void {
 	echo "- [Automated SEO for Small Business](https://rynk.ai/blog/automated-seo-for-small-business/)\n";
 	echo "- [Schema Markup Tool for Small Business](https://rynk.ai/blog/schema-markup-tool/)\n";
 	echo "- [Rynk vs Semrush: Which Is Right for a Small Local Business?](https://rynk.ai/blog/rynk-vs-semrush/)\n";
+	echo "- [Rynk vs Ahrefs and Other SEO Tools: Which Is Right for a Local Business?](https://rynk.ai/blog/rynk-vs-ahrefs/)\n";
 	echo "- [SEO for Restaurants](https://rynk.ai/blog/seo-for-restaurants/)\n";
 	echo "- [SEO for Salons and Spas](https://rynk.ai/blog/seo-for-salons/)\n";
 	echo "- [SEO for Clinics and Healthcare Practices](https://rynk.ai/blog/seo-for-clinics/)\n";
@@ -1352,7 +1364,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '28';
+const RYNK_SCAFFOLD_VERSION = '29';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
@@ -1390,6 +1402,14 @@ add_action( 'init', 'rynk_maybe_scaffold_pages' );
  */
 function rynk_blog_articles(): array {
 	return array(
+		array(
+			'path'     => '/blog/rynk-vs-ahrefs/',
+			'title'    => 'Rynk vs Ahrefs and Other SEO Tools: Which Is Right for a Local Business?',
+			'intro'    => 'For the local service provider who researched Ahrefs and other professional SEO tools and realized they are built for experts, not for a business owner with a full day of actual work ahead.',
+			'label'    => 'Comparison',
+			'image'    => 'blog-rynk-vs-ahrefs-1.jpg',
+			'imageAlt' => 'A small barbershop with two empty barber chairs, mirrors, and shelves of products, warm afternoon light through a window, no people, clean and welcoming',
+		),
 		array(
 			'path'     => '/blog/how-to-get-local-business-found-on-google/',
 			'title'    => 'How to Get Your Small Local Business Found on Google',
