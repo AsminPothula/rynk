@@ -72,7 +72,7 @@ $tint_styles = rynk_tint_styles();
 					The outcomes, up front.
 				</h2>
 				<p class="mt-5 text-[15px] leading-[1.75] text-brand-textMute">
-					Most local businesses are invisible online not because their work is poor, but because their site is missing the technical signals, the content, and the structured information that Google and AI assistants look for. Rynk fixes all three automatically, every month, without you needing to understand any of it. See also <a href="<?php echo esc_url( home_url( '/blog/schema-markup-tool/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how schema markup helps Google and AI assistants find you</a>.
+					Most local businesses are invisible online not because their work is poor, but because their site is missing the technical signals, the content, and the structured information that Google and AI assistants look for. Rynk fixes all three automatically, every month, without you needing to understand any of it. See also <a href="<?php echo esc_url( home_url( '/blog/schema-markup-tool/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how schema markup helps Google and AI assistants find you</a>. Not sure which platform to choose? Our guide to <a href="<?php echo esc_url( home_url( '/blog/local-business-seo-software/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">local business SEO software and what to look for</a> breaks down exactly what matters.
 				</p>
 			</div>
 
@@ -268,7 +268,12 @@ $tint_styles = rynk_tint_styles();
 						href="<?php echo esc_url( home_url( '/blog/ai-powered-seo-tool/' ) ); ?>"
 						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
 					>AI-powered SEO tool for small business</a>
-					and what it does each month.
+					and what it does each month. Choosing the right tool starts with knowing what to look for: our guide to
+					<a
+						href="<?php echo esc_url( home_url( '/blog/local-business-seo-software/' ) ); ?>"
+						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
+					>local business SEO software</a>
+					covers the features that actually move the needle for small and local businesses.
 				</p>
 			</div>
 		</div>
