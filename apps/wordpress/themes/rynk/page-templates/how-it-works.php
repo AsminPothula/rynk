@@ -56,6 +56,7 @@ $tint_styles = rynk_tint_styles();
 			>
 				Rynk runs four steps on autopilot: audit, fix, generate, and monitor. Every month, your site gets stronger on Google and more visible to AI assistants like ChatGPT and Perplexity.
 				Ready to get started? <a href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">See Rynk pricing plans.</a>
+				Want to understand <a href="<?php echo esc_url( home_url( '/blog/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">what generative engine optimization means for local businesses</a>?
 			</p>
 		</div>
 	</section>

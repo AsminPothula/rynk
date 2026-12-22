@@ -18,6 +18,33 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 
 <script type="application/ld+json">
 {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://rynk.ai/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://rynk.ai/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "SEO for Salons",
+      "item": "https://rynk.ai/blog/seo-for-salons/"
+    }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
 	"@context": "https://schema.org",
 	"@type": "Article",
 	"headline": "SEO for Salons and Spas: Rank Higher and Book More",

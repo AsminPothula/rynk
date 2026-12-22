@@ -209,7 +209,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					What Rynk does for GEO each month
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Rynk treats GEO as a distinct, named capability built into every monthly cycle. The same workflow that fixes your technical SEO and publishes new content also builds the signals that AI platforms rely on to cite your business. No separate tool, no extra cost.
+					Rynk treats GEO as a distinct, named capability built into every monthly cycle. The same workflow that fixes your technical SEO and publishes new content also builds the signals that AI platforms rely on to cite your business. No separate tool, no extra cost. A key part of that foundation is <a href="<?php echo esc_url( home_url( '/blog/schema-markup-tool/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how schema markup supports AI citations</a>: structured data tells AI systems exactly what your business does and who it serves, making a confident recommendation far more likely.
 				</p>
 			</div>
 
