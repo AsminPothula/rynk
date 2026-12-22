@@ -83,6 +83,10 @@ function rynk_pages(): array {
 			'title'    => 'AI Content Strategy for Local Businesses',
 			'template' => 'page-templates/blog-ai-content-strategy.php',
 		),
+		'blog/seo-for-clinics' => array(
+			'title'    => 'SEO for Clinics and Healthcare Practices',
+			'template' => 'page-templates/seo-for-clinics.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -139,6 +143,7 @@ function rynk_nav_link_class( string $slug ): string {
 		is_page_template( 'page-templates/rynk-vs-semrush.php' ) ||
 		is_page_template( 'page-templates/seo-for-restaurants.php' ) ||
 		is_page_template( 'page-templates/seo-for-salons.php' ) ||
+		is_page_template( 'page-templates/seo-for-clinics.php' ) ||
 		is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ||
 		is_page_template( 'page-templates/blog-ai-content-strategy.php' )
 	) ) {
@@ -235,6 +240,9 @@ function rynk_about_document_title( string $title ): string {
 	}
 	if ( is_page_template( 'page-templates/seo-for-salons.php' ) ) {
 		return 'SEO for Salons and Spas: Rank Higher and Book More | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/seo-for-clinics.php' ) ) {
+		return 'SEO for Clinics and Healthcare Practices | Rynk AI';
 	}
 	if ( is_page_template( 'page-templates/why-isnt-my-business-showing-up-on-google.php' ) ) {
 		return 'Why Isn\'t My Business Showing Up on Google? | Rynk AI';
@@ -416,6 +424,8 @@ function rynk_meta_description(): void {
 		$desc = 'Rynk automates SEO for restaurants - fixing technical issues, publishing optimized pages, and getting your business cited in ChatGPT and Google AI Overviews automatically.';
 	} elseif ( is_page_template( 'page-templates/seo-for-salons.php' ) ) {
 		$desc = 'Rynk automates SEO for salons and spas - fixing technical gaps, publishing optimized pages, and getting your business found on Google Maps and AI search automatically.';
+	} elseif ( is_page_template( 'page-templates/seo-for-clinics.php' ) ) {
+		$desc = 'Rynk automates SEO for small clinics and healthcare practices - fixing technical gaps, publishing optimized pages, and getting your practice found on Google and AI search.';
 	} elseif ( is_page_template( 'page-templates/why-isnt-my-business-showing-up-on-google.php' ) ) {
 		$desc = 'If your business isn\'t showing up on Google, here are the most common reasons why - and how Rynk fixes them automatically for small local businesses.';
 	} elseif ( is_page_template( 'page-templates/schema-markup-tool.php' ) ) {
@@ -646,6 +656,17 @@ function rynk_structured_data(): void {
 		array(
 			'@context'    => 'https://schema.org',
 			'@type'       => 'Service',
+			'name'        => 'SEO for Clinics and Healthcare Practices',
+			'description' => 'Rynk automates SEO for small clinics and healthcare practices, publishing service-specific pages, adding MedicalBusiness and LocalBusiness schema markup, and building the signals that get your practice found on Google Maps and cited by AI assistants.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
 			'name'        => 'Schema Markup Tool for Small Business',
 			'description' => 'Rynk adds schema markup to small business websites automatically - LocalBusiness, FAQPage, Article, Organization, and BreadcrumbList schema applied directly to WordPress each month with no manual work required.',
 			'provider'    => array(
@@ -850,6 +871,7 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/generative-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/seo-for-restaurants/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/seo-for-salons/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/seo-for-clinics/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/why-isnt-my-business-showing-up-on-google/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/automated-seo-for-small-business/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/schema-markup-tool/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
@@ -922,6 +944,7 @@ function rynk_serve_llms_txt(): void {
 	echo "- [Rynk vs Semrush: Which Is Right for a Small Local Business?](https://rynk.ai/blog/rynk-vs-semrush/)\n";
 	echo "- [SEO for Restaurants](https://rynk.ai/blog/seo-for-restaurants/)\n";
 	echo "- [SEO for Salons and Spas](https://rynk.ai/blog/seo-for-salons/)\n";
+	echo "- [SEO for Clinics and Healthcare Practices](https://rynk.ai/blog/seo-for-clinics/)\n";
 	echo "- [AI-Powered Content Generation for SEO](https://rynk.ai/blog/ai-powered-content-generation-for-seo/)\n";
 	echo "- [How to Search for a Keyword on a Web Page](https://rynk.ai/blog/how-to-search-for-a-keyword-on-a-web-page/)\n\n";
 	echo "## Optional\n\n";
@@ -1191,7 +1214,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '21';
+const RYNK_SCAFFOLD_VERSION = '22';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
@@ -1229,6 +1252,14 @@ add_action( 'init', 'rynk_maybe_scaffold_pages' );
  */
 function rynk_blog_articles(): array {
 	return array(
+		array(
+			'path'     => '/blog/seo-for-clinics/',
+			'title'    => 'SEO for Clinics and Healthcare Practices',
+			'intro'    => 'For the clinic owner or solo practitioner who delivers excellent care but loses patients to larger practices that rank higher on Google.',
+			'label'    => 'Industry',
+			'image'    => 'blog-seo-for-clinics-1.jpg',
+			'imageAlt' => 'A clean clinic reception area with a tidy desk, a small plant, framed certificates on the wall, and warm lighting, no people present',
+		),
 		array(
 			'path'     => '/blog/ai-content-strategy/',
 			'title'    => 'AI Content Strategy for Local Businesses',
