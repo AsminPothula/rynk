@@ -155,7 +155,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'blog-seo-for-auto-shops-1.jpg' ); ?>"
-						alt="A clean auto detailing bay with a freshly washed dark vehicle, shelves of detailing products neatly arranged, bright overhead lighting, no people, shot from the side of the bay"
+						alt="Close-up of a freshly washed dark blue car in a detailing bay with product shelves behind it"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

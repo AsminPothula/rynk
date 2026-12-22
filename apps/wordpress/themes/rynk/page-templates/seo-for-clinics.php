@@ -158,7 +158,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'blog-seo-for-clinics-1.jpg' ); ?>"
-						alt="A clean clinic reception area with a tidy desk, a small plant, framed certificates on the wall, and warm lighting, no people present"
+						alt="A clinic wall with five framed certificates, a clock, and a wall lamp"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

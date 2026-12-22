@@ -130,7 +130,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'blog-google-business-profile-optimization-1.jpg' ); ?>"
-						alt="A well-organized hair salon station with styling tools, product bottles on a shelf, and a clean mirror, warm lighting, no people, shot from directly across the station"
+						alt="A hair salon counter lined with product bottles and brushes, with a person seated beside it"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

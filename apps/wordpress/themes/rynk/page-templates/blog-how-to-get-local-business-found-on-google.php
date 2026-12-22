@@ -130,7 +130,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'blog-how-to-get-local-business-found-on-google-1.jpg' ); ?>"
-						alt="A clean plumbing workshop with copper pipes and fittings organized on a metal workbench under fluorescent lighting, no people, tools laid out neatly"
+						alt="Copper and brass pipe fittings beside wrenches on a metal workbench in a plumbing workshop"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

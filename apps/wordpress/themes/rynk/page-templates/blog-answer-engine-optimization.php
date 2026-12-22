@@ -146,7 +146,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'blog-answer-engine-optimization-1.jpg' ); ?>"
-						alt="A small auto detailing bay with clean product shelves and a freshly polished vehicle, warm overhead lighting, no people, shot from the side showing organized tools and supplies"
+						alt="An auto detailing bay with shelves of cleaning products, a polished black car, and a man standing near the garage door"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"
@@ -192,7 +192,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Why AEO matters more for local businesses than for anyone else
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					About one in four customers now names an AI platform as their top research tool, ahead of brand websites and review sites. When those customers ask an AI assistant for a local recommendation, only businesses with structured, answer-ready content get cited. Most local businesses have none of that in place. That gap is exactly what AEO closes. Rynk automates the full set of AEO signals as a named, distinct capability built into every monthly cycle, covering FAQ schema, LocalBusiness markup, and answer-first page structure, without you writing a word or touching your site.
+					Customers now turn to AI platforms for research alongside brand websites and review sites. When those customers ask an AI assistant for a local recommendation, only businesses with structured, answer-ready content get cited. Most local businesses have none of that in place. That gap is exactly what AEO closes. Rynk automates the full set of AEO signals as a named, distinct capability built into every monthly cycle, covering FAQ schema, LocalBusiness markup, and answer-first page structure, without you writing a word or touching your site.
 				</p>
 			</div>
 		</div>

@@ -129,7 +129,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'blog-ai-powered-seo-tool-1.jpg' ); ?>"
-						alt="A clean restaurant kitchen pass-through with two finished dishes ready under warm heat lamps, stainless steel surfaces, no people, well-organized and professional"
+						alt="A cook working in a restaurant kitchen under two orange pendant lamps"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

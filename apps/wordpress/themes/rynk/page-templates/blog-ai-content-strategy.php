@@ -130,7 +130,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'blog-ai-content-strategy-1.jpg' ); ?>"
-						alt="A tidy plumbing workshop with copper fittings and tools organized on a metal shelf under warm overhead light, no people, clean and professional"
+						alt="Plumbing workshop shelves with copper fittings and jars under a hanging metal lamp"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

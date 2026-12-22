@@ -258,27 +258,7 @@ $tint_styles = rynk_tint_styles();
 						href="<?php echo esc_url( home_url( '/blog/ai-powered-content-generation-for-seo/' ) ); ?>"
 						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
 					>AI-powered content generation</a>
-					closes the gap between what your site says and what your customers search for. You can also learn how
-					<a
-						href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>"
-						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
-					>answer engine optimization (AEO) for small business</a>
-					helps your pages get cited in AI-generated answers from ChatGPT and Perplexity. For a broader look at the platform, see our overview of the
-					<a
-						href="<?php echo esc_url( home_url( '/blog/ai-powered-seo-tool/' ) ); ?>"
-						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
-					>AI-powered SEO tool for small business</a>
-					and what it does each month. Choosing the right tool starts with knowing what to look for: our guide to
-					<a
-						href="<?php echo esc_url( home_url( '/blog/local-business-seo-software/' ) ); ?>"
-						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
-					>local business SEO software</a>
-					covers the features that actually move the needle for small and local businesses. Not sure how Rynk stacks up against tools like Ahrefs? Our comparison of
-					<a
-						href="<?php echo esc_url( home_url( '/blog/rynk-vs-ahrefs/' ) ); ?>"
-						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
-					>Rynk vs Ahrefs and other SEO tools</a>
-					explains which is the better fit for a local business.
+					closes the gap between what your site says and what your customers search for.
 				</p>
 			</div>
 		</div>

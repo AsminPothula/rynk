@@ -145,7 +145,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'blog-content-scaling-1.jpg' ); ?>"
-						alt="A tidy nail salon station with organized tools, nail polish display, and a clean white surface under bright salon lighting, no clients present"
+						alt="A nail salon station with polish bottles and organized tools, with people in the background"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

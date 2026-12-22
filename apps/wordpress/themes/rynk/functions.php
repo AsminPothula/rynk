@@ -1408,7 +1408,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the local service provider who researched Ahrefs and other professional SEO tools and realized they are built for experts, not for a business owner with a full day of actual work ahead.',
 			'label'    => 'Comparison',
 			'image'    => 'blog-rynk-vs-ahrefs-1.jpg',
-			'imageAlt' => 'A small barbershop with two empty barber chairs, mirrors, and shelves of products, warm afternoon light through a window, no people, clean and welcoming',
+			'imageAlt' => 'A small barbershop with two barber chairs, mirrors, and shelves of products',
 		),
 		array(
 			'path'     => '/blog/how-to-get-local-business-found-on-google/',
@@ -1416,7 +1416,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the small business owner who has a website, has a Google Business Profile, and still cannot understand why customers are not finding them online.',
 			'label'    => 'Guide',
 			'image'    => 'blog-how-to-get-local-business-found-on-google-1.jpg',
-			'imageAlt' => 'A clean plumbing workshop with copper pipes and fittings organized on a metal workbench under fluorescent lighting, no people, tools laid out neatly',
+			'imageAlt' => 'Copper and brass pipe fittings beside wrenches on a metal workbench in a plumbing workshop',
 		),
 		array(
 			'path'     => '/blog/local-business-seo-software/',
@@ -1424,7 +1424,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the local service provider who has looked at SEO tools and found them either too expensive, too complicated, or too much work to actually use.',
 			'label'    => 'Guide',
 			'image'    => 'blog-local-business-seo-software-1.jpg',
-			'imageAlt' => 'A residential cleaning supplies kit with a mop, bucket, and spray bottles organized neatly on a tiled floor, bright natural light from a window, no people',
+			'imageAlt' => 'Spray bottles, mops, and blue buckets on a tiled floor beside a window',
 		),
 		array(
 			'path'     => '/blog/content-scaling/',
@@ -1432,7 +1432,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the local business owner who understands that more pages means more visibility but has no time, budget, or team to produce them.',
 			'label'    => 'Guide',
 			'image'    => 'blog-content-scaling-1.jpg',
-			'imageAlt' => 'A tidy nail salon station with organized tools, nail polish display, and a clean white surface under bright salon lighting, no clients present',
+			'imageAlt' => 'A nail salon station with polish bottles and organized tools, with people in the background',
 		),
 		array(
 			'path'     => '/blog/ai-powered-seo-tool/',
@@ -1440,7 +1440,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the small business owner who keeps reading about AI SEO tools but cannot find one that actually does the work instead of handing you a report.',
 			'label'    => 'Guide',
 			'image'    => 'blog-ai-powered-seo-tool-1.jpg',
-			'imageAlt' => 'A clean restaurant kitchen pass-through with two finished dishes ready under warm heat lamps, stainless steel surfaces, no people, well-organized and professional',
+			'imageAlt' => 'A cook working in a restaurant kitchen under two orange pendant lamps',
 		),
 		array(
 			'path'     => '/blog/google-business-profile-optimization/',
@@ -1448,7 +1448,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the local service provider who has a Google Business Profile but cannot understand why competitors keep showing up above them on Google Maps.',
 			'label'    => 'Guide',
 			'image'    => 'blog-google-business-profile-optimization-1.jpg',
-			'imageAlt' => 'A well-organized hair salon station with styling tools, product bottles on a shelf, and a clean mirror, warm lighting, no people, shot from directly across the station',
+			'imageAlt' => 'A hair salon counter lined with product bottles and brushes, with a person seated beside it',
 		),
 		array(
 			'path'     => '/blog/seo-for-auto-shops/',
@@ -1456,7 +1456,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the auto shop owner or mobile detailer who does solid work and has happy customers but cannot figure out why the phone is not ringing from new people.',
 			'label'    => 'Industry',
 			'image'    => 'blog-seo-for-auto-shops-1.jpg',
-			'imageAlt' => 'A clean auto detailing bay with a freshly washed dark vehicle, shelves of detailing products neatly arranged, bright overhead lighting, no people, shot from the side of the bay',
+			'imageAlt' => 'Close-up of a freshly washed dark blue car in a detailing bay with product shelves behind it',
 		),
 		array(
 			'path'     => '/blog/seo-for-clinics/',
@@ -1464,7 +1464,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the clinic owner or solo practitioner who delivers excellent care but loses patients to larger practices that rank higher on Google.',
 			'label'    => 'Industry',
 			'image'    => 'blog-seo-for-clinics-1.jpg',
-			'imageAlt' => 'A clean clinic reception area with a tidy desk, a small plant, framed certificates on the wall, and warm lighting, no people present',
+			'imageAlt' => 'A clinic wall with five framed certificates, a clock, and a wall lamp',
 		),
 		array(
 			'path'     => '/blog/ai-content-strategy/',
@@ -1472,7 +1472,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the small business founder without SEO knowledge who knows they need more content but has no idea where to start or what to write.',
 			'label'    => 'Guide',
 			'image'    => 'blog-ai-content-strategy-1.jpg',
-			'imageAlt' => 'A tidy plumbing workshop with copper fittings and tools organized on a metal shelf under warm overhead light, no people, clean and professional',
+			'imageAlt' => 'Plumbing workshop shelves with copper fittings and jars under a hanging metal lamp',
 		),
 		array(
 			'path'     => '/blog/answer-engine-optimization/',
@@ -1480,7 +1480,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the small business founder who has realized customers now ask ChatGPT for recommendations and worries their business is not in those answers.',
 			'label'    => 'Guide',
 			'image'    => 'blog-answer-engine-optimization-1.jpg',
-			'imageAlt' => 'A small auto detailing bay with clean product shelves and a freshly polished vehicle, warm overhead lighting, no people, shot from the side showing organized tools and supplies',
+			'imageAlt' => 'An auto detailing bay with shelves of cleaning products, a polished black car, and a man standing near the garage door',
 		),
 		array(
 			'path'     => '/blog/why-isnt-my-business-showing-up-on-google/',
