@@ -266,7 +266,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Customers now find local businesses in three places: Google search results, Google Maps, and AI assistants like ChatGPT and Perplexity. The technical fixes and content that make you rank on Google also feed your visibility in AI-generated recommendations, but only when they include the right structured data and answer-first content format.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					Rynk treats Answer Engine Optimization (AEO) and <a href="<?php echo esc_url( home_url( '/blog/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Generative Engine Optimization (GEO)</a> as distinct, named capabilities built into every monthly cycle. You do not need a separate tool or a separate strategy for AI search. It is all automated together.
+					Rynk treats <a href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Answer Engine Optimization (AEO) for small business</a> and <a href="<?php echo esc_url( home_url( '/blog/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Generative Engine Optimization (GEO)</a> as distinct, named capabilities built into every monthly cycle. You do not need a separate tool or a separate strategy for AI search. It is all automated together.
 				</p>
 			</div>
 		</div>

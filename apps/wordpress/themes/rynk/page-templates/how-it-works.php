@@ -184,7 +184,7 @@ $tint_styles = rynk_tint_styles();
 							Why Google and AI assistants both matter now.
 						</h2>
 						<p class="mt-5 text-[15px] leading-[1.75] text-brand-textMute">
-							More customers are getting recommendations from ChatGPT, Perplexity, and Google AI Overviews before they ever click a search result. Most SEO tools optimise for one or the other. Rynk optimises for both in every cycle, building the trust signals AI assistants look for alongside the technical signals Google requires.
+							More customers are getting recommendations from ChatGPT, Perplexity, and Google AI Overviews before they ever click a search result. Most SEO tools optimise for one or the other. Rynk optimises for both in every cycle, building the trust signals AI assistants look for alongside the technical signals Google requires. This includes <a href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">answer engine optimization (AEO) for small business</a>, ensuring your pages are structured to be cited directly in AI-generated answers.
 						</p>
 					</div>
 					<div class="grid gap-3 sm:grid-cols-2">
@@ -258,7 +258,12 @@ $tint_styles = rynk_tint_styles();
 						href="<?php echo esc_url( home_url( '/blog/ai-powered-content-generation-for-seo/' ) ); ?>"
 						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
 					>AI-powered content generation</a>
-					closes the gap between what your site says and what your customers search for.
+					closes the gap between what your site says and what your customers search for. You can also learn how
+					<a
+						href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>"
+						class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors"
+					>answer engine optimization (AEO) for small business</a>
+					helps your pages get cited in AI-generated answers from ChatGPT and Perplexity.
 				</p>
 			</div>
 		</div>

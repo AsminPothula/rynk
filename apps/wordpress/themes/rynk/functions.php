@@ -75,6 +75,10 @@ function rynk_pages(): array {
 			'title'    => 'Rynk vs Semrush: Which Is Right for a Small Local Business?',
 			'template' => 'page-templates/rynk-vs-semrush.php',
 		),
+		'blog/answer-engine-optimization' => array(
+			'title'    => 'Answer Engine Optimization (AEO) for Small Business',
+			'template' => 'page-templates/blog-answer-engine-optimization.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -130,7 +134,8 @@ function rynk_nav_link_class( string $slug ): string {
 		is_page_template( 'page-templates/schema-markup-tool.php' ) ||
 		is_page_template( 'page-templates/rynk-vs-semrush.php' ) ||
 		is_page_template( 'page-templates/seo-for-restaurants.php' ) ||
-		is_page_template( 'page-templates/seo-for-salons.php' )
+		is_page_template( 'page-templates/seo-for-salons.php' ) ||
+		is_page_template( 'page-templates/blog-answer-engine-optimization.php' )
 	) ) {
 		$is_active = true;
 	}
@@ -237,6 +242,9 @@ function rynk_about_document_title( string $title ): string {
 	}
 	if ( is_page_template( 'page-templates/automated-seo-for-small-business.php' ) ) {
 		return 'Automated SEO for Small Business: Done-for-You SEO | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ) {
+		return 'Answer Engine Optimization (AEO) for Small Business | Rynk AI';
 	}
 	return $title;
 }
@@ -408,6 +416,8 @@ function rynk_meta_description(): void {
 		$desc = 'Semrush shows you what to fix. Rynk fixes it and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.';
 	} elseif ( is_page_template( 'page-templates/automated-seo-for-small-business.php' ) ) {
 		$desc = 'Rynk automates SEO for local service providers with no marketing help, auditing, fixing, and publishing content every month. No agency, no SEO knowledge needed.';
+	} elseif ( is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ) {
+		$desc = 'AEO helps local businesses get cited in ChatGPT, Perplexity, and Google AI Overviews. Rynk automates AEO so your business shows up in AI-generated answers, not just search results.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -834,6 +844,7 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/automated-seo-for-small-business/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/schema-markup-tool/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/rynk-vs-semrush/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/answer-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -891,6 +902,7 @@ function rynk_serve_llms_txt(): void {
 	echo "- [About](https://rynk.ai/about/)\n\n";
 	echo "## Blog\n\n";
 	echo "- [Blog](https://rynk.ai/blog/)\n";
+	echo "- [Answer Engine Optimization (AEO) for Small Business](https://rynk.ai/blog/answer-engine-optimization/)\n";
 	echo "- [Why Isn't My Business Showing Up on Google?](https://rynk.ai/blog/why-isnt-my-business-showing-up-on-google/)\n";
 	echo "- [Generative Engine Optimization](https://rynk.ai/blog/generative-engine-optimization/)\n";
 	echo "- [Automated SEO for Small Business](https://rynk.ai/blog/automated-seo-for-small-business/)\n";
@@ -1167,7 +1179,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '19';
+const RYNK_SCAFFOLD_VERSION = '20';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
@@ -1205,6 +1217,14 @@ add_action( 'init', 'rynk_maybe_scaffold_pages' );
  */
 function rynk_blog_articles(): array {
 	return array(
+		array(
+			'path'     => '/blog/answer-engine-optimization/',
+			'title'    => 'Answer Engine Optimization (AEO) for Small Business',
+			'intro'    => 'For the small business founder who has realized customers now ask ChatGPT for recommendations and worries their business is not in those answers.',
+			'label'    => 'Guide',
+			'image'    => 'blog-answer-engine-optimization-1.jpg',
+			'imageAlt' => 'A small auto detailing bay with clean product shelves and a freshly polished vehicle, warm overhead lighting, no people, shot from the side showing organized tools and supplies',
+		),
 		array(
 			'path'     => '/blog/why-isnt-my-business-showing-up-on-google/',
 			'title'    => 'Why Isn\'t My Business Showing Up on Google?',
