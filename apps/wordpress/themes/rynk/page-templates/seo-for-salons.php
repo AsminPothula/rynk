@@ -273,6 +273,9 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					The same approach works across other service-based health and wellness businesses. If you run a clinic or medical practice, see how Rynk handles <a href="<?php echo esc_url( home_url( '/blog/seo-for-clinics/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">SEO for clinics and healthcare practices</a>, covering the unique compliance and local visibility challenges that come with that sector. If you run an auto shop or detailing business, the same automated approach applies: see our guide on <a href="<?php echo esc_url( home_url( '/blog/seo-for-auto-shops/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">SEO for auto shops and detailers</a>.
 				</p>
+				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
+					A strong Google Business Profile is one of the most important ranking factors for salons in local search. Rynk reinforces the signals that support it, but if you want to understand exactly what a well-optimized profile looks like and what to focus on, our guide to <a href="<?php echo esc_url( home_url( '/blog/google-business-profile-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Google Business Profile optimization for small business</a> covers the full process.
+				</p>
 
 				<?php // Comparison grid. ?>
 				<div class="mt-8 grid gap-4 sm:grid-cols-2">

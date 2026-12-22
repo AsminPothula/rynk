@@ -91,6 +91,10 @@ function rynk_pages(): array {
 			'title'    => 'SEO for Auto Shops and Detailers',
 			'template' => 'page-templates/seo-for-auto-shops.php',
 		),
+		'blog/google-business-profile-optimization' => array(
+			'title'    => 'Google Business Profile Optimization for Small Business',
+			'template' => 'page-templates/blog-google-business-profile-optimization.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -150,7 +154,8 @@ function rynk_nav_link_class( string $slug ): string {
 		is_page_template( 'page-templates/seo-for-clinics.php' ) ||
 		is_page_template( 'page-templates/seo-for-auto-shops.php' ) ||
 		is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ||
-		is_page_template( 'page-templates/blog-ai-content-strategy.php' )
+		is_page_template( 'page-templates/blog-ai-content-strategy.php' ) ||
+		is_page_template( 'page-templates/blog-google-business-profile-optimization.php' )
 	) ) {
 		$is_active = true;
 	}
@@ -269,6 +274,9 @@ function rynk_about_document_title( string $title ): string {
 	}
 	if ( is_page_template( 'page-templates/blog-ai-content-strategy.php' ) ) {
 		return 'AI Content Strategy for Local Businesses | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-google-business-profile-optimization.php' ) ) {
+		return 'Google Business Profile Optimization for Small Business | Rynk AI';
 	}
 	return $title;
 }
@@ -448,6 +456,8 @@ function rynk_meta_description(): void {
 		$desc = 'AEO helps local businesses get cited in ChatGPT, Perplexity, and Google AI Overviews. Rynk automates AEO so your business shows up in AI-generated answers, not just search results.';
 	} elseif ( is_page_template( 'page-templates/blog-ai-content-strategy.php' ) ) {
 		$desc = 'A practical AI content strategy for small local businesses: what to publish, how often, and how Rynk does it automatically so you rank on Google and get cited by ChatGPT.';
+	} elseif ( is_page_template( 'page-templates/blog-google-business-profile-optimization.php' ) ) {
+		$desc = 'A fully optimized Google Business Profile helps local businesses rank on Google Maps and get cited in AI search. Rynk reinforces your GBP signals automatically each month.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -696,6 +706,17 @@ function rynk_structured_data(): void {
 				'url'   => 'https://rynk.ai/',
 			),
 		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'Google Business Profile Optimization',
+			'description' => 'Rynk strengthens the website signals that feed Google Business Profile rankings, including LocalBusiness schema, consistent entity information, and service-specific content, so local businesses rank higher on Google Maps and get cited in AI-generated recommendations.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
 	);
 
 	foreach ( $schemas as $schema ) {
@@ -900,6 +921,7 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/rynk-vs-semrush/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/answer-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/ai-content-strategy/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/google-business-profile-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -957,6 +979,7 @@ function rynk_serve_llms_txt(): void {
 	echo "- [About](https://rynk.ai/about/)\n\n";
 	echo "## Blog\n\n";
 	echo "- [Blog](https://rynk.ai/blog/)\n";
+	echo "- [Google Business Profile Optimization for Small Business](https://rynk.ai/blog/google-business-profile-optimization/)\n";
 	echo "- [AI Content Strategy for Local Businesses](https://rynk.ai/blog/ai-content-strategy/)\n";
 	echo "- [Answer Engine Optimization (AEO) for Small Business](https://rynk.ai/blog/answer-engine-optimization/)\n";
 	echo "- [Why Isn't My Business Showing Up on Google?](https://rynk.ai/blog/why-isnt-my-business-showing-up-on-google/)\n";
@@ -1237,7 +1260,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '23';
+const RYNK_SCAFFOLD_VERSION = '24';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
@@ -1275,6 +1298,14 @@ add_action( 'init', 'rynk_maybe_scaffold_pages' );
  */
 function rynk_blog_articles(): array {
 	return array(
+		array(
+			'path'     => '/blog/google-business-profile-optimization/',
+			'title'    => 'Google Business Profile Optimization for Small Business',
+			'intro'    => 'For the local service provider who has a Google Business Profile but cannot understand why competitors keep showing up above them on Google Maps.',
+			'label'    => 'Guide',
+			'image'    => 'blog-google-business-profile-optimization-1.jpg',
+			'imageAlt' => 'A well-organized hair salon station with styling tools, product bottles on a shelf, and a clean mirror, warm lighting, no people, shot from directly across the station',
+		),
 		array(
 			'path'     => '/blog/seo-for-auto-shops/',
 			'title'    => 'SEO for Auto Shops and Detailers',

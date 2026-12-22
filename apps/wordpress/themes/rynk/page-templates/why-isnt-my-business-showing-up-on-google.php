@@ -211,6 +211,9 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					This is the same approach described in detail on the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>. If you are looking for a comparison of local SEO software options, Rynk is one of the few that applies fixes automatically rather than just reporting what is wrong. And if you want your business to show up not just on Google but also in AI assistants like ChatGPT and Perplexity, read our guide on answer engine optimization for small businesses.
 				</p>
+				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
+					Your Google Business Profile is one of the highest-impact places to start. Read our detailed guide on <a href="<?php echo esc_url( home_url( '/blog/google-business-profile-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Google Business Profile optimization for small business</a> to see exactly which fields matter most and how to get your listing working harder for you.
+				</p>
 			</div>
 		</div>
 	</section>
