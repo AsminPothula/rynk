@@ -79,6 +79,10 @@ function rynk_pages(): array {
 			'title'    => 'Answer Engine Optimization (AEO) for Small Business',
 			'template' => 'page-templates/blog-answer-engine-optimization.php',
 		),
+		'blog/ai-content-strategy' => array(
+			'title'    => 'AI Content Strategy for Local Businesses',
+			'template' => 'page-templates/blog-ai-content-strategy.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -135,7 +139,8 @@ function rynk_nav_link_class( string $slug ): string {
 		is_page_template( 'page-templates/rynk-vs-semrush.php' ) ||
 		is_page_template( 'page-templates/seo-for-restaurants.php' ) ||
 		is_page_template( 'page-templates/seo-for-salons.php' ) ||
-		is_page_template( 'page-templates/blog-answer-engine-optimization.php' )
+		is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ||
+		is_page_template( 'page-templates/blog-ai-content-strategy.php' )
 	) ) {
 		$is_active = true;
 	}
@@ -245,6 +250,9 @@ function rynk_about_document_title( string $title ): string {
 	}
 	if ( is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ) {
 		return 'Answer Engine Optimization (AEO) for Small Business | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-ai-content-strategy.php' ) ) {
+		return 'AI Content Strategy for Local Businesses | Rynk AI';
 	}
 	return $title;
 }
@@ -418,6 +426,8 @@ function rynk_meta_description(): void {
 		$desc = 'Rynk automates SEO for local service providers with no marketing help, auditing, fixing, and publishing content every month. No agency, no SEO knowledge needed.';
 	} elseif ( is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ) {
 		$desc = 'AEO helps local businesses get cited in ChatGPT, Perplexity, and Google AI Overviews. Rynk automates AEO so your business shows up in AI-generated answers, not just search results.';
+	} elseif ( is_page_template( 'page-templates/blog-ai-content-strategy.php' ) ) {
+		$desc = 'A practical AI content strategy for small local businesses: what to publish, how often, and how Rynk does it automatically so you rank on Google and get cited by ChatGPT.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -845,6 +855,7 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/schema-markup-tool/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/rynk-vs-semrush/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/answer-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/ai-content-strategy/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -902,6 +913,7 @@ function rynk_serve_llms_txt(): void {
 	echo "- [About](https://rynk.ai/about/)\n\n";
 	echo "## Blog\n\n";
 	echo "- [Blog](https://rynk.ai/blog/)\n";
+	echo "- [AI Content Strategy for Local Businesses](https://rynk.ai/blog/ai-content-strategy/)\n";
 	echo "- [Answer Engine Optimization (AEO) for Small Business](https://rynk.ai/blog/answer-engine-optimization/)\n";
 	echo "- [Why Isn't My Business Showing Up on Google?](https://rynk.ai/blog/why-isnt-my-business-showing-up-on-google/)\n";
 	echo "- [Generative Engine Optimization](https://rynk.ai/blog/generative-engine-optimization/)\n";
@@ -1179,7 +1191,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '20';
+const RYNK_SCAFFOLD_VERSION = '21';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
@@ -1217,6 +1229,14 @@ add_action( 'init', 'rynk_maybe_scaffold_pages' );
  */
 function rynk_blog_articles(): array {
 	return array(
+		array(
+			'path'     => '/blog/ai-content-strategy/',
+			'title'    => 'AI Content Strategy for Local Businesses',
+			'intro'    => 'For the small business founder without SEO knowledge who knows they need more content but has no idea where to start or what to write.',
+			'label'    => 'Guide',
+			'image'    => 'blog-ai-content-strategy-1.jpg',
+			'imageAlt' => 'A tidy plumbing workshop with copper fittings and tools organized on a metal shelf under warm overhead light, no people, clean and professional',
+		),
 		array(
 			'path'     => '/blog/answer-engine-optimization/',
 			'title'    => 'Answer Engine Optimization (AEO) for Small Business',

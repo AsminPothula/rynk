@@ -279,7 +279,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Running a restaurant is a full-time commitment. Rynk is built for owners who do not have a marketing team, cannot afford an agency, and have no time to learn SEO. You connect your site and Rynk handles everything: the audit, the fixes, the content, the publishing, every month on autopilot. No SEO knowledge, no agency, no briefings. The Gold plan starts at $149 per month, priced for a single location.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search. This is called answer engine optimization, and it is built into every monthly cycle. As part of that, Rynk builds and executes a complete AI content strategy for your restaurant, publishing pages that answer the questions customers ask before booking a table.
+					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search. This is called answer engine optimization, and it is built into every monthly cycle. As part of that, Rynk builds and executes a complete <a href="<?php echo esc_url( home_url( '/blog/ai-content-strategy/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">AI content strategy for local businesses</a>, publishing pages that answer the questions customers ask before booking a table.
 				</p>
 
 				<?php // Comparison grid. ?>
