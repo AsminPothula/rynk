@@ -72,7 +72,7 @@ $tint_styles = rynk_tint_styles();
 					The outcomes, up front.
 				</h2>
 				<p class="mt-5 text-[15px] leading-[1.75] text-brand-textMute">
-					Most local businesses are invisible online not because their work is poor, but because their site is missing the technical signals, the content, and the structured information that Google and AI assistants look for. Rynk fixes all three automatically, every month, without you needing to understand any of it. See also <a href="<?php echo esc_url( home_url( '/blog/schema-markup-tool/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how schema markup helps Google and AI assistants find you</a>.
+					Most local businesses are invisible online not because their work is poor, but because their site is missing the technical signals, the content, and the structured information that Google and AI assistants look for. Rynk fixes all three automatically, every month, without you needing to understand any of it. See also <a href="<?php echo esc_url( home_url( '/blog/schema-markup-tool/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how schema markup helps Google and AI assistants find you</a>. Not sure which platform to choose? Our guide to <a href="<?php echo esc_url( home_url( '/blog/local-business-seo-software/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">local business SEO software and what to look for</a> breaks down exactly what matters.
 				</p>
 			</div>
 
@@ -112,7 +112,7 @@ $tint_styles = rynk_tint_styles();
 					Built in 4 steps.
 				</h2>
 				<p class="mt-5 text-[15px] leading-[1.75] text-brand-textMute">
-					Rynk audits your site, fixes what&rsquo;s broken, generates and publishes new content, and monitors what happens next. The same four steps, running on autopilot every month.
+					Rynk audits your site, fixes what&rsquo;s broken, generates and publishes new content, and monitors what happens next. The same four steps, running on autopilot every month. If you want to see how the underlying <a href="<?php echo esc_url( home_url( '/blog/ai-powered-seo-tool/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">AI-powered SEO tool for small business</a> works in practice, our blog walks through the full process.
 				</p>
 			</div>
 
@@ -184,7 +184,7 @@ $tint_styles = rynk_tint_styles();
 							Why Google and AI assistants both matter now.
 						</h2>
 						<p class="mt-5 text-[15px] leading-[1.75] text-brand-textMute">
-							More customers are getting recommendations from ChatGPT, Perplexity, and Google AI Overviews before they ever click a search result. Most SEO tools optimise for one or the other. Rynk optimises for both in every cycle, building the trust signals AI assistants look for alongside the technical signals Google requires.
+							More customers are getting recommendations from ChatGPT, Perplexity, and Google AI Overviews before they ever click a search result. Most SEO tools optimise for one or the other. Rynk optimises for both in every cycle, building the trust signals AI assistants look for alongside the technical signals Google requires. This includes <a href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">answer engine optimization (AEO) for small business</a>, ensuring your pages are structured to be cited directly in AI-generated answers. Wondering how Rynk compares to other SEO tools? See our breakdown of <a href="<?php echo esc_url( home_url( '/blog/rynk-vs-ahrefs/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Rynk vs Ahrefs and other SEO tools, and which is right for a local business</a>.
 						</p>
 					</div>
 					<div class="grid gap-3 sm:grid-cols-2">

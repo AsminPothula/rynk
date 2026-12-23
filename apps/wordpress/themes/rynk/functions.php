@@ -75,6 +75,46 @@ function rynk_pages(): array {
 			'title'    => 'Rynk vs Semrush: Which Is Right for a Small Local Business?',
 			'template' => 'page-templates/rynk-vs-semrush.php',
 		),
+		'blog/answer-engine-optimization' => array(
+			'title'    => 'Answer Engine Optimization (AEO) for Small Business',
+			'template' => 'page-templates/blog-answer-engine-optimization.php',
+		),
+		'blog/ai-content-strategy' => array(
+			'title'    => 'AI Content Strategy for Local Businesses',
+			'template' => 'page-templates/blog-ai-content-strategy.php',
+		),
+		'blog/seo-for-clinics' => array(
+			'title'    => 'SEO for Clinics and Healthcare Practices',
+			'template' => 'page-templates/seo-for-clinics.php',
+		),
+		'blog/seo-for-auto-shops' => array(
+			'title'    => 'SEO for Auto Shops and Detailers',
+			'template' => 'page-templates/seo-for-auto-shops.php',
+		),
+		'blog/google-business-profile-optimization' => array(
+			'title'    => 'Google Business Profile Optimization for Small Business',
+			'template' => 'page-templates/blog-google-business-profile-optimization.php',
+		),
+		'blog/ai-powered-seo-tool' => array(
+			'title'    => 'AI-Powered SEO Tool for Small Business',
+			'template' => 'page-templates/blog-ai-powered-seo-tool.php',
+		),
+		'blog/content-scaling' => array(
+			'title'    => 'Content Scaling for Local Businesses: How to Publish More Without Doing More',
+			'template' => 'page-templates/blog-content-scaling.php',
+		),
+		'blog/local-business-seo-software' => array(
+			'title'    => 'Local Business SEO Software: What to Look For',
+			'template' => 'page-templates/blog-local-business-seo-software.php',
+		),
+		'blog/how-to-get-local-business-found-on-google' => array(
+			'title'    => 'How to Get Your Small Local Business Found on Google',
+			'template' => 'page-templates/blog-how-to-get-local-business-found-on-google.php',
+		),
+		'blog/rynk-vs-ahrefs' => array(
+			'title'    => 'Rynk vs Ahrefs and Other SEO Tools: Which Is Right for a Local Business?',
+			'template' => 'page-templates/blog-rynk-vs-ahrefs.php',
+		),
 		// Placeholder pages — live until the real destinations ship. The app,
 		// sign-in, and free-scan CTAs all land on a "Coming soon" screen rather
 		// than a dead link.
@@ -130,7 +170,17 @@ function rynk_nav_link_class( string $slug ): string {
 		is_page_template( 'page-templates/schema-markup-tool.php' ) ||
 		is_page_template( 'page-templates/rynk-vs-semrush.php' ) ||
 		is_page_template( 'page-templates/seo-for-restaurants.php' ) ||
-		is_page_template( 'page-templates/seo-for-salons.php' )
+		is_page_template( 'page-templates/seo-for-salons.php' ) ||
+		is_page_template( 'page-templates/seo-for-clinics.php' ) ||
+		is_page_template( 'page-templates/seo-for-auto-shops.php' ) ||
+		is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ||
+		is_page_template( 'page-templates/blog-ai-content-strategy.php' ) ||
+		is_page_template( 'page-templates/blog-google-business-profile-optimization.php' ) ||
+		is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' ) ||
+		is_page_template( 'page-templates/blog-content-scaling.php' ) ||
+		is_page_template( 'page-templates/blog-local-business-seo-software.php' ) ||
+		is_page_template( 'page-templates/blog-how-to-get-local-business-found-on-google.php' ) ||
+		is_page_template( 'page-templates/blog-rynk-vs-ahrefs.php' )
 	) ) {
 		$is_active = true;
 	}
@@ -226,6 +276,12 @@ function rynk_about_document_title( string $title ): string {
 	if ( is_page_template( 'page-templates/seo-for-salons.php' ) ) {
 		return 'SEO for Salons and Spas: Rank Higher and Book More | Rynk AI';
 	}
+	if ( is_page_template( 'page-templates/seo-for-clinics.php' ) ) {
+		return 'SEO for Clinics and Healthcare Practices | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/seo-for-auto-shops.php' ) ) {
+		return 'SEO for Auto Shops and Detailers | Rynk AI';
+	}
 	if ( is_page_template( 'page-templates/why-isnt-my-business-showing-up-on-google.php' ) ) {
 		return 'Why Isn\'t My Business Showing Up on Google? | Rynk AI';
 	}
@@ -237,6 +293,30 @@ function rynk_about_document_title( string $title ): string {
 	}
 	if ( is_page_template( 'page-templates/automated-seo-for-small-business.php' ) ) {
 		return 'Automated SEO for Small Business: Done-for-You SEO | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ) {
+		return 'Answer Engine Optimization (AEO) for Small Business | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-ai-content-strategy.php' ) ) {
+		return 'AI Content Strategy for Local Businesses | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-google-business-profile-optimization.php' ) ) {
+		return 'Google Business Profile Optimization for Small Business | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' ) ) {
+		return 'AI-Powered SEO Tool for Small Business | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-content-scaling.php' ) ) {
+		return 'Content Scaling for Local Businesses | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-local-business-seo-software.php' ) ) {
+		return 'Local Business SEO Software: What to Look For | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-how-to-get-local-business-found-on-google.php' ) ) {
+		return 'How to Get Your Small Local Business Found on Google | Rynk AI';
+	}
+	if ( is_page_template( 'page-templates/blog-rynk-vs-ahrefs.php' ) ) {
+		return 'Rynk vs Ahrefs for Small Local Business | Rynk AI';
 	}
 	return $title;
 }
@@ -400,14 +480,34 @@ function rynk_meta_description(): void {
 		$desc = 'Rynk automates SEO for restaurants - fixing technical issues, publishing optimized pages, and getting your business cited in ChatGPT and Google AI Overviews automatically.';
 	} elseif ( is_page_template( 'page-templates/seo-for-salons.php' ) ) {
 		$desc = 'Rynk automates SEO for salons and spas - fixing technical gaps, publishing optimized pages, and getting your business found on Google Maps and AI search automatically.';
+	} elseif ( is_page_template( 'page-templates/seo-for-clinics.php' ) ) {
+		$desc = 'Rynk automates SEO for small clinics and healthcare practices - fixing technical gaps, publishing optimized pages, and getting your practice found on Google and AI search.';
+	} elseif ( is_page_template( 'page-templates/seo-for-auto-shops.php' ) ) {
+		$desc = 'Rynk automates SEO for auto shops, detailers, and mechanics - publishing optimized pages and getting your business found on Google and AI assistants like ChatGPT automatically.';
 	} elseif ( is_page_template( 'page-templates/why-isnt-my-business-showing-up-on-google.php' ) ) {
 		$desc = 'If your business isn\'t showing up on Google, here are the most common reasons why - and how Rynk fixes them automatically for small local businesses.';
 	} elseif ( is_page_template( 'page-templates/schema-markup-tool.php' ) ) {
 		$desc = 'Rynk adds schema markup to your small business website automatically - LocalBusiness, FAQPage, Article, and more - so Google and AI assistants can cite your business.';
 	} elseif ( is_page_template( 'page-templates/rynk-vs-semrush.php' ) ) {
-		$desc = 'Semrush shows you what to fix. Rynk fixes it and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.';
+		$desc = 'Semrush gives you the tools to do SEO. Rynk does the work and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.';
 	} elseif ( is_page_template( 'page-templates/automated-seo-for-small-business.php' ) ) {
 		$desc = 'Rynk automates SEO for local service providers with no marketing help, auditing, fixing, and publishing content every month. No agency, no SEO knowledge needed.';
+	} elseif ( is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ) {
+		$desc = 'AEO helps local businesses get cited in ChatGPT, Perplexity, and Google AI Overviews. Rynk automates AEO so your business shows up in AI-generated answers, not just search results.';
+	} elseif ( is_page_template( 'page-templates/blog-ai-content-strategy.php' ) ) {
+		$desc = 'A practical AI content strategy for small local businesses: what to publish, how often, and how Rynk does it automatically so you rank on Google and get cited by ChatGPT.';
+	} elseif ( is_page_template( 'page-templates/blog-google-business-profile-optimization.php' ) ) {
+		$desc = 'A fully optimized Google Business Profile helps local businesses rank on Google Maps and get cited in AI search. Rynk reinforces your GBP signals automatically each month.';
+	} elseif ( is_page_template( 'page-templates/blog-ai-powered-seo-tool.php' ) ) {
+		$desc = 'Rynk is the AI-powered SEO tool built for local small businesses. It audits your site, applies fixes, and publishes content automatically. No SEO knowledge needed.';
+	} elseif ( is_page_template( 'page-templates/blog-content-scaling.php' ) ) {
+		$desc = 'Content scaling means publishing more optimized pages each month without more work. Rynk automates content scaling for local small businesses so your site keeps growing.';
+	} elseif ( is_page_template( 'page-templates/blog-local-business-seo-software.php' ) ) {
+		$desc = 'The right local business SEO software does the work for you, not just tells you what to do. See what to look for and how Rynk compares for hyperlocal small businesses.';
+	} elseif ( is_page_template( 'page-templates/blog-how-to-get-local-business-found-on-google.php' ) ) {
+		$desc = 'A plain-language guide for local business owners on exactly why Google is not showing your business and what fixes it. No SEO jargon, no agency required.';
+	} elseif ( is_page_template( 'page-templates/blog-rynk-vs-ahrefs.php' ) ) {
+		$desc = 'Ahrefs is a powerful SEO research tool built for professionals. Rynk does the work for you. See how they compare for a local business with no in-house SEO team.';
 	}
 	if ( '' === $desc ) {
 		return;
@@ -626,8 +726,85 @@ function rynk_structured_data(): void {
 		array(
 			'@context'    => 'https://schema.org',
 			'@type'       => 'Service',
+			'name'        => 'SEO for Clinics and Healthcare Practices',
+			'description' => 'Rynk automates SEO for small clinics and healthcare practices, publishing service-specific pages, adding MedicalBusiness and LocalBusiness schema markup, and building the signals that get your practice found on Google Maps and cited by AI assistants.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'SEO for Auto Shops and Detailers',
+			'description' => 'Rynk automates SEO for auto shops, detailers, and mechanics, publishing service-specific pages, adding LocalBusiness and AutoRepair schema markup, and building the signals that get your shop found on Google Maps and cited by AI assistants.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
 			'name'        => 'Schema Markup Tool for Small Business',
 			'description' => 'Rynk adds schema markup to small business websites automatically - LocalBusiness, FAQPage, Article, Organization, and BreadcrumbList schema applied directly to WordPress each month with no manual work required.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'Google Business Profile Optimization',
+			'description' => 'Rynk strengthens the website signals that feed Google Business Profile rankings, including LocalBusiness schema, consistent entity information, and service-specific content, so local businesses rank higher on Google Maps and get cited in AI-generated recommendations.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'AI-Powered SEO Tool for Small Business',
+			'description' => 'Rynk is an AI-powered SEO tool that audits your website, applies technical fixes, and publishes keyword-targeted content automatically for local small businesses with no marketing team.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'Content Scaling for Local Businesses',
+			'description' => 'Rynk automates content scaling for local small businesses, publishing up to twenty new optimized pages each month targeting local keywords, service queries, and customer questions, so your site grows in visibility every month without any writing or management from you.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'Local Business SEO Software',
+			'description' => 'Rynk is local business SEO software that audits your site, applies fixes, and publishes content automatically each month for hyperlocal small businesses with no in-house marketing team.',
+			'provider'    => array(
+				'@type' => 'Organization',
+				'name'  => 'Rynk AI',
+				'url'   => 'https://rynk.ai/',
+			),
+		),
+		array(
+			'@context'    => 'https://schema.org',
+			'@type'       => 'Service',
+			'name'        => 'How to Get Local Business Found on Google',
+			'description' => 'Rynk helps small local businesses get found on Google by auditing their site, fixing technical gaps, publishing service-specific content, and reinforcing Google Business Profile signals, all automatically each month with no SEO knowledge required.',
 			'provider'    => array(
 				'@type' => 'Organization',
 				'name'  => 'Rynk AI',
@@ -830,10 +1007,20 @@ function rynk_serve_sitemap(): void {
 		array( 'loc' => 'https://rynk.ai/blog/generative-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/seo-for-restaurants/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/seo-for-salons/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/seo-for-clinics/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/seo-for-auto-shops/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/why-isnt-my-business-showing-up-on-google/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/automated-seo-for-small-business/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/schema-markup-tool/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 		array( 'loc' => 'https://rynk.ai/blog/rynk-vs-semrush/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/answer-engine-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/ai-content-strategy/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/google-business-profile-optimization/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/ai-powered-seo-tool/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/content-scaling/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/local-business-seo-software/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/how-to-get-local-business-found-on-google/', 'priority' => '0.8', 'changefreq' => 'monthly' ),
+		array( 'loc' => 'https://rynk.ai/blog/rynk-vs-ahrefs/', 'priority' => '0.7', 'changefreq' => 'monthly' ),
 	);
 
 	header( 'Content-Type: application/xml; charset=UTF-8', true, 200 );
@@ -891,13 +1078,23 @@ function rynk_serve_llms_txt(): void {
 	echo "- [About](https://rynk.ai/about/)\n\n";
 	echo "## Blog\n\n";
 	echo "- [Blog](https://rynk.ai/blog/)\n";
+	echo "- [How to Get Your Small Local Business Found on Google](https://rynk.ai/blog/how-to-get-local-business-found-on-google/)\n";
+	echo "- [Local Business SEO Software: What to Look For](https://rynk.ai/blog/local-business-seo-software/)\n";
+	echo "- [Content Scaling for Local Businesses](https://rynk.ai/blog/content-scaling/)\n";
+	echo "- [AI-Powered SEO Tool for Small Business](https://rynk.ai/blog/ai-powered-seo-tool/)\n";
+	echo "- [Google Business Profile Optimization for Small Business](https://rynk.ai/blog/google-business-profile-optimization/)\n";
+	echo "- [AI Content Strategy for Local Businesses](https://rynk.ai/blog/ai-content-strategy/)\n";
+	echo "- [Answer Engine Optimization (AEO) for Small Business](https://rynk.ai/blog/answer-engine-optimization/)\n";
 	echo "- [Why Isn't My Business Showing Up on Google?](https://rynk.ai/blog/why-isnt-my-business-showing-up-on-google/)\n";
 	echo "- [Generative Engine Optimization](https://rynk.ai/blog/generative-engine-optimization/)\n";
 	echo "- [Automated SEO for Small Business](https://rynk.ai/blog/automated-seo-for-small-business/)\n";
 	echo "- [Schema Markup Tool for Small Business](https://rynk.ai/blog/schema-markup-tool/)\n";
 	echo "- [Rynk vs Semrush: Which Is Right for a Small Local Business?](https://rynk.ai/blog/rynk-vs-semrush/)\n";
+	echo "- [Rynk vs Ahrefs and Other SEO Tools: Which Is Right for a Local Business?](https://rynk.ai/blog/rynk-vs-ahrefs/)\n";
 	echo "- [SEO for Restaurants](https://rynk.ai/blog/seo-for-restaurants/)\n";
 	echo "- [SEO for Salons and Spas](https://rynk.ai/blog/seo-for-salons/)\n";
+	echo "- [SEO for Clinics and Healthcare Practices](https://rynk.ai/blog/seo-for-clinics/)\n";
+	echo "- [SEO for Auto Shops and Detailers](https://rynk.ai/blog/seo-for-auto-shops/)\n";
 	echo "- [AI-Powered Content Generation for SEO](https://rynk.ai/blog/ai-powered-content-generation-for-seo/)\n";
 	echo "- [How to Search for a Keyword on a Web Page](https://rynk.ai/blog/how-to-search-for-a-keyword-on-a-web-page/)\n\n";
 	echo "## Optional\n\n";
@@ -1167,7 +1364,7 @@ function rynk_retire_orphaned_pages(): void {
  * Scaffold version. Bump whenever rynk_pages() gains a page so the new pages
  * are created on the next request without a manual theme re-activation.
  */
-const RYNK_SCAFFOLD_VERSION = '19';
+const RYNK_SCAFFOLD_VERSION = '29';
 
 /**
  * Re-run scaffolding once after a deploy that changed the page set.
@@ -1206,6 +1403,86 @@ add_action( 'init', 'rynk_maybe_scaffold_pages' );
 function rynk_blog_articles(): array {
 	return array(
 		array(
+			'path'     => '/blog/rynk-vs-ahrefs/',
+			'title'    => 'Rynk vs Ahrefs and Other SEO Tools: Which Is Right for a Local Business?',
+			'intro'    => 'For the local service provider who researched Ahrefs and other professional SEO tools and realized they are built for experts, not for a business owner with a full day of actual work ahead.',
+			'label'    => 'Comparison',
+			'image'    => 'blog-rynk-vs-ahrefs-1.jpg',
+			'imageAlt' => 'A small barbershop with two barber chairs, mirrors, and shelves of products',
+		),
+		array(
+			'path'     => '/blog/how-to-get-local-business-found-on-google/',
+			'title'    => 'How to Get Your Small Local Business Found on Google',
+			'intro'    => 'For the small business owner who has a website, has a Google Business Profile, and still cannot understand why customers are not finding them online.',
+			'label'    => 'Guide',
+			'image'    => 'blog-how-to-get-local-business-found-on-google-1.jpg',
+			'imageAlt' => 'Copper and brass pipe fittings beside wrenches on a metal workbench in a plumbing workshop',
+		),
+		array(
+			'path'     => '/blog/local-business-seo-software/',
+			'title'    => 'Local Business SEO Software: What to Look For',
+			'intro'    => 'For the local service provider who has looked at SEO tools and found them either too expensive, too complicated, or too much work to actually use.',
+			'label'    => 'Guide',
+			'image'    => 'blog-local-business-seo-software-1.jpg',
+			'imageAlt' => 'Spray bottles, mops, and blue buckets on a tiled floor beside a window',
+		),
+		array(
+			'path'     => '/blog/content-scaling/',
+			'title'    => 'Content Scaling for Local Businesses: How to Publish More Without Doing More',
+			'intro'    => 'For the local business owner who understands that more pages means more visibility but has no time, budget, or team to produce them.',
+			'label'    => 'Guide',
+			'image'    => 'blog-content-scaling-1.jpg',
+			'imageAlt' => 'A nail salon station with polish bottles and organized tools, with people in the background',
+		),
+		array(
+			'path'     => '/blog/ai-powered-seo-tool/',
+			'title'    => 'AI-Powered SEO Tool for Small Business',
+			'intro'    => 'For the small business owner who keeps reading about AI SEO tools but cannot find one that actually does the work instead of handing you a report.',
+			'label'    => 'Guide',
+			'image'    => 'blog-ai-powered-seo-tool-1.jpg',
+			'imageAlt' => 'A cook working in a restaurant kitchen under two orange pendant lamps',
+		),
+		array(
+			'path'     => '/blog/google-business-profile-optimization/',
+			'title'    => 'Google Business Profile Optimization for Small Business',
+			'intro'    => 'For the local service provider who has a Google Business Profile but cannot understand why competitors keep showing up above them on Google Maps.',
+			'label'    => 'Guide',
+			'image'    => 'blog-google-business-profile-optimization-1.jpg',
+			'imageAlt' => 'A hair salon counter lined with product bottles and brushes, with a person seated beside it',
+		),
+		array(
+			'path'     => '/blog/seo-for-auto-shops/',
+			'title'    => 'SEO for Auto Shops and Detailers',
+			'intro'    => 'For the auto shop owner or mobile detailer who does solid work and has happy customers but cannot figure out why the phone is not ringing from new people.',
+			'label'    => 'Industry',
+			'image'    => 'blog-seo-for-auto-shops-1.jpg',
+			'imageAlt' => 'Close-up of a freshly washed dark blue car in a detailing bay with product shelves behind it',
+		),
+		array(
+			'path'     => '/blog/seo-for-clinics/',
+			'title'    => 'SEO for Clinics and Healthcare Practices',
+			'intro'    => 'For the clinic owner or solo practitioner who delivers excellent care but loses patients to larger practices that rank higher on Google.',
+			'label'    => 'Industry',
+			'image'    => 'blog-seo-for-clinics-1.jpg',
+			'imageAlt' => 'A clinic wall with five framed certificates, a clock, and a wall lamp',
+		),
+		array(
+			'path'     => '/blog/ai-content-strategy/',
+			'title'    => 'AI Content Strategy for Local Businesses',
+			'intro'    => 'For the small business founder without SEO knowledge who knows they need more content but has no idea where to start or what to write.',
+			'label'    => 'Guide',
+			'image'    => 'blog-ai-content-strategy-1.jpg',
+			'imageAlt' => 'Plumbing workshop shelves with copper fittings and jars under a hanging metal lamp',
+		),
+		array(
+			'path'     => '/blog/answer-engine-optimization/',
+			'title'    => 'Answer Engine Optimization (AEO) for Small Business',
+			'intro'    => 'For the small business founder who has realized customers now ask ChatGPT for recommendations and worries their business is not in those answers.',
+			'label'    => 'Guide',
+			'image'    => 'blog-answer-engine-optimization-1.jpg',
+			'imageAlt' => 'An auto detailing bay with shelves of cleaning products, a polished black car, and a man standing near the garage door',
+		),
+		array(
 			'path'     => '/blog/why-isnt-my-business-showing-up-on-google/',
 			'title'    => 'Why Isn\'t My Business Showing Up on Google?',
 			'intro'    => 'For the local service provider who does solid work, has a website, and still cannot understand why Google is not sending customers their way.',
@@ -1240,7 +1517,7 @@ function rynk_blog_articles(): array {
 		array(
 			'path'     => '/blog/rynk-vs-semrush/',
 			'title'    => 'Rynk vs Semrush: Which Is Right for a Small Local Business?',
-			'intro'    => 'For the small business founder who researched Semrush and realized it shows you what to do but expects you to do it yourself, and who is looking for the alternative.',
+			'intro'    => 'For the small business founder who researched Semrush and realized it is a toolkit you have to run yourself, and who is looking for the alternative.',
 			'label'    => 'Comparison',
 			'image'    => 'rynk-vs-semrush-1.jpg',
 			'imageAlt' => 'A small barbershop interior with two empty barber chairs, mirrors, and shelves of products, warm afternoon light through a window, no people, clean and professional',
