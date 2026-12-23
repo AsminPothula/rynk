@@ -245,10 +245,9 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 							$traditional = array(
 								'Audit your site and produce a report',
 								'Research keywords and hand you a spreadsheet',
-								'Expect you to write, publish, and implement everything',
+								'Need you or your team to run the fixes, writing, and publishing',
 								'Built for agencies and in-house SEO professionals',
-								'Focus on Google rankings only',
-								'Pricing starts at $100 to $500 per month for a single seat',
+								'Can track AI visibility, but leave the site changes to you',
 							);
 							foreach ( $traditional as $pt ) :
 							?>

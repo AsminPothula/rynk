@@ -489,7 +489,7 @@ function rynk_meta_description(): void {
 	} elseif ( is_page_template( 'page-templates/schema-markup-tool.php' ) ) {
 		$desc = 'Rynk adds schema markup to your small business website automatically - LocalBusiness, FAQPage, Article, and more - so Google and AI assistants can cite your business.';
 	} elseif ( is_page_template( 'page-templates/rynk-vs-semrush.php' ) ) {
-		$desc = 'Semrush shows you what to fix. Rynk fixes it and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.';
+		$desc = 'Semrush gives you the tools to do SEO. Rynk does the work and publishes the content for you. See how the two tools compare for a small local business with no in-house SEO team.';
 	} elseif ( is_page_template( 'page-templates/automated-seo-for-small-business.php' ) ) {
 		$desc = 'Rynk automates SEO for local service providers with no marketing help, auditing, fixing, and publishing content every month. No agency, no SEO knowledge needed.';
 	} elseif ( is_page_template( 'page-templates/blog-answer-engine-optimization.php' ) ) {
@@ -1517,7 +1517,7 @@ function rynk_blog_articles(): array {
 		array(
 			'path'     => '/blog/rynk-vs-semrush/',
 			'title'    => 'Rynk vs Semrush: Which Is Right for a Small Local Business?',
-			'intro'    => 'For the small business founder who researched Semrush and realized it shows you what to do but expects you to do it yourself, and who is looking for the alternative.',
+			'intro'    => 'For the small business founder who researched Semrush and realized it is a toolkit you have to run yourself, and who is looking for the alternative.',
 			'label'    => 'Comparison',
 			'image'    => 'rynk-vs-semrush-1.jpg',
 			'imageAlt' => 'A small barbershop interior with two empty barber chairs, mirrors, and shelves of products, warm afternoon light through a window, no people, clean and professional',

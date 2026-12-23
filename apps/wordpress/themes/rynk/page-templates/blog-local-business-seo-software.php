@@ -72,7 +72,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			"name": "How is Rynk different from tools like Semrush or Moz?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "Semrush and Moz are research tools: they show you what is wrong and what to do. Rynk is a done-for-you platform: it applies the fixes and publishes the content itself. They are built for agencies and marketing teams. Rynk is built for local business owners who have no marketing team and no time to interpret an SEO report."
+				"text": "Semrush and Moz are SEO platforms that you or your team operate. Rynk is a done-for-you platform: it applies the fixes and publishes the content itself. They are built for agencies and marketing teams. Rynk is built for local business owners who have no marketing team and no time to interpret an SEO report."
 			}
 		},
 		{
@@ -240,7 +240,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Research tools vs done-for-you platforms: the practical difference
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					The major SEO research tools, including Semrush, Moz, and Ahrefs, are genuinely powerful. They surface every technical problem, every keyword gap, and every competitor ranking. But they all stop at the report. What you do with the report is on you. That is a sensible model when your business is SEO: an agency or in-house team reads the report and implements the recommendations. It is not a sensible model when your business is a barbershop and your day is fully booked.
+					The major SEO research tools, including Semrush, Moz, and Ahrefs, are genuinely powerful. They surface every technical problem, every keyword gap, and every competitor ranking. But they need someone to run them. Some can also draft content or track AI visibility, but deciding what to do and getting it done is on you. That is a sensible model when your business is SEO: an agency or in-house team reads the report and implements the recommendations. It is not a sensible model when your business is a barbershop and your day is fully booked.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					A done-for-you platform takes the same analysis and acts on it. Fixes are deployed to your site. Content is written and published. Schema markup is added. Rankings are tracked. The difference is not the quality of the analysis. It is what happens after it.
@@ -258,7 +258,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 								'Audit your site and produce a report',
 								'Identify keyword gaps and competitor rankings',
 								'Surface technical issues and schema errors',
-								'Leave every fix and all content creation to you',
+								'Need you or your team to run the fixes and content',
 								'Require SEO knowledge to interpret and act on',
 							);
 							foreach ( $research_points as $pt ) :
@@ -442,7 +442,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						),
 						array(
 							'q' => 'How is Rynk different from tools like Semrush or Moz?',
-							'a' => 'Semrush and Moz are research tools: they show you what is wrong and what to do. Rynk is a done-for-you platform: it applies the fixes and publishes the content itself. They are built for agencies and marketing teams. Rynk is built for local business owners who have no marketing team and no time to interpret an SEO report.',
+							'a' => 'Semrush and Moz are SEO platforms that you or your team operate. Rynk is a done-for-you platform: it applies the fixes and publishes the content itself. They are built for agencies and marketing teams. Rynk is built for local business owners who have no marketing team and no time to interpret an SEO report.',
 						),
 						array(
 							'q' => 'Does local business SEO software work for businesses without a marketing background?',
@@ -458,7 +458,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						),
 						array(
 							'q' => 'How much does local business SEO software cost?',
-							'a' => 'Research tools like Semrush Pro start around $140 per month but require you to implement everything yourself. Rynk\'s Gold plan is $149 per month and does the work for you: auditing, fixing, writing, and publishing. For a local business without an SEO team, Rynk delivers far more practical value at a comparable price.',
+							'a' => 'Prices vary by tool and plan, and most research platforms still need you or your team to do the work. Rynk\'s Gold plan is $149 per month and does the work for you: auditing, fixing, writing, and publishing. For a local business without an SEO team, the question to ask of any price is how much of the work it covers.',
 						),
 					);
 					foreach ( $faqs as $faq ) :
