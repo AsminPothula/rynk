@@ -159,7 +159,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'schema-markup-tool-1.jpg' ); ?>"
-						alt="A chiropractor's reception desk with a tidy appointment book, a small plant, and framed certificates on the wall behind, warm clinic lighting, no people"
+						alt="A wooden reception desk with an open planner, a pen, and a potted plant"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

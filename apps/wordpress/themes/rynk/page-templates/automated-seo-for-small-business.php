@@ -76,7 +76,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			"name": "What is the difference between automated SEO and hiring an SEO agency?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "An SEO agency charges $1,000 or more per month, requires regular communication, and often takes weeks to implement changes. Rynk applies fixes and publishes content automatically each month for $149, with no calls, no briefs, and no manual work from you. It is built for businesses that cannot afford an agency but need the same results."
+				"text": "An SEO agency usually works on a monthly retainer and needs regular calls and approvals from you. Rynk applies fixes and publishes content automatically each month for $149, with no calls, no briefs, and no manual work from you. It is built for businesses that cannot afford an agency but still need the work done."
 			}
 		},
 		{
@@ -150,7 +150,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'automated-seo-for-small-business-1.jpg' ); ?>"
-						alt="A clean plumbing workshop with copper pipes, fittings, and tools laid out on a metal workbench under fluorescent lighting, no people, organized and professional"
+						alt="A plumbing workshop with copper pipes along the wall, workbenches, and shelves of tools"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"
@@ -202,7 +202,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					What Rynk automates for a local service provider
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Every monthly cycle covers the full range of SEO work that an agency would charge hundreds or thousands of dollars to perform manually.
+					Every monthly cycle covers the full range of SEO work. For comparison, more than half of SEO agencies charge over $1,000 per month, according to <a href="https://ahrefs.com/blog/seo-pricing/" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">a survey by Ahrefs</a>.
 				</p>
 			</div>
 
@@ -394,7 +394,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						),
 						array(
 							'q' => 'What is the difference between automated SEO and hiring an SEO agency?',
-							'a' => 'An SEO agency charges $1,000 or more per month, requires regular communication, and often takes weeks to implement changes. Rynk applies fixes and publishes content automatically each month for $149, with no calls, no briefs, and no manual work from you. It is built for businesses that cannot afford an agency but need the same results.',
+							'a' => 'An SEO agency usually works on a monthly retainer and needs regular calls and approvals from you. Rynk applies fixes and publishes content automatically each month for $149, with no calls, no briefs, and no manual work from you. It is built for businesses that cannot afford an agency but still need the work done.',
 						),
 						array(
 							'q' => 'Does automated SEO software work for a local service business with no website experience?',

@@ -82,7 +82,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'blog-ai-powered-content-generation-for-seo-1.jpg' ); ?>"
-						alt="A tidy home office desk with a laptop, a small succulent plant, and a ceramic mug, warm afternoon light through a window, no screens or writing visible, clean and calm atmosphere"
+						alt="A wooden desk with an open laptop, a mug, an open notebook, and small potted plants"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"
