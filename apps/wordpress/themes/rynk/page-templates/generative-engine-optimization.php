@@ -270,7 +270,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					Why GEO matters more each month
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					About one in four customers now names an AI platform as their top research tool, ahead of brand websites and review sites. Customers find businesses in three distinct places: classic Google results (SEO), AI Overview answers (AEO), and direct chatbot recommendations (GEO). A local business that optimizes only for traditional search is already missing a growing share of the searches that lead to bookings and calls.
+					Customers now turn to AI platforms for research alongside brand websites and review sites. Customers find businesses in three distinct places: classic Google results (SEO), AI Overview answers (AEO), and direct chatbot recommendations (GEO). A local business that optimizes only for traditional search is already missing a growing share of the searches that lead to bookings and calls.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					Rynk covers all three channels automatically, every month, for a single local business price starting at $149. For a full look at how the monthly cycle works, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>. To see what it costs, visit <a href="<?php echo esc_url( home_url( '/pricing/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">pricing</a>.

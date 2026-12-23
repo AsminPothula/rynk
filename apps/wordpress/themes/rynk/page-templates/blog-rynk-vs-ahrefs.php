@@ -82,15 +82,15 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			"name": "Is Rynk an alternative to Ahrefs for a small local business?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "Yes, but they serve different purposes. Ahrefs is an SEO research and reporting tool that expects you to act on what it finds. Rynk is a done-for-you automation platform that applies fixes and publishes content itself. For a local business owner with no marketing team, Rynk does the work that Ahrefs reports on."
+				"text": "Yes, but they serve different purposes. Ahrefs is an SEO research platform for people who manage SEO themselves. Rynk is a done-for-you automation platform that applies fixes and publishes content itself. For a local business owner with no marketing team, Rynk does that work for you."
 			}
 		},
 		{
 			"@type": "Question",
-			"name": "Does Rynk optimize for AI search the way Ahrefs does not?",
+			"name": "How is Rynk different from Ahrefs for AI search?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "Yes. Rynk treats Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) as named, distinct capabilities in every monthly cycle. It publishes answer-first content, adds FAQPage and LocalBusiness schema, and builds the structured signals that make ChatGPT, Perplexity, and Google AI Overviews cite your business. Ahrefs is a traditional SEO research tool and does not cover AEO or GEO."
+				"text": "Rynk treats Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) as named, distinct capabilities in every monthly cycle. It publishes answer-first content, adds FAQPage and LocalBusiness schema, and builds the structured signals that make ChatGPT, Perplexity, and Google AI Overviews cite your business. Ahrefs tracks how often AI assistants mention your brand. Rynk makes the changes on your site that help you get mentioned."
 			}
 		},
 		{
@@ -98,7 +98,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			"name": "How much does Rynk cost compared to Ahrefs?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "Rynk's Gold plan is $149 per month and does the work for you: auditing, fixing, writing, and publishing. Ahrefs Lite starts at $129 per month but requires you or your team to implement everything the tool identifies. For a local business without SEO staff, Rynk delivers far more value at a comparable price."
+				"text": "Rynk's Gold plan is $149 per month and does the work for you: auditing, fixing, writing, and publishing. Ahrefs has several plans, listed on its own pricing page, and is built for people who will do the SEO work themselves. For a local business without SEO staff, the bigger difference is who does that work."
 			}
 		},
 		{
@@ -174,7 +174,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 		<div class="mx-auto max-w-screen-xl">
 			<div class="mx-auto max-w-3xl">
 				<p class="text-[16px] leading-[1.8] text-brand-textMute">
-					Ahrefs is one of the most powerful SEO research platforms available. It crawls billions of pages, tracks keyword rankings, analyzes backlink profiles, and surfaces technical issues across your site. If you have an SEO team or an agency doing the implementation work, it is an excellent data source. If you are a local business owner with no marketing staff and no time to interpret an audit, it is a very expensive report you will not have time to act on.
+					Ahrefs is one of the most powerful SEO research platforms available. It crawls billions of pages, tracks keyword rankings, analyzes backlink profiles, and surfaces technical issues across your site. If you have an SEO team or an agency doing the implementation work, it is an excellent data source. If you are a local business owner with no marketing staff and no time to interpret an audit, it is more tool than you will have time to use.
 				</p>
 			</div>
 		</div>
@@ -188,7 +188,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					What Ahrefs does and what it expects from you
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Ahrefs audits your site and surfaces the problems. It shows you which pages have technical errors, which keywords your competitors rank for, and what content you are missing. That information is genuinely useful, but Ahrefs stops at the report. The fixing, the writing, and the publishing are still your job, or your agency's job. For a local business owner running a full appointment book or a service route, that means the SEO work simply does not get done.
+					Ahrefs audits your site and surfaces the problems. It shows you which pages have technical errors, which keywords your competitors rank for, and what content you are missing. It can also track your brand in AI answers, help you draft content, and apply some on-page fixes through a paid add-on. All of that is genuinely useful, but someone still has to run it: choosing the fixes, finishing the writing, and publishing the pages is your job, or your agency's job. For a local business owner running a full appointment book or a service route, that means the SEO work simply does not get done.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
 					The same gap applies to other professional SEO platforms like Moz and Semrush. These tools are built for professional SEOs who have the time, the expertise, and the team to act on what the data shows. For a comparison that covers a similar tool, see the <a href="<?php echo esc_url( home_url( '/blog/rynk-vs-semrush/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Rynk vs Semrush guide</a>.
@@ -205,10 +205,10 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					How Rynk is different
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Rynk is a done-for-you platform, not a reporting tool. Where Ahrefs and similar tools give you data, Rynk gives you outcomes. It audits your site and then applies the fixes itself. It identifies keyword gaps and then publishes the pages to fill them. It detects schema markup that is missing and then adds it. Everything that a professional SEO team would do with a tool like Ahrefs, Rynk does automatically, directly on your WordPress site, every month.
+					Rynk is a done-for-you platform. Ahrefs and similar tools are built for someone to operate; Rynk runs the work for you. It audits your site and then applies the fixes itself. It identifies keyword gaps and then publishes the pages to fill them. It detects schema markup that is missing and then adds it. It all happens automatically, directly on your WordPress site, every month.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					Rynk also covers three distinct channels that Ahrefs does not address together: traditional SEO for Google, Answer Engine Optimization (AEO) for ChatGPT and Perplexity citations, and Generative Engine Optimization (GEO) for AI-generated recommendations of any kind. For the full picture of what that covers each month, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>.
+					Rynk also works on three distinct channels in the same monthly cycle: traditional SEO for Google, Answer Engine Optimization (AEO) for ChatGPT and Perplexity citations, and Generative Engine Optimization (GEO) for AI-generated recommendations of any kind. For the full picture of what that covers each month, see the <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how it works page</a>.
 				</p>
 			</div>
 		</div>
@@ -231,13 +231,12 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						<ul class="space-y-3">
 							<?php
 							$ahrefs_points = array(
-								'Reports site issues and waits for you to fix them',
+								'Finds site issues for you or your team to work through',
 								'Keyword research requires you to act on the data',
-								'Covers traditional SEO primarily',
-								'Lite plan at $129/mo requires a skilled user',
+								'Built for in-depth SEO research and tracking',
 								'Learning curve assumes marketing experience',
-								'Does not publish anything to your site',
-								'Does not cover AEO or GEO',
+								'Writing and publishing pages stays with you',
+								'Tracks AI visibility, but leaves the content changes to you',
 							);
 							foreach ( $ahrefs_points as $pt ) :
 							?>
@@ -288,7 +287,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					If you have an SEO agency or an in-house marketing team that will act on the data, Ahrefs is a strong research platform worth the cost. If you are a local business owner with no SEO background and no team, Rynk is the platform that gets the work done without asking you to become an expert. It audits, fixes, writes, and publishes, every month, automatically, for a single local business price starting at $149 per month with no long-term commitment.
 				</p>
 				<p class="mt-4 text-[16px] leading-[1.8] text-brand-textMute">
-					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search, using <a href="<?php echo esc_url( home_url( '/blog/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a> and <a href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">answer engine optimization</a> as part of every monthly cycle. Ahrefs does not cover AI search visibility. To understand what local businesses need from an SEO platform, see our guide on <a href="<?php echo esc_url( home_url( '/blog/local-business-seo-software/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">local business SEO software: what to look for</a>.
+					Rynk also optimizes for AI assistants like ChatGPT and Perplexity alongside traditional Google search, using <a href="<?php echo esc_url( home_url( '/blog/generative-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">generative engine optimization</a> and <a href="<?php echo esc_url( home_url( '/blog/answer-engine-optimization/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">answer engine optimization</a> as part of every monthly cycle. Ahrefs tracks AI visibility; Rynk makes the changes on your site that improve it. To understand what local businesses need from an SEO platform, see our guide on <a href="<?php echo esc_url( home_url( '/blog/local-business-seo-software/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">local business SEO software: what to look for</a>.
 				</p>
 
 				<div class="mt-8 grid gap-4 sm:grid-cols-2">
@@ -367,7 +366,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					$faqs = array(
 						array(
 							'q' => 'Is Rynk an alternative to Ahrefs for a small local business?',
-							'a' => 'Yes, but they serve different purposes. Ahrefs is an SEO research and reporting tool that expects you to act on what it finds. Rynk is a done-for-you automation platform that applies fixes and publishes content itself. For a local business owner with no marketing team, Rynk does the work that Ahrefs reports on.',
+							'a' => 'Yes, but they serve different purposes. Ahrefs is an SEO research platform for people who manage SEO themselves. Rynk is a done-for-you automation platform that applies fixes and publishes content itself. For a local business owner with no marketing team, Rynk does that work for you.',
 						),
 						array(
 							'q' => 'Is there a free tool that does what Ahrefs does for a small business?',
@@ -378,12 +377,12 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 							'a' => 'Rynk is a website optimization tool built for local small businesses. It audits your site, applies technical fixes, publishes optimized content, and adds schema markup every month, automatically. Unlike research tools that report what is wrong, Rynk does the work, covering Google search, Google Maps, and AI assistants in one monthly cycle.',
 						),
 						array(
-							'q' => 'Does Rynk optimize for AI search the way Ahrefs does not?',
-							'a' => 'Yes. Rynk treats Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) as named, distinct capabilities in every monthly cycle. It publishes answer-first content, adds FAQPage and LocalBusiness schema, and builds the structured signals that make ChatGPT, Perplexity, and Google AI Overviews cite your business. Ahrefs is a traditional SEO research tool and does not cover AEO or GEO.',
+							'q' => 'How is Rynk different from Ahrefs for AI search?',
+							'a' => 'Rynk treats Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) as named, distinct capabilities in every monthly cycle. It publishes answer-first content, adds FAQPage and LocalBusiness schema, and builds the structured signals that make ChatGPT, Perplexity, and Google AI Overviews cite your business. Ahrefs tracks how often AI assistants mention your brand. Rynk makes the changes on your site that help you get mentioned.',
 						),
 						array(
 							'q' => 'How much does Rynk cost compared to Ahrefs?',
-							'a' => 'Rynk\'s Gold plan is $149 per month and does the work for you: auditing, fixing, writing, and publishing. Ahrefs Lite starts at $129 per month but requires you or your team to implement everything the tool identifies. For a local business without SEO staff, Rynk delivers far more value at a comparable price.',
+							'a' => 'Rynk\'s Gold plan is $149 per month and does the work for you: auditing, fixing, writing, and publishing. Ahrefs has several plans, listed on its own pricing page, and is built for people who will do the SEO work themselves. For a local business without SEO staff, the bigger difference is who does that work.',
 						),
 						array(
 							'q' => 'What SEO tools are built specifically for local businesses?',
