@@ -146,7 +146,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'generative-engine-optimization-1.jpg' ); ?>"
-						alt="A tidy auto detailing bay with a freshly washed vehicle, clean shelves of detailing products, bright overhead lighting, no people, shot from the side of the bay looking across"
+						alt="A silver car in a detailing bay with shelves of cleaning products"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

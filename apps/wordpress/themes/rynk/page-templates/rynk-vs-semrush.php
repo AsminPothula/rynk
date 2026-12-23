@@ -174,7 +174,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'rynk-vs-semrush-1.jpg' ); ?>"
-						alt="A small barbershop interior with two empty barber chairs, mirrors, and shelves of products, warm afternoon light through a window, no people, clean and professional"
+						alt="A barbershop counter with grooming tools in front of a large window, beside shelves of bottles"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

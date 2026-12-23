@@ -108,7 +108,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 				<div class="aspect-[16/7] w-full overflow-hidden rounded-[20px]">
 					<img
 						src="<?php echo esc_url( $image_base . 'why-isnt-my-business-showing-up-on-google-1.jpg' ); ?>"
-						alt="A residential cleaning kit with a mop, bucket, and spray bottles organized neatly on a tiled floor, bright natural light from a window, no people"
+						alt="A green bucket of spray bottles and a mop in front of a washing machine"
 						class="block h-full w-full object-cover"
 						loading="eager"
 						decoding="async"

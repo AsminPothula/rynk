@@ -105,7 +105,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 			"name": "How is Rynk different from paying an SEO agency for my shop?",
 			"acceptedAnswer": {
 				"@type": "Answer",
-				"text": "An SEO agency charges $500 to $2,000 or more per month and still requires your time for briefings and approvals. Rynk automates the same tasks - audit, fixes, content, publishing - for $149 per month with no involvement from you. It is built specifically for a single local business, not an enterprise client."
+				"text": "An SEO agency usually works on a monthly retainer and needs your time for briefings and approvals. Rynk automates the same kinds of tasks, audit, fixes, content, publishing, for $149 per month with no involvement from you. It is built specifically for a single local business, not an enterprise client."
 			}
 		}
 	]
@@ -286,16 +286,15 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						<ul class="space-y-2">
 							<?php
 							$agency_points = array(
-								'$500 to $2,000 or more per month',
+								'More than half charge over $1,000 per month, according to <a href="https://ahrefs.com/blog/seo-pricing/" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">a survey by Ahrefs</a>',
 								'Requires briefings and approvals from you',
-								'Often does not cover AI search visibility',
 								'Built for many clients at once, not your shop',
 							);
 							foreach ( $agency_points as $pt ) :
 							?>
 								<li class="flex items-start gap-2 text-[13.5px] leading-relaxed text-brand-textMute">
 									<?php echo rynk_icon( 'check', 'mt-0.5 h-4 w-4 shrink-0 text-brand-blueSoft' ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped ?>
-									<?php echo esc_html( $pt ); ?>
+									<?php echo wp_kses_post( $pt ); ?>
 								</li>
 							<?php endforeach; ?>
 						</ul>
@@ -395,7 +394,7 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 						),
 						array(
 							'q' => 'How is Rynk different from paying an SEO agency for my shop?',
-							'a' => 'An SEO agency charges $500 to $2,000 or more per month and still requires your time for briefings and approvals. Rynk automates the same tasks, audit, fixes, content, publishing, for $149 per month with no involvement from you. It is built specifically for a single local business, not an enterprise client.',
+							'a' => 'An SEO agency usually works on a monthly retainer and needs your time for briefings and approvals. Rynk automates the same kinds of tasks, audit, fixes, content, publishing, for $149 per month with no involvement from you. It is built specifically for a single local business, not an enterprise client.',
 						),
 						array(
 							'q' => 'Do I need to know SEO to use Rynk for my auto shop?',

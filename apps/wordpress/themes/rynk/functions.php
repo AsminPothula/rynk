@@ -1488,7 +1488,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the local service provider who does solid work, has a website, and still cannot understand why Google is not sending customers their way.',
 			'label'    => 'Guide',
 			'image'    => 'why-isnt-my-business-showing-up-on-google-1.jpg',
-			'imageAlt' => 'A residential cleaning kit with a mop, bucket, and spray bottles organized neatly on a tiled floor, bright natural light from a window, no people',
+			'imageAlt' => 'A green bucket of spray bottles and a mop in front of a washing machine',
 		),
 		array(
 			'path'     => '/blog/generative-engine-optimization/',
@@ -1496,7 +1496,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the small business founder who has realized customers now ask AI assistants for recommendations and wants to show up in those answers without learning a new discipline.',
 			'label'    => 'Guide',
 			'image'    => 'generative-engine-optimization-1.jpg',
-			'imageAlt' => 'A tidy auto detailing bay with a freshly washed vehicle, clean shelves of detailing products, bright overhead lighting, no people, shot from the side of the bay looking across',
+			'imageAlt' => 'A silver car in a detailing bay with shelves of cleaning products',
 		),
 		array(
 			'path'     => '/blog/automated-seo-for-small-business/',
@@ -1504,7 +1504,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the local service provider with no marketing help who is not sure why the phone is not ringing, and does not have hours each week to spend on SEO.',
 			'label'    => 'Guide',
 			'image'    => 'automated-seo-for-small-business-1.jpg',
-			'imageAlt' => 'A clean plumbing workshop with copper pipes, fittings, and tools laid out on a metal workbench under fluorescent lighting, no people, organized and professional',
+			'imageAlt' => 'A plumbing workshop with copper pipes along the wall, workbenches, and shelves of tools',
 		),
 		array(
 			'path'     => '/blog/schema-markup-tool/',
@@ -1512,7 +1512,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the small business owner who has heard that schema markup matters for Google and AI search but has no idea what it is or how to add it.',
 			'label'    => 'Guide',
 			'image'    => 'schema-markup-tool-1.jpg',
-			'imageAlt' => 'A chiropractor\'s reception desk with a tidy appointment book, a small plant, and framed certificates on the wall behind, warm clinic lighting, no people',
+			'imageAlt' => 'A wooden reception desk with an open planner, a pen, and a potted plant',
 		),
 		array(
 			'path'     => '/blog/rynk-vs-semrush/',
@@ -1520,7 +1520,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the small business founder who researched Semrush and realized it is a toolkit you have to run yourself, and who is looking for the alternative.',
 			'label'    => 'Comparison',
 			'image'    => 'rynk-vs-semrush-1.jpg',
-			'imageAlt' => 'A small barbershop interior with two empty barber chairs, mirrors, and shelves of products, warm afternoon light through a window, no people, clean and professional',
+			'imageAlt' => 'A barbershop counter with grooming tools in front of a large window, beside shelves of bottles',
 		),
 		array(
 			'path'     => '/blog/seo-for-restaurants/',
@@ -1528,7 +1528,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the restaurant owner with great food and genuine reviews who still never shows up when locals search for a place to eat.',
 			'label'    => 'Industry',
 			'image'    => 'seo-for-restaurants-1.jpg',
-			'imageAlt' => 'A restaurant kitchen pass-through with two finished plates ready for service, garnished and plated neatly, warm overhead heat lamps, stainless steel surfaces, no people',
+			'imageAlt' => 'Four plates of pasta on a steel kitchen counter, with a cook in the background',
 		),
 		array(
 			'path'     => '/blog/seo-for-salons/',
@@ -1536,7 +1536,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'For the salon or spa owner who is excellent at their craft but losing bookings to competitors who rank higher on Google Maps.',
 			'label'    => 'Industry',
 			'image'    => 'seo-for-salons-1.jpg',
-			'imageAlt' => 'A tidy nail salon station with organized tools, nail polish display, and a clean white surface under bright salon lighting, no clients present, professional and welcoming',
+			'imageAlt' => 'Rows of nail polish bottles on a salon table, with black chairs behind',
 		),
 		array(
 			'path'     => '/blog/how-to-search-for-a-keyword-on-a-web-page/',
@@ -1552,7 +1552,7 @@ function rynk_blog_articles(): array {
 			'intro'    => 'Most small businesses know they need more content. Almost none of them have the time to write it. AI-powered content generation closes that gap, but only when it is built around the right keywords and published to the right pages.',
 			'label'    => 'Guide',
 			'image'    => 'blog-ai-powered-content-generation-for-seo-1.jpg',
-			'imageAlt' => 'A tidy home office desk with a laptop, a small succulent plant, and a ceramic mug, warm afternoon light through a window, no screens or writing visible, clean and calm atmosphere',
+			'imageAlt' => 'A wooden desk with an open laptop, a mug, an open notebook, and small potted plants',
 		),
 	);
 }
