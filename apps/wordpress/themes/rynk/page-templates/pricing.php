@@ -50,21 +50,18 @@ $tier_styles = rynk_tier_styles();
 				class="mt-5 font-serif text-4xl md:text-5xl font-medium leading-[1.02] tracking-tight animate-rise"
 				style="animation-delay: 60ms;"
 			>
-				Simple, <span class="italic text-brand-blueSoft">per-team</span> pricing.
+				Simple, <span class="italic text-brand-blueSoft">per-business</span> pricing.
 			</h1>
 			<p
 				class="mt-4 mb-5 text-[16px] leading-[1.75] text-brand-textMute animate-rise"
 				style="animation-delay: 160ms;"
 			>
-				For the local business owner who needs to know exactly what they are getting before committing to anything. One flat monthly price. Rynk audits your site, applies technical fixes, publishes new pages, and keeps your rankings moving on Google and in AI-generated recommendations, without you doing any of the work. No agency markup, no long-term contract, no setup fees.
+				For the small business owner who needs to know exactly what they are getting before spending a dollar on SEO. One flat monthly price. Rynk audits your site, applies technical fixes directly, publishes new pages, and keeps your rankings moving on Google and inside AI-generated recommendations, without you doing any of the work. No agency markup, no long-term contract, no setup fees.
 				Not sure where to start? Read about
 				<a href="<?php echo esc_url( home_url( '/blog/why-isnt-my-business-showing-up-on-google/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">why local businesses stay invisible on Google</a>
 				and what Rynk does about it. Want to understand
 				<a href="<?php echo esc_url( home_url( '/blog/automated-seo-for-small-business/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">what automated SEO for small business looks like in practice</a>?
-				See <a href="<?php echo esc_url( home_url( '/blog/seo-for-restaurants/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how Rynk works for restaurants</a>
-				and other local businesses.
-				Curious about the people building this?
-				<a href="<?php echo esc_url( home_url( '/about/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">Meet the team behind Rynk.</a>
+				See <a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how Rynk works step by step.</a>
 			</p>
 		</div>
 	</section>
@@ -225,23 +222,35 @@ $tier_styles = rynk_tier_styles();
 					$faqs = array(
 						array(
 							'q' => 'What does the $149 Gold plan actually do each month?',
-							'a' => 'Rynk audits your site, applies technical fixes directly to your WordPress installation, publishes five new hyperlocal pages, five keyword-targeted pages, and updates five existing pages. It adds schema markup, reinforces your Google Business Profile signals, and tracks your rankings against local competitors. Everything is done for you, covering Google search, Maps, and AI-search visibility.',
+							'a' => 'Rynk audits your site, applies technical fixes directly to your WordPress installation, publishes five new hyperlocal pages, five keyword-targeted pages, and updates five existing pages. It adds schema markup, reinforces your Google Business Profile signals, and tracks your rankings against local competitors. Everything is done for you: no dashboards to log into, no reports to interpret, no changes to make yourself.',
 						),
 						array(
-							'q' => 'Do I need any SEO knowledge to use Rynk?',
-							'a' => 'None at all. Rynk is built for local business owners with 1-20 employees who have no SEO background and no marketing team. You connect your site and Rynk handles the auditing, fixing, writing, and publishing. There is no dashboard to master and no jargon to decode.',
+							'q' => 'What is an automated SEO platform and how does it work?',
+							'a' => 'An automated SEO platform does the SEO work for you instead of handing you a report and expecting you to act on it. Rynk audits your site to find what is holding it back, applies the technical fixes directly, writes and publishes new optimized pages, and monitors your rankings each month. The same cycle repeats automatically so your site keeps improving without you lifting a finger.',
 						),
 						array(
-							'q' => 'What is the difference between the Gold and Platinum plans?',
-							'a' => 'Platinum doubles the number of pages published and updated each month, switches tracking from monthly to bi-weekly, and adds priority support. If you want to close the gap on competitors faster, or if your site has a lot of ground to cover, Platinum gets you there in half the time.',
+							'q' => 'How can I automate SEO for my small business?',
+							'a' => 'Connect your WordPress site to Rynk and the platform handles everything: audit, technical fixes, keyword research, content generation, publishing, and monthly monitoring. You do not need any SEO knowledge. Rynk is built specifically for local businesses with 1 to 20 employees who want to rank on Google and get cited by AI assistants like ChatGPT and Perplexity without hiring an agency.',
 						),
 						array(
-							'q' => 'What local business SEO software actually works for small businesses?',
-							'a' => 'The tools that produce real results for local businesses are the ones that apply fixes and publish content automatically, without requiring the owner to become an SEO expert. Rynk is built specifically for hyperlocal small businesses with 1-20 employees, covering technical SEO, content, schema markup, and AI-search optimization in one automated monthly cycle.',
+							'q' => 'How do I rank on Google and in AI assistants at the same time?',
+							'a' => 'Ranking on Google and appearing in AI assistant answers like ChatGPT and Perplexity requires two overlapping but distinct sets of signals. Traditional SEO covers technical fixes, keyword pages, and Google Business Profile. Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) build the structured content and schema that AI assistants use to cite a business confidently. Rynk automates all three in the same monthly cycle, which is what sets it apart from tools that only cover one.',
 						),
 						array(
-							'q' => 'Can I cancel if I am not happy?',
-							'a' => 'Yes. Rynk is a monthly subscription with no long-term contract. If you are not seeing progress, you can cancel at any time.',
+							'q' => 'Does Rynk work if I do not have a WordPress site?',
+							'a' => 'Rynk currently automates live page publishing and technical fixes for WordPress sites. If your site is built on another platform, Rynk can still generate content and improvement recommendations. If you do not have a site yet, Rynk can build a clean, search-optimized WordPress site for a one-time $499 fee before your first monthly cycle begins.',
+						),
+						array(
+							'q' => 'What is the difference between Gold and Platinum?',
+							'a' => 'Both plans run the same full cycle: audit, fix, generate, publish, and monitor. The difference is volume and cadence. Gold publishes 5 new pages per month and tracks rankings monthly. Platinum publishes 10 new pages per month, tracks rankings bi-weekly, and includes priority support. Businesses in competitive categories or those who want to build visibility faster tend to choose Platinum.',
+						),
+						array(
+							'q' => 'What local business SEO software does Rynk replace?',
+							'a' => 'Rynk replaces the combination of an SEO audit tool, a content writing service, a technical SEO consultant, and a local listing manager. Most small business owners who come to Rynk have looked at tools like Semrush or Ahrefs and found they require too much expertise and time to use effectively. Rynk does not give you data to act on. It acts on the data for you.',
+						),
+						array(
+							'q' => 'Can I cancel at any time?',
+							'a' => 'Yes. There are no long-term contracts. You can cancel your Rynk plan at any time. The monthly fee covers one full cycle of audit, fixes, content generation, and publishing. There are no setup fees and no cancellation penalties.',
 						),
 					);
 					foreach ( $faqs as $faq ) :
@@ -271,39 +280,63 @@ $tier_styles = rynk_tier_styles();
 					"name": "What does the $149 Gold plan actually do each month?",
 					"acceptedAnswer": {
 						"@type": "Answer",
-						"text": "Rynk audits your site, applies technical fixes directly to your WordPress installation, publishes five new hyperlocal pages, five keyword-targeted pages, and updates five existing pages. It adds schema markup, reinforces your Google Business Profile signals, and tracks your rankings against local competitors. Everything is done for you, covering Google search, Maps, and AI-search visibility."
+						"text": "Rynk audits your site, applies technical fixes directly to your WordPress installation, publishes five new hyperlocal pages, five keyword-targeted pages, and updates five existing pages. It adds schema markup, reinforces your Google Business Profile signals, and tracks your rankings against local competitors. Everything is done for you: no dashboards to log into, no reports to interpret, no changes to make yourself."
 					}
 				},
 				{
 					"@type": "Question",
-					"name": "Do I need any SEO knowledge to use Rynk?",
+					"name": "What is an automated SEO platform and how does it work?",
 					"acceptedAnswer": {
 						"@type": "Answer",
-						"text": "None at all. Rynk is built for local business owners with 1-20 employees who have no SEO background and no marketing team. You connect your site and Rynk handles the auditing, fixing, writing, and publishing. There is no dashboard to master and no jargon to decode."
+						"text": "An automated SEO platform does the SEO work for you instead of handing you a report and expecting you to act on it. Rynk audits your site to find what is holding it back, applies the technical fixes directly, writes and publishes new optimized pages, and monitors your rankings each month. The same cycle repeats automatically so your site keeps improving without you lifting a finger."
 					}
 				},
 				{
 					"@type": "Question",
-					"name": "What is the difference between the Gold and Platinum plans?",
+					"name": "How can I automate SEO for my small business?",
 					"acceptedAnswer": {
 						"@type": "Answer",
-						"text": "Platinum doubles the number of pages published and updated each month, switches tracking from monthly to bi-weekly, and adds priority support. If you want to close the gap on competitors faster, or if your site has a lot of ground to cover, Platinum gets you there in half the time."
+						"text": "Connect your WordPress site to Rynk and the platform handles everything: audit, technical fixes, keyword research, content generation, publishing, and monthly monitoring. You do not need any SEO knowledge. Rynk is built specifically for local businesses with 1 to 20 employees who want to rank on Google and get cited by AI assistants like ChatGPT and Perplexity without hiring an agency."
 					}
 				},
 				{
 					"@type": "Question",
-					"name": "What local business SEO software actually works for small businesses?",
+					"name": "How do I rank on Google and in AI assistants at the same time?",
 					"acceptedAnswer": {
 						"@type": "Answer",
-						"text": "The tools that produce real results for local businesses are the ones that apply fixes and publish content automatically, without requiring the owner to become an SEO expert. Rynk is built specifically for hyperlocal small businesses with 1-20 employees, covering technical SEO, content, schema markup, and AI-search optimization in one automated monthly cycle."
+						"text": "Ranking on Google and appearing in AI assistant answers like ChatGPT and Perplexity requires two overlapping but distinct sets of signals. Traditional SEO covers technical fixes, keyword pages, and Google Business Profile. Answer Engine Optimization (AEO) and Generative Engine Optimization (GEO) build the structured content and schema that AI assistants use to cite a business confidently. Rynk automates all three in the same monthly cycle, which is what sets it apart from tools that only cover one."
 					}
 				},
 				{
 					"@type": "Question",
-					"name": "Can I cancel if I am not happy?",
+					"name": "Does Rynk work if I do not have a WordPress site?",
 					"acceptedAnswer": {
 						"@type": "Answer",
-						"text": "Yes. Rynk is a monthly subscription with no long-term contract. If you are not seeing progress, you can cancel at any time."
+						"text": "Rynk currently automates live page publishing and technical fixes for WordPress sites. If your site is built on another platform, Rynk can still generate content and improvement recommendations. If you do not have a site yet, Rynk can build a clean, search-optimized WordPress site for a one-time $499 fee before your first monthly cycle begins."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "What is the difference between Gold and Platinum?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Both plans run the same full cycle: audit, fix, generate, publish, and monitor. The difference is volume and cadence. Gold publishes 5 new pages per month and tracks rankings monthly. Platinum publishes 10 new pages per month, tracks rankings bi-weekly, and includes priority support. Businesses in competitive categories or those who want to build visibility faster tend to choose Platinum."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "What local business SEO software does Rynk replace?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Rynk replaces the combination of an SEO audit tool, a content writing service, a technical SEO consultant, and a local listing manager. Most small business owners who come to Rynk have looked at tools like Semrush or Ahrefs and found they require too much expertise and time to use effectively. Rynk does not give you data to act on. It acts on the data for you."
+					}
+				},
+				{
+					"@type": "Question",
+					"name": "Can I cancel at any time?",
+					"acceptedAnswer": {
+						"@type": "Answer",
+						"text": "Yes. There are no long-term contracts. You can cancel your Rynk plan at any time. The monthly fee covers one full cycle of audit, fixes, content generation, and publishing. There are no setup fees and no cancellation penalties."
 					}
 				}
 			]
