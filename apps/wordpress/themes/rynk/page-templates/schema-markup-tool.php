@@ -205,7 +205,9 @@ $image_base = get_theme_file_uri( 'assets/img/rynk/' );
 					What schema Rynk adds to your site automatically
 				</h2>
 				<p class="mt-5 text-[16px] leading-[1.8] text-brand-textMute">
-					Every monthly cycle, Rynk applies the full set of schema types that Google and AI assistants look for on a local business site. No code editor, no plugin configuration, no developer required.
+					Every monthly cycle, Rynk applies the full set of schema types that Google and AI assistants look for on a local business site. No code editor, no plugin configuration, no developer required. For a full picture of what that monthly cycle involves, see
+					<a href="<?php echo esc_url( home_url( '/how-it-works/' ) ); ?>" class="text-brand-blueSoft underline underline-offset-2 hover:text-brand-text transition-colors">how Rynk applies schema markup automatically each month</a>
+					alongside every other technical SEO fix.
 				</p>
 			</div>
 

@@ -341,6 +341,9 @@ function rynk_asset_version( string $relative ): string {
  * Geist Mono) and must load before the Tailwind build, which references the
  * families through the same CSS variables the Next.js app used.
  *
+ * The nav script is enqueued with strategy=defer so it never blocks
+ * rendering on mobile or desktop.
+ *
  * @return void
  */
 function rynk_enqueue_assets(): void {
@@ -363,21 +366,13 @@ function rynk_enqueue_assets(): void {
 		get_theme_file_uri( 'assets/js/nav.js' ),
 		array(),
 		rynk_asset_version( 'assets/js/nav.js' ),
-		true
+		array(
+			'in_footer' => true,
+			'strategy'  => 'defer',
+		)
 	);
 }
 add_action( 'wp_enqueue_scripts', 'rynk_enqueue_assets' );
-
-// Defer the non-critical nav script so it stays off the render-blocking path.
-add_filter(
-	'wp_script_attributes',
-	static function ( array $attr ): array {
-		if ( isset( $attr['id'] ) && str_starts_with( (string) $attr['id'], 'rynk-nav' ) ) {
-			$attr['defer'] = true;
-		}
-		return $attr;
-	}
-);
 
 /**
  * Confirm that WordPress's native lazy-loading is enabled for all img tags.
@@ -949,9 +944,13 @@ add_action( 'wp_head', 'rynk_category_breadcrumb_schema', 10 );
  * Serve a static robots.txt via WordPress when no physical file exists.
  *
  * Blocks Googlebot from wasting crawl budget on thin WordPress default URLs
- * and points crawlers at the sitemap.
+ * and points crawlers at the sitemap. Key marketing paths (/blog/, /pricing/,
+ * /how-it-works/, /about/) are intentionally left out of Disallow so they
+ * remain fully crawlable.
  *
- * @return void
+ * @param string $output  Current robots.txt output.
+ * @param bool   $public  Whether the site is set to public.
+ * @return string
  */
 function rynk_robots_txt( string $output, bool $public ): string {
 	if ( ! $public ) {
